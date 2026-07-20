@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Agent Orchestrator"
+  short_description: "Assess task difficulty and run exact multi-agent workflows"
+  default_prompt: "Use $smart-agent-orchestrator to assess this task, compose the smallest justified workflow, and bind exact local agents."

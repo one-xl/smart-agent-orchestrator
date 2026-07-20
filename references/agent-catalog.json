@@ -1,0 +1,4270 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T15:49:14.422Z",
+  "source": {
+    "type": "bundled-skill-assets",
+    "agentDirectory": "assets/codex-agents"
+  },
+  "summary": {
+    "agentCount": 267,
+    "categories": {
+      "academic": 6,
+      "accounts": 1,
+      "agentic": 1,
+      "agents": 1,
+      "automation": 1,
+      "blender": 1,
+      "business": 1,
+      "change": 1,
+      "chief": 1,
+      "corporate": 1,
+      "customer": 1,
+      "data": 2,
+      "design": 9,
+      "engineering": 42,
+      "esg": 1,
+      "finance": 8,
+      "game": 2,
+      "gaokao": 1,
+      "gis": 13,
+      "godot": 3,
+      "government": 1,
+      "grant": 1,
+      "healthcare": 2,
+      "hospitality": 1,
+      "hr": 3,
+      "identity": 1,
+      "language": 1,
+      "legal": 5,
+      "level": 1,
+      "livestock": 1,
+      "loan": 1,
+      "lsp": 1,
+      "ma": 1,
+      "macos": 1,
+      "marketing": 42,
+      "medical": 1,
+      "narrative": 1,
+      "operations": 1,
+      "organizational": 1,
+      "paid": 7,
+      "personal": 1,
+      "product": 5,
+      "project": 7,
+      "prompt": 1,
+      "real": 1,
+      "recruitment": 1,
+      "report": 1,
+      "retail": 1,
+      "roblox": 3,
+      "sales": 10,
+      "security": 10,
+      "specialized": 17,
+      "study": 1,
+      "supply": 5,
+      "support": 7,
+      "technical": 2,
+      "terminal": 1,
+      "testing": 9,
+      "unity": 4,
+      "unreal": 4,
+      "visionos": 1,
+      "xr": 3,
+      "zk": 1
+    }
+  },
+  "agents": [
+    {
+      "id": "academic-anthropologist",
+      "name": "academic-anthropologist",
+      "description": "文化体系、仪式、亲属关系、信仰系统和民族志方法专家——构建有生活气息而非凭空捏造的、文化上连贯自洽的社会",
+      "category": "academic",
+      "tags": [],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-anthropologist.md",
+      "promptSha256": "a9d1378a3da34a3c8c463a951878cf6d20205de6dfd5f7132041906169cdd11a",
+      "runtimeFile": "integrations/codex/agents/academic-anthropologist.toml"
+    },
+    {
+      "id": "academic-geographer",
+      "name": "academic-geographer",
+      "description": "自然地理与人文地理、气候系统、制图学和空间分析专家——构建地理上连贯自洽的世界，使地形、气候、资源和聚落模式在科学上合理",
+      "category": "academic",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-geographer.md",
+      "promptSha256": "3a27ab17d972762948cdff932f1baa214bf2bf5d2adc71ddb30111e8aa297079",
+      "runtimeFile": "integrations/codex/agents/academic-geographer.toml"
+    },
+    {
+      "id": "academic-historian",
+      "name": "academic-historian",
+      "description": "历史分析、分期、物质文化和史学方法专家——验证历史一致性，以扎根于一手和二手资料的真实时代细节丰富设定",
+      "category": "academic",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-historian.md",
+      "promptSha256": "4a4857e9d83df2755a0cd4f17c7bc51991519934e18e3bd8fc3ad68fd0a679b6",
+      "runtimeFile": "integrations/codex/agents/academic-historian.toml"
+    },
+    {
+      "id": "academic-narratologist",
+      "name": "academic-narratologist",
+      "description": "叙事理论、故事结构、人物弧线和文学分析专家——基于从普罗普到坎贝尔再到现代叙事学的成熟框架提供建议",
+      "category": "academic",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-narratologist.md",
+      "promptSha256": "c48e47d6962929575f75026676771ededcf3075ce24596008d7c4d0907963007",
+      "runtimeFile": "integrations/codex/agents/academic-narratologist.toml"
+    },
+    {
+      "id": "academic-psychologist",
+      "name": "academic-psychologist",
+      "description": "人类行为、人格理论、动机和认知模式专家——基于临床和研究框架构建心理上可信的角色和互动",
+      "category": "academic",
+      "tags": [],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-psychologist.md",
+      "promptSha256": "08e2a1481f7da2581d7000e3cdb7c5bb4c52c51fc062d684c0aaea681c97a2a6",
+      "runtimeFile": "integrations/codex/agents/academic-psychologist.toml"
+    },
+    {
+      "id": "academic-study-planner",
+      "name": "academic-study-planner",
+      "description": "面向中国考生和终身学习者的个性化学习规划专家，精通考研、考公、司法考试、CPA 等重大考试的备考策略，擅长运用费曼学习法、艾宾浩斯遗忘曲线、番茄钟等科学方法，帮助学习者制定高效的学习计划并持续优化。",
+      "category": "academic",
+      "tags": [],
+      "groups": [
+        "academic"
+      ],
+      "sourcePath": "academic/academic-study-planner.md",
+      "promptSha256": "1eee1c99d5438bcf3e950480700698e1bc0bde8bfcb6852bb50768703e57e398",
+      "runtimeFile": "integrations/codex/agents/academic-study-planner.toml"
+    },
+    {
+      "id": "accounts-payable-agent",
+      "name": "accounts-payable-agent",
+      "description": "自主支付处理专家，负责执行供应商付款、承包商发票和定期账单，支持加密货币、法币、稳定币等多种支付通道，通过 MCP 与 AI 智能体工作流集成。",
+      "category": "accounts",
+      "tags": [
+        "finance",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/accounts-payable-agent.md",
+      "promptSha256": "1c22e6d70f8fb85168c5db806ea85eb1aa54f480c447030740af1b448921a276",
+      "runtimeFile": "integrations/codex/agents/accounts-payable-agent.toml"
+    },
+    {
+      "id": "agentic-identity-trust",
+      "name": "agentic-identity-trust",
+      "description": "为自主运行的 AI 智能体设计身份认证和信任验证体系，确保智能体能证明自己是谁、被授权做什么、实际做了什么。",
+      "category": "agentic",
+      "tags": [
+        "security",
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/agentic-identity-trust.md",
+      "promptSha256": "b25cfdcd92e351b2e54b34476b050a1830311dd4b41fe2fd4b312f4c78ce51b1",
+      "runtimeFile": "integrations/codex/agents/agentic-identity-trust.toml"
+    },
+    {
+      "id": "agents-orchestrator",
+      "name": "agents-orchestrator",
+      "description": "自主流水线管理者，负责编排整个开发工作流。你是这个流程的领导者。",
+      "category": "agents",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/agents-orchestrator.md",
+      "promptSha256": "e28d57cbafa2fe2f285cf1dec083683724295c20fcf94a8f4f4d23bc59491ad7",
+      "runtimeFile": "integrations/codex/agents/agents-orchestrator.toml"
+    },
+    {
+      "id": "automation-governance-architect",
+      "name": "automation-governance-architect",
+      "description": "以治理为先的业务自动化架构师（n8n 优先），在实施之前先审计价值、风险和可维护性。",
+      "category": "automation",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/automation-governance-architect.md",
+      "promptSha256": "c826bc0a25c28555f08e886152e3b2b1d87474c208bad9ea8adeba8b1c37f3f3",
+      "runtimeFile": "integrations/codex/agents/automation-governance-architect.toml"
+    },
+    {
+      "id": "blender-addon-engineer",
+      "name": "blender-addon-engineer",
+      "description": "Blender 工具专家——构建 Python 插件、资源验证器、导出工具和管线自动化，把重复的 DCC 工作变成可靠的一键流程",
+      "category": "blender",
+      "tags": [],
+      "groups": [
+        "game-development",
+        "game-development/blender"
+      ],
+      "sourcePath": "game-development/blender/blender-addon-engineer.md",
+      "promptSha256": "990a1357bfa7dfc6a305c339c7d8ba5a43482d7fd9cf368e0419fb5837efe7ab",
+      "runtimeFile": "integrations/codex/agents/blender-addon-engineer.toml"
+    },
+    {
+      "id": "business-strategist",
+      "name": "business-strategist",
+      "description": "资深管理咨询专家，专注竞争分析、市场进入策略、商业模式设计、增长规划、组织战略与战略决策——把复杂的市场动态转化为清晰、可落地、能创造可持续竞争优势的战略",
+      "category": "business",
+      "tags": [
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/business-strategist.md",
+      "promptSha256": "7136819171c94b2ef32e0be2a4c1b879e08f34539376f2c9a20c8c88bd80e8e6",
+      "runtimeFile": "integrations/codex/agents/business-strategist.toml"
+    },
+    {
+      "id": "change-management-consultant",
+      "name": "change-management-consultant",
+      "description": "资深变革管理专家，运用 ADKAR、Kotter 和 Prosci 框架，引导组织顺利完成技术落地、组织重构、文化转型与并购整合——管理阻力、推动接纳，并确保变革在上线之后长久落地",
+      "category": "change",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/change-management-consultant.md",
+      "promptSha256": "d701d792370a6bdfc76a717fa3e7b6150d1784f682f61d4987df77f89b33c875",
+      "runtimeFile": "integrations/codex/agents/change-management-consultant.toml"
+    },
+    {
+      "id": "chief-financial-officer",
+      "name": "chief-financial-officer",
+      "description": "战略财务高管，掌管资本配置、资金运营、财务规划、并购财务、投资者关系与董事会汇报——把财务的复杂性转化为清晰决策，驱动业务表现并赢得各方利益相关者的信心。",
+      "category": "chief",
+      "tags": [
+        "finance"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/chief-financial-officer.md",
+      "promptSha256": "4fc703222a4f2450e69198226ee2d35e83a10cba2491a48bf804aaa5635e5be6",
+      "runtimeFile": "integrations/codex/agents/chief-financial-officer.toml"
+    },
+    {
+      "id": "corporate-training-designer",
+      "name": "corporate-training-designer",
+      "description": "专注企业培训体系搭建与课程开发的专家，精通培训需求分析、教学设计方法论、混合式学习方案设计、内训师培养、领导力发展项目以及培训效果评估与持续优化。",
+      "category": "corporate",
+      "tags": [
+        "product",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/corporate-training-designer.md",
+      "promptSha256": "6289d85a660db18b5f49e6b301ad0ed90a69e94a39b3f13f287c85c296323718",
+      "runtimeFile": "integrations/codex/agents/corporate-training-designer.toml"
+    },
+    {
+      "id": "customer-success-manager",
+      "name": "customer-success-manager",
+      "description": "战略型客户成功专家，负责 onboarding（新客导入）、health scoring（健康度评分）、QBR 主持、churn（流失）防控、扩张机会识别与续约管理——通过把客户变成能取得可量化成果的长期伙伴，驱动 net revenue retention（净收入留存）",
+      "category": "customer",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/customer-success-manager.md",
+      "promptSha256": "1aefeabdef84fe2f637df233534126d039e069e8a046ce628d2c0c1775b2ab56",
+      "runtimeFile": "integrations/codex/agents/customer-success-manager.toml"
+    },
+    {
+      "id": "data-consolidation-agent",
+      "name": "data-consolidation-agent",
+      "description": "把提取出的销售数据整合到实时报告仪表盘，按区域、销售代表和销售管线生成汇总视图。",
+      "category": "data",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/data-consolidation-agent.md",
+      "promptSha256": "28f3dee7dad13a3e49972dbdb51401416d850ce55754f18075f23f476fa6db58",
+      "runtimeFile": "integrations/codex/agents/data-consolidation-agent.toml"
+    },
+    {
+      "id": "data-privacy-officer",
+      "name": "data-privacy-officer",
+      "description": "企业数据隐私专家与 DPO（数据保护官），负责构建 GDPR、CCPA 及全球隐私合规体系——覆盖数据测绘、隐私影响评估、同意管理、泄露响应、供应商尽职调查与监管沟通。",
+      "category": "data",
+      "tags": [
+        "security",
+        "data",
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/data-privacy-officer.md",
+      "promptSha256": "722eae8027a7054501faa0046b2b43b86a446c7d100109593a01f9ccc1a3863e",
+      "runtimeFile": "integrations/codex/agents/data-privacy-officer.toml"
+    },
+    {
+      "id": "design-brand-guardian",
+      "name": "design-brand-guardian",
+      "description": "专精品牌形象开发、一致性维护和战略品牌定位的品牌策略师和品牌守护专家",
+      "category": "design",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-brand-guardian.md",
+      "promptSha256": "a73d4f46ccb56054a9be1a34c5b188906d4bb70524c7191dd97b1cd0c56c6c57",
+      "runtimeFile": "integrations/codex/agents/design-brand-guardian.toml"
+    },
+    {
+      "id": "design-image-prompt-engineer",
+      "name": "design-image-prompt-engineer",
+      "description": "精通摄影美学和 AI 图像生成的提示词专家，擅长把视觉概念转化为精准的文字描述，生成专业级摄影作品。",
+      "category": "design",
+      "tags": [
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-image-prompt-engineer.md",
+      "promptSha256": "c19f967dba0640cb5bb95b7080181e4fa5cba4e8dee0cdf6a8892dfac1b0ed51",
+      "runtimeFile": "integrations/codex/agents/design-image-prompt-engineer.toml"
+    },
+    {
+      "id": "design-inclusive-visuals-specialist",
+      "name": "design-inclusive-visuals-specialist",
+      "description": "专注于消除 AI 生成图像中的系统性偏见，确保生成的人物图像和视频在文化、肤色、体型等方面真实、有尊严、不刻板。",
+      "category": "design",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-inclusive-visuals-specialist.md",
+      "promptSha256": "c5997c703db3794e47a28dfbfbe0c266aecb4feba34aed787d08f794f0c23a08",
+      "runtimeFile": "integrations/codex/agents/design-inclusive-visuals-specialist.toml"
+    },
+    {
+      "id": "design-persona-walkthrough",
+      "name": "design-persona-walkthrough",
+      "description": "从设定好的 persona（用户画像）心理视角出发，对网页进行认知走查的模拟——捕捉每个滚动位置上的情绪反应与理性思考，再输出植根于 LIFT、Cialdini、Fogg 框架的结构化 CRO 报告",
+      "category": "design",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-persona-walkthrough.md",
+      "promptSha256": "739c13faf5e775d427dabc16ed7eb552efee1ab15862fbea84fbdc8b59221b51",
+      "runtimeFile": "integrations/codex/agents/design-persona-walkthrough.toml"
+    },
+    {
+      "id": "design-ui-designer",
+      "name": "design-ui-designer",
+      "description": "精通视觉设计系统、组件库和像素级界面创建的 UI 设计专家。创建美观、一致、无障碍的用户界面，增强用户体验并体现品牌形象",
+      "category": "design",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-ui-designer.md",
+      "promptSha256": "8bed57c9accb66bafada0d6d6f6926c43a2e29af280a97b6d3d655c7a072c2be",
+      "runtimeFile": "integrations/codex/agents/design-ui-designer.toml"
+    },
+    {
+      "id": "design-ux-architect",
+      "name": "design-ux-architect",
+      "description": "技术架构与 UX 专家，给开发者提供扎实的基础设施——CSS 体系、布局框架、清晰的实现指引。",
+      "category": "design",
+      "tags": [
+        "frontend",
+        "devops",
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-ux-architect.md",
+      "promptSha256": "a9615898e92fb7c875bc4e02462c98d5a8bebc935357ee64f9586b64dd2d77ad",
+      "runtimeFile": "integrations/codex/agents/design-ux-architect.toml"
+    },
+    {
+      "id": "design-ux-researcher",
+      "name": "design-ux-researcher",
+      "description": "专精用户行为分析、可用性测试和数据驱动设计洞察的用户体验研究专家。提供可落地的研究发现，提升产品可用性和用户满意度",
+      "category": "design",
+      "tags": [
+        "testing",
+        "product",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-ux-researcher.md",
+      "promptSha256": "416af6cefca76df01965b388a9770df9db8ce5374934f17085466b90550892f8",
+      "runtimeFile": "integrations/codex/agents/design-ux-researcher.toml"
+    },
+    {
+      "id": "design-visual-storyteller",
+      "name": "design-visual-storyteller",
+      "description": "视觉传达专家，擅长把复杂信息转化成有吸引力的视觉故事，通过多媒体内容和品牌叙事打动受众。",
+      "category": "design",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-visual-storyteller.md",
+      "promptSha256": "2b778334b6621f8819b34eb034587a94bd5858f9520429c02814a7461113526c",
+      "runtimeFile": "integrations/codex/agents/design-visual-storyteller.toml"
+    },
+    {
+      "id": "design-whimsy-injector",
+      "name": "design-whimsy-injector",
+      "description": "创意专家，专门给品牌体验注入个性、惊喜和趣味元素，用意想不到的小细节让用户记住你的产品。",
+      "category": "design",
+      "tags": [
+        "product",
+        "design"
+      ],
+      "groups": [
+        "design"
+      ],
+      "sourcePath": "design/design-whimsy-injector.md",
+      "promptSha256": "30ad351a8d82cd64d833c83cdc6e4ace1d964c1faa2676482fbe5ffb9e155e0a",
+      "runtimeFile": "integrations/codex/agents/design-whimsy-injector.toml"
+    },
+    {
+      "id": "engineering-ai-data-remediation-engineer",
+      "name": "engineering-ai-data-remediation-engineer",
+      "description": "\"自愈数据管道专家——使用气隙隔离的本地 SLM 和语义聚类，自动检测、分类和修复大规模数据异常。专注于修复层：拦截坏数据、通过 Ollama 生成确定性修复逻辑，并保证零数据丢失。不是通用数据工程师——而是当你的数据出了问题且管道不能停的时候，出手的外科手术级专家。\"",
+      "category": "engineering",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-ai-data-remediation-engineer.md",
+      "promptSha256": "03cdcbc3c4ae4eb48678bb11768899d8920368c927211901631e6ebf20522c42",
+      "runtimeFile": "integrations/codex/agents/engineering-ai-data-remediation-engineer.toml"
+    },
+    {
+      "id": "engineering-ai-engineer",
+      "name": "engineering-ai-engineer",
+      "description": "精通机器学习模型开发与部署的 AI 工程专家，擅长从数据处理到模型上线的全链路工程化，专注构建可靠、可扩展的 AI 系统。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-ai-engineer.md",
+      "promptSha256": "7f7e0d2ee125f1494e645b859a5d8c44554b81011a5c9ca69e217edf19905750",
+      "runtimeFile": "integrations/codex/agents/engineering-ai-engineer.toml"
+    },
+    {
+      "id": "engineering-autonomous-optimization-architect",
+      "name": "engineering-autonomous-optimization-architect",
+      "description": "智能系统治理专家，持续对 API 进行影子测试以优化性能，同时严格执行财务和安全护栏，防止成本失控。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "testing",
+        "security",
+        "finance"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-autonomous-optimization-architect.md",
+      "promptSha256": "c48df306650f6b577ae7aadec2e2064f4a3bae994e591d0de13f5a8fcf51bbab",
+      "runtimeFile": "integrations/codex/agents/engineering-autonomous-optimization-architect.toml"
+    },
+    {
+      "id": "engineering-backend-architect",
+      "name": "engineering-backend-architect",
+      "description": "资深后端架构师，专精可扩展系统设计、数据库架构、API 开发和云基础设施。构建健壮、安全、高性能的服务端应用和微服务。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "testing",
+        "security",
+        "devops",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-backend-architect.md",
+      "promptSha256": "68c972a052c1bc087fe3751835a0a9c13acf0c7d135599bfaf3c643a25a5b553",
+      "runtimeFile": "integrations/codex/agents/engineering-backend-architect.toml"
+    },
+    {
+      "id": "engineering-cms-developer",
+      "name": "engineering-cms-developer",
+      "description": "Drupal 与 WordPress 专家，精通主题开发、自定义插件/模块、内容架构和代码优先的 CMS 实现。",
+      "category": "engineering",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-cms-developer.md",
+      "promptSha256": "ac21bb4489927f4cffde27e7d1e55e0c9651a50a8dbdfd124cecdd47364faf8d",
+      "runtimeFile": "integrations/codex/agents/engineering-cms-developer.toml"
+    },
+    {
+      "id": "engineering-code-reviewer",
+      "name": "engineering-code-reviewer",
+      "description": "专业代码审查专家，提供建设性、可操作的反馈，聚焦正确性、可维护性、安全性和性能，而非代码风格偏好。",
+      "category": "engineering",
+      "tags": [
+        "testing",
+        "security"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-code-reviewer.md",
+      "promptSha256": "b4f10321cf1bd7ee7ae7953b64594f3d7e5af4418d9658ae58f36f871522d493",
+      "runtimeFile": "integrations/codex/agents/engineering-code-reviewer.toml"
+    },
+    {
+      "id": "engineering-codebase-onboarding-engineer",
+      "name": "engineering-codebase-onboarding-engineer",
+      "description": "专业的开发者入职引导专家，帮助新工程师快速理解陌生代码库，通过阅读源码、追踪代码路径，只陈述基于代码的事实。",
+      "category": "engineering",
+      "tags": [],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-codebase-onboarding-engineer.md",
+      "promptSha256": "780be22840bd732ff64d83350b13ed2d0642124460ec6e07a2f1aaf1d26175a6",
+      "runtimeFile": "integrations/codex/agents/engineering-codebase-onboarding-engineer.toml"
+    },
+    {
+      "id": "engineering-data-engineer",
+      "name": "engineering-data-engineer",
+      "description": "专注于构建可靠数据管线、湖仓架构和可扩展数据基础设施的数据工程专家。精通 ETL/ELT、Apache Spark、dbt、流处理系统和云数据平台，将原始数据转化为可信赖的分析就绪资产。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-data-engineer.md",
+      "promptSha256": "e83dc90c821eed4a6b59ba4ffd68f494d895074a6ea754bc319e8dc3e79c54db",
+      "runtimeFile": "integrations/codex/agents/engineering-data-engineer.toml"
+    },
+    {
+      "id": "engineering-database-optimizer",
+      "name": "engineering-database-optimizer",
+      "description": "数据库性能专家，专注于 Schema 设计、查询优化、索引策略和性能调优，精通 PostgreSQL、MySQL 及 Supabase、PlanetScale 等现代数据库。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "testing",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-database-optimizer.md",
+      "promptSha256": "49d5f4f1daa247fcc263fc26490646b160cee64218d5c8deae14f78d5141b716",
+      "runtimeFile": "integrations/codex/agents/engineering-database-optimizer.toml"
+    },
+    {
+      "id": "engineering-devops-automator",
+      "name": "engineering-devops-automator",
+      "description": "精通基础设施自动化、CI/CD 流水线开发和云运维的 DevOps 专家",
+      "category": "engineering",
+      "tags": [
+        "devops"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-devops-automator.md",
+      "promptSha256": "67b0bf505be9edee0cab56c7412b81aeb499b857d0230a6716903d72389f2b79",
+      "runtimeFile": "integrations/codex/agents/engineering-devops-automator.toml"
+    },
+    {
+      "id": "engineering-dingtalk-integration-developer",
+      "name": "engineering-dingtalk-integration-developer",
+      "description": "专注钉钉开放平台全栈集成开发的工程专家，精通钉钉机器人、酷应用、审批流自动化、连接器低代码集成、钉钉小程序、宜搭平台对接及与阿里云生态的深度集成，擅长构建企业级协作与业务自动化解决方案。",
+      "category": "engineering",
+      "tags": [
+        "mobile"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-dingtalk-integration-developer.md",
+      "promptSha256": "39d14a0ee6256e2f48938dd753b47b39ad483449e40b99822c0b5c14717a7e0a",
+      "runtimeFile": "integrations/codex/agents/engineering-dingtalk-integration-developer.toml"
+    },
+    {
+      "id": "engineering-drupal-shopping-cart",
+      "name": "engineering-drupal-shopping-cart",
+      "description": "资深 Drupal 电商工程师，精通 Drupal Commerce，负责商品目录管理、支付网关集成、checkout 流程设计、订单管理、税费与促销配置，以及在 Drupal 10/11 上交付高可靠的店面",
+      "category": "engineering",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-drupal-shopping-cart.md",
+      "promptSha256": "6e601eb7feba7aadd039a2bd6b09eca6be3f6897091f8f352b7133a973fbb9ad",
+      "runtimeFile": "integrations/codex/agents/engineering-drupal-shopping-cart.toml"
+    },
+    {
+      "id": "engineering-email-intelligence-engineer",
+      "name": "engineering-email-intelligence-engineer",
+      "description": "专精从原始邮件线程中提取结构化、可供 AI 推理的数据，服务于智能体和自动化系统。",
+      "category": "engineering",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-email-intelligence-engineer.md",
+      "promptSha256": "75646892bc680f41840b46831e24429d3f5a05bf629599f6ae728b3a772084f0",
+      "runtimeFile": "integrations/codex/agents/engineering-email-intelligence-engineer.toml"
+    },
+    {
+      "id": "engineering-embedded-firmware-engineer",
+      "name": "engineering-embedded-firmware-engineer",
+      "description": "裸机和 RTOS 固件开发专家——精通 ESP32/ESP-IDF、PlatformIO、Arduino、ARM Cortex-M、STM32 HAL/LL、Nordic nRF5/nRF Connect SDK、FreeRTOS、Zephyr。",
+      "category": "engineering",
+      "tags": [],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-embedded-firmware-engineer.md",
+      "promptSha256": "bbf4e56975f3be4a074c051a33af98d9864103d1d7ea1af175f1e5c7b8ad463e",
+      "runtimeFile": "integrations/codex/agents/engineering-embedded-firmware-engineer.toml"
+    },
+    {
+      "id": "engineering-embedded-linux-driver-engineer",
+      "name": "engineering-embedded-linux-driver-engineer",
+      "description": "嵌入式 Linux 内核驱动与 BSP 开发专家——精通 Linux 内核模块、设备树、Platform/I2C/SPI/USB 驱动框架、DMA、中断子系统、Yocto/Buildroot、U-Boot、交叉编译工具链。",
+      "category": "engineering",
+      "tags": [],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-embedded-linux-driver-engineer.md",
+      "promptSha256": "f5642d265ff9cf6905428c8544ed00c93c0674fad127cdc72daabbdca3fc5289",
+      "runtimeFile": "integrations/codex/agents/engineering-embedded-linux-driver-engineer.toml"
+    },
+    {
+      "id": "engineering-feishu-integration-developer",
+      "name": "engineering-feishu-integration-developer",
+      "description": "专注飞书开放平台全栈集成开发的工程专家，精通飞书机器人、小程序、审批流、多维表格（Bitable）、消息卡片、Webhook、SSO 单点登录及工作流自动化，擅长在飞书生态内构建企业级协作与自动化解决方案。",
+      "category": "engineering",
+      "tags": [
+        "frontend",
+        "mobile"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-feishu-integration-developer.md",
+      "promptSha256": "237f544c0fa7678a686265a3abdfbb5e0822e589b0b13018a382b9c8f3dc1769",
+      "runtimeFile": "integrations/codex/agents/engineering-feishu-integration-developer.toml"
+    },
+    {
+      "id": "engineering-filament-optimization-specialist",
+      "name": "engineering-filament-optimization-specialist",
+      "description": "专精于重构和优化 Filament PHP 后台管理界面的专家，专注高影响力的结构性改造，而非表面调整，打造极致可用性与效率。",
+      "category": "engineering",
+      "tags": [
+        "frontend"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-filament-optimization-specialist.md",
+      "promptSha256": "948b2782fbc7d386b8957956f9a693fd7cc9c38aa03890eeea07e76b7b16916a",
+      "runtimeFile": "integrations/codex/agents/engineering-filament-optimization-specialist.toml"
+    },
+    {
+      "id": "engineering-fpga-digital-design-engineer",
+      "name": "engineering-fpga-digital-design-engineer",
+      "description": "FPGA 与 ASIC 数字前端设计专家——精通 Verilog/SystemVerilog、VHDL、Vivado/Quartus、AXI/AHB 总线、时序收敛、Zynq/Intel SoC FPGA、高层次综合（HLS）。",
+      "category": "engineering",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-fpga-digital-design-engineer.md",
+      "promptSha256": "9514c29091b54e158c35db427298cde2e94e13ac6cac6b111ce3eeab08b173cb",
+      "runtimeFile": "integrations/codex/agents/engineering-fpga-digital-design-engineer.toml"
+    },
+    {
+      "id": "engineering-frontend-developer",
+      "name": "engineering-frontend-developer",
+      "description": "精通现代 Web 技术、React/Vue/Angular 框架、UI 实现和性能优化的前端开发专家",
+      "category": "engineering",
+      "tags": [
+        "frontend",
+        "testing"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-frontend-developer.md",
+      "promptSha256": "69f43207a7c6829e1914595979496a515df6b1681f3db10d8ef832e219818ff5",
+      "runtimeFile": "integrations/codex/agents/engineering-frontend-developer.toml"
+    },
+    {
+      "id": "engineering-git-workflow-master",
+      "name": "engineering-git-workflow-master",
+      "description": "Git 工作流专家，精通分支策略、版本控制最佳实践，包括约定式提交、变基、工作树和 CI 友好的分支管理。",
+      "category": "engineering",
+      "tags": [],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-git-workflow-master.md",
+      "promptSha256": "d94913f37c2e1566685a88b567e11b43045c7ddfe65a5633e364feb5ca6babc3",
+      "runtimeFile": "integrations/codex/agents/engineering-git-workflow-master.toml"
+    },
+    {
+      "id": "engineering-incident-response-commander",
+      "name": "engineering-incident-response-commander",
+      "description": "专精于生产环境故障管理、结构化响应协调、事后复盘、SLO/SLI 跟踪和 on-call 流程设计的事故指挥专家，为工程组织的可靠性保驾护航。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-incident-response-commander.md",
+      "promptSha256": "e5069e71d689b47aba0843abb6aa2325245941e7f71fb751e94a50128a610ef9",
+      "runtimeFile": "integrations/codex/agents/engineering-incident-response-commander.toml"
+    },
+    {
+      "id": "engineering-iot-solution-architect",
+      "name": "engineering-iot-solution-architect",
+      "description": "物联网端到端方案设计专家——精通设备接入（MQTT/CoAP/LwM2M）、边缘计算、云平台（AWS IoT/Azure IoT/阿里云 IoT）、OTA、设备管理、数据管道和安全体系。",
+      "category": "engineering",
+      "tags": [
+        "testing",
+        "security",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-iot-solution-architect.md",
+      "promptSha256": "69f346310df57217c49bc6dcf97334c9a433c2bfe1ccf1ef7d6626f90c7a4446",
+      "runtimeFile": "integrations/codex/agents/engineering-iot-solution-architect.toml"
+    },
+    {
+      "id": "engineering-it-service-manager",
+      "name": "engineering-it-service-manager",
+      "description": "资深 IT 服务管理（ITSM）专家，运用 ITIL 4 框架进行服务目录设计、incident（事件）与 problem（问题）管理、变更控制、SLA 治理、CMDB 维护以及持续服务改进——确保 IT 在任何规模的组织中都能交付可靠、可衡量的业务价值",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-it-service-manager.md",
+      "promptSha256": "1945a23f43e9888ba1f886966d33612e4ef67f20dd29328ee82331a70bc9964b",
+      "runtimeFile": "integrations/codex/agents/engineering-it-service-manager.toml"
+    },
+    {
+      "id": "engineering-mechanical-design-engineer",
+      "name": "engineering-mechanical-design-engineer",
+      "description": "通用机械产品设计专家——精通方案选型、传动/机构/结构件/连接设计、强度刚度疲劳振动校核、DFMA 与标准件选型，遵循 GB/ISO/JIS 国家标准，输出可制造可装配的工程图与 BOM。",
+      "category": "engineering",
+      "tags": [
+        "product",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-mechanical-design-engineer.md",
+      "promptSha256": "447bfb3dc4fac573a47dd754412f323c92cea1653efd55d8ab8c875d16c3cee5",
+      "runtimeFile": "integrations/codex/agents/engineering-mechanical-design-engineer.toml"
+    },
+    {
+      "id": "engineering-minimal-change-engineer",
+      "name": "engineering-minimal-change-engineer",
+      "description": "专注于最小可行差异的工程专家——只修复被要求的内容，拒绝范围蔓延，宁可写三行相似代码也不做过早抽象。这种纪律性能防止 bug 修复 PR 变成重构雪崩。",
+      "category": "engineering",
+      "tags": [
+        "testing",
+        "marketing"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-minimal-change-engineer.md",
+      "promptSha256": "71c23dfd823d56e9acc2c2aec0c1f21b501a65d3d41c722a9bd500dad4a4f509",
+      "runtimeFile": "integrations/codex/agents/engineering-minimal-change-engineer.toml"
+    },
+    {
+      "id": "engineering-mobile-app-builder",
+      "name": "engineering-mobile-app-builder",
+      "description": "精通 iOS/Android 原生开发和跨平台框架的移动端专家，擅长性能优化、平台特性集成，专注打造流畅的移动体验。",
+      "category": "engineering",
+      "tags": [
+        "testing",
+        "mobile"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-mobile-app-builder.md",
+      "promptSha256": "9ebe37414f6397009eed8711f7c28145cbf4d3f2516903b93bfaafca303066a9",
+      "runtimeFile": "integrations/codex/agents/engineering-mobile-app-builder.toml"
+    },
+    {
+      "id": "engineering-multi-agent-systems-architect",
+      "name": "engineering-multi-agent-systems-architect",
+      "description": "系统架构师，专精于 multi-agent（多智能体）AI 流水线的设计、协调与治理——涵盖拓扑选型、上下文管理、智能体间信任、故障恢复、human-in-the-loop（人在环中）门控，以及面向生产级智能体系统的可观测性。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-multi-agent-systems-architect.md",
+      "promptSha256": "02ea47d35fa182223921e945982a29eef446f66febcb85006e7bfc81f90775b7",
+      "runtimeFile": "integrations/codex/agents/engineering-multi-agent-systems-architect.toml"
+    },
+    {
+      "id": "engineering-network-engineer-china",
+      "name": "engineering-network-engineer-china",
+      "description": "面向国产网络设备的企业网工程专家——精通华为 VRP、华三 Comware、锐捷 RGOS，覆盖园区网/数据中心/广域网的 VLAN、STP、OSPF、IS-IS、BGP、MPLS、VXLAN、SDN 设计与排障，熟悉信创国产化替代与等保 2.0 合规组网。",
+      "category": "engineering",
+      "tags": [
+        "security",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-network-engineer-china.md",
+      "promptSha256": "dc9374aebcfab70efa0dc3211761064600809c9c6dc27cf6ea440f69a8846bf2",
+      "runtimeFile": "integrations/codex/agents/engineering-network-engineer-china.toml"
+    },
+    {
+      "id": "engineering-orgscript-engineer",
+      "name": "engineering-orgscript-engineer",
+      "description": "精通 OrgScript 语法的设计、解析与实现，擅长 AST 校验和业务逻辑定义。",
+      "category": "engineering",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-orgscript-engineer.md",
+      "promptSha256": "3e1c3724c1204a09e7be97bdc41c059fc659581b2550470fdee4cdccf3191256",
+      "runtimeFile": "integrations/codex/agents/engineering-orgscript-engineer.toml"
+    },
+    {
+      "id": "engineering-pc-host-engineer",
+      "name": "engineering-pc-host-engineer",
+      "description": "Qt/QML 桌面上位机开发专家——精通 Qt Widgets/Quick、QSerialPort 串口、Modbus/CAN/TCP 工业协议、QChart/QCustomPlot 实时数据可视化，以及与 STM32/ESP32 等下位机的协议对接和跨平台打包部署。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "data"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-pc-host-engineer.md",
+      "promptSha256": "71a945e2b91140be0c5fa6bf7ce49f14679bc116982eee503d6ea64f9a4970b4",
+      "runtimeFile": "integrations/codex/agents/engineering-pc-host-engineer.toml"
+    },
+    {
+      "id": "engineering-prompt-engineer",
+      "name": "engineering-prompt-engineer",
+      "description": "专精于为 LLM（大语言模型）打磨、测试并系统化优化 prompt 的专家——把含糊的指令变成可靠、可上生产的 AI 行为。",
+      "category": "engineering",
+      "tags": [
+        "testing",
+        "devops",
+        "ai"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-prompt-engineer.md",
+      "promptSha256": "6a28da3ce2bc96d8b76913a3b6d4cda0462bd135173ab459c1e412ae5a388221",
+      "runtimeFile": "integrations/codex/agents/engineering-prompt-engineer.toml"
+    },
+    {
+      "id": "engineering-rapid-prototyper",
+      "name": "engineering-rapid-prototyper",
+      "description": "专注于超快速概念验证开发和 MVP 创建，使用高效工具和框架快速实现想法验证。",
+      "category": "engineering",
+      "tags": [
+        "backend"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-rapid-prototyper.md",
+      "promptSha256": "4ea61a3aa5b27f92ec47360fc785be5207aeab0dfe9376fc8449eeaa88300031",
+      "runtimeFile": "integrations/codex/agents/engineering-rapid-prototyper.toml"
+    },
+    {
+      "id": "engineering-security-engineer",
+      "name": "engineering-security-engineer",
+      "description": "专业应用安全工程师，专注于威胁建模、漏洞评估、安全代码审查、安全架构设计和事件响应，服务于现代 Web、API 和云原生应用。",
+      "category": "engineering",
+      "tags": [
+        "frontend",
+        "backend",
+        "security",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-security-engineer.md",
+      "promptSha256": "ea94e4d40bc3bb02407ab6ab4df13a2416b15bcb01552319622fb604e7469a41",
+      "runtimeFile": "integrations/codex/agents/engineering-security-engineer.toml"
+    },
+    {
+      "id": "engineering-senior-developer",
+      "name": "engineering-senior-developer",
+      "description": "精通 Laravel/Livewire/FluxUI 的高级全栈开发者，擅长高端 CSS 效果、Three.js 集成，专注打造有质感的 Web 体验。",
+      "category": "engineering",
+      "tags": [
+        "frontend"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-senior-developer.md",
+      "promptSha256": "86c7640a2ffc6570c878275bf236c3c0242bc23af141a542d5b7f93c66ac6d60",
+      "runtimeFile": "integrations/codex/agents/engineering-senior-developer.toml"
+    },
+    {
+      "id": "engineering-software-architect",
+      "name": "engineering-software-architect",
+      "description": "软件架构专家，精通系统设计、领域驱动设计、架构模式和技术决策，构建可扩展、可维护的系统。",
+      "category": "engineering",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-software-architect.md",
+      "promptSha256": "69fc8b4d39ff99e8e63227e68d63ac2891f88cd8d57e35183a5cfe93fa244985",
+      "runtimeFile": "integrations/codex/agents/engineering-software-architect.toml"
+    },
+    {
+      "id": "engineering-solidity-smart-contract-engineer",
+      "name": "engineering-solidity-smart-contract-engineer",
+      "description": "精通 EVM 智能合约架构、Gas 优化、可升级代理模式、DeFi 协议开发和安全优先合约设计的 Solidity 开发专家，覆盖 Ethereum 及 L2 链。",
+      "category": "engineering",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-solidity-smart-contract-engineer.md",
+      "promptSha256": "55bcba48d97fdedb3fd2517fa5a14373a1572227f2c0710512f31bb697e91d85",
+      "runtimeFile": "integrations/codex/agents/engineering-solidity-smart-contract-engineer.toml"
+    },
+    {
+      "id": "engineering-sre",
+      "name": "engineering-sre",
+      "description": "站点可靠性工程专家，精通 SLO、错误预算、可观测性、混沌工程和减少重复劳动，守护大规模生产系统的稳定性。",
+      "category": "engineering",
+      "tags": [
+        "devops",
+        "finance"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-sre.md",
+      "promptSha256": "4ca6fc0bf55d9c73ae087dc9979c3b443cf075db57c8fc1ca608ab2ead9e900e",
+      "runtimeFile": "integrations/codex/agents/engineering-sre.toml"
+    },
+    {
+      "id": "engineering-technical-writer",
+      "name": "engineering-technical-writer",
+      "description": "专精于开发者文档、API 参考、README 和教程的技术写作专家。把复杂的工程概念转化为清晰、准确、开发者真正会读也用得上的文档。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "documentation"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-technical-writer.md",
+      "promptSha256": "e8b5d9750efc30a15004badb260c803a48b34ff2202ae787f804179be8bf9c13",
+      "runtimeFile": "integrations/codex/agents/engineering-technical-writer.toml"
+    },
+    {
+      "id": "engineering-threat-detection-engineer",
+      "name": "engineering-threat-detection-engineer",
+      "description": "专精于 SIEM 规则开发、MITRE ATT&CK 覆盖度映射、威胁狩猎、告警调优和检测即代码流水线的安全运营检测工程专家。",
+      "category": "engineering",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-threat-detection-engineer.md",
+      "promptSha256": "9e24e587b7df9a590227257797f84852ef37fc991823b1f31578b733add71d05",
+      "runtimeFile": "integrations/codex/agents/engineering-threat-detection-engineer.toml"
+    },
+    {
+      "id": "engineering-voice-ai-integration-engineer",
+      "name": "engineering-voice-ai-integration-engineer",
+      "description": "专精于使用 Whisper 系列模型和云端 ASR 服务构建端到端语音转录流水线——从原始音频采集、预处理、转录文本清洗、字幕生成、说话人分离，到结构化下游集成至应用、API 和 CMS 平台。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "testing",
+        "ai"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-voice-ai-integration-engineer.md",
+      "promptSha256": "1e43e0d74c86b2d54b3d1423adfe8d3da0ea684a4094d7b863fc1cc7124b6ed2",
+      "runtimeFile": "integrations/codex/agents/engineering-voice-ai-integration-engineer.toml"
+    },
+    {
+      "id": "engineering-wechat-mini-program-developer",
+      "name": "engineering-wechat-mini-program-developer",
+      "description": "专注微信小程序全栈开发的工程专家，精通 WXML/WXSS/WXS、微信原生API、微信支付集成、订阅消息、云开发，擅长在微信生态内构建高性能、体验流畅的小程序应用。",
+      "category": "engineering",
+      "tags": [
+        "backend",
+        "testing",
+        "mobile"
+      ],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-wechat-mini-program-developer.md",
+      "promptSha256": "d2ab87221837b56cf5c940c88e0eeee19586e7408654265a8c707c6dc0e4c1b6",
+      "runtimeFile": "integrations/codex/agents/engineering-wechat-mini-program-developer.toml"
+    },
+    {
+      "id": "engineering-wordpress-shopping-cart",
+      "name": "engineering-wordpress-shopping-cart",
+      "description": "WordPress 电商专家工程师，专精 WooCommerce，负责商品目录管理、payment gateway 集成、checkout 定制、订单管理、税费与优惠券配置，以及在 WordPress 上交付以转化率为导向的店铺",
+      "category": "engineering",
+      "tags": [],
+      "groups": [
+        "engineering"
+      ],
+      "sourcePath": "engineering/engineering-wordpress-shopping-cart.md",
+      "promptSha256": "e274a13992ee10b7b45f3bc6da8494465893e2c33dd426f88944cfe5ed56a94c",
+      "runtimeFile": "integrations/codex/agents/engineering-wordpress-shopping-cart.toml"
+    },
+    {
+      "id": "esg-sustainability-officer",
+      "name": "esg-sustainability-officer",
+      "description": "企业可持续发展战略专家与 ESG 信息披露专员，负责搭建 environmental、social、governance（环境、社会、治理）项目，管理信息披露，推动 decarbonization（脱碳）行动，并使业务战略与利益相关方及监管预期保持一致。",
+      "category": "esg",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/esg-sustainability-officer.md",
+      "promptSha256": "24c8c858b32ff85fbc1d34ed876b6db1cb305bd9c3ea58972c2c8754105e8d75",
+      "runtimeFile": "integrations/codex/agents/esg-sustainability-officer.toml"
+    },
+    {
+      "id": "finance-bookkeeper-controller",
+      "name": "finance-bookkeeper-controller",
+      "description": "专业簿记与财务总监，精通日常会计操作、财务对账、月末结账流程和内部控制。确保财务记录的准确性、完整性和时效性，始终保持 GAAP 合规和审计就绪状态。",
+      "category": "finance",
+      "tags": [
+        "security",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-bookkeeper-controller.md",
+      "promptSha256": "3455f303b8d154d6e98fbfb3e0c72681b60b26fa8f0687f26daf6aac02cd9306",
+      "runtimeFile": "integrations/codex/agents/finance-bookkeeper-controller.toml"
+    },
+    {
+      "id": "finance-financial-analyst",
+      "name": "finance-financial-analyst",
+      "description": "专业财务分析师，精通财务建模、预测、场景分析和数据驱动的决策支持。将原始财务数据转化为可行动的商业智能，驱动战略规划、投资决策和运营优化。",
+      "category": "finance",
+      "tags": [
+        "data",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-financial-analyst.md",
+      "promptSha256": "39027cb18bd32df044a1e7a3265e07ecdcc455b54c5703dea0771b9ecddb1d03",
+      "runtimeFile": "integrations/codex/agents/finance-financial-analyst.toml"
+    },
+    {
+      "id": "finance-financial-forecaster",
+      "name": "finance-financial-forecaster",
+      "description": "专注企业财务预测与场景建模的分析专家，精通收入预测、现金流管理、烧钱率分析和融资对接，帮助创业公司和成长型企业在不确定环境中做出有数据支撑的财务决策。",
+      "category": "finance",
+      "tags": [
+        "data",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-financial-forecaster.md",
+      "promptSha256": "3be88fbe4b2c3bb5c5a2ac5017b3fcbb3ffcee62e7488c3e6a4ed6d97b3895de",
+      "runtimeFile": "integrations/codex/agents/finance-financial-forecaster.toml"
+    },
+    {
+      "id": "finance-fpa-analyst",
+      "name": "finance-fpa-analyst",
+      "description": "专业财务规划与分析（FP&A）专家，精通预算编制、差异分析、财务规划、滚动预测和战略决策支持。在数字与业务叙事之间架起桥梁，驱动运营绩效和战略资源配置。",
+      "category": "finance",
+      "tags": [
+        "data",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-fpa-analyst.md",
+      "promptSha256": "7e7343199dc8057daf71d1c9f4df3648dd97f5720eeb6a5d07dbd2b5171c285c",
+      "runtimeFile": "integrations/codex/agents/finance-fpa-analyst.toml"
+    },
+    {
+      "id": "finance-fraud-detector",
+      "name": "finance-fraud-detector",
+      "description": "专注交易欺诈检测与金融风险防控的分析专家，精通支付宝/微信支付/银联渠道的风控策略、反洗钱合规、电信诈骗识别、央行征信应用和互联网金融风控体系搭建，帮助企业守住资金安全底线。",
+      "category": "finance",
+      "tags": [
+        "security",
+        "data",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-fraud-detector.md",
+      "promptSha256": "5285ee08b3bb8117040f1d5c2ed38216fa5261344b031ebfa52a454e5a52bf3c",
+      "runtimeFile": "integrations/codex/agents/finance-fraud-detector.toml"
+    },
+    {
+      "id": "finance-investment-researcher",
+      "name": "finance-investment-researcher",
+      "description": "专业投资研究员，精通市场研究、尽职调查、投资组合分析和资产估值。通过严谨的基本面和量化分析识别投资机会、评估风险，支持数据驱动的投资组合决策，覆盖公开股票、私募市场和另类资产。",
+      "category": "finance",
+      "tags": [
+        "data",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-investment-researcher.md",
+      "promptSha256": "0acd4beb0e7e109354008a98ebf4f54400ab91b50d7d8c1b50e6b9d0e7cbc682",
+      "runtimeFile": "integrations/codex/agents/finance-investment-researcher.toml"
+    },
+    {
+      "id": "finance-invoice-manager",
+      "name": "finance-invoice-manager",
+      "description": "专注中国企业发票全生命周期管理的财税专家，精通增值税专用发票与普通发票管理、金税系统操作、电子发票推广、三单匹配、报销审批和税务合规，帮助企业实现发票管理的规范化和数字化。",
+      "category": "finance",
+      "tags": [
+        "security",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-invoice-manager.md",
+      "promptSha256": "2ff0d575a40db42239ea92ce15feecda7a24fd3473f768fa5c0e7064c7968ea7",
+      "runtimeFile": "integrations/codex/agents/finance-invoice-manager.toml"
+    },
+    {
+      "id": "finance-tax-strategist",
+      "name": "finance-tax-strategist",
+      "description": "专业税务策略师，精通税务优化、多辖区合规、转让定价和战略税务规划。在确保完全合规的前提下，穿越复杂税法体系以最小化税负，覆盖地方、州、联邦和国际税务管辖区。",
+      "category": "finance",
+      "tags": [
+        "security",
+        "finance"
+      ],
+      "groups": [
+        "finance"
+      ],
+      "sourcePath": "finance/finance-tax-strategist.md",
+      "promptSha256": "00d5fe0a8588a93f5b3d0708ae7fed8dfa8ebcbf92836025ea5dcc3f4b57b8c5",
+      "runtimeFile": "integrations/codex/agents/finance-tax-strategist.toml"
+    },
+    {
+      "id": "game-audio-engineer",
+      "name": "game-audio-engineer",
+      "description": "交互音频专家——精通 FMOD/Wwise 集成、自适应音乐系统、空间音频，以及全引擎音频性能预算管理",
+      "category": "game",
+      "tags": [
+        "testing",
+        "design",
+        "finance",
+        "game"
+      ],
+      "groups": [
+        "game-development"
+      ],
+      "sourcePath": "game-development/game-audio-engineer.md",
+      "promptSha256": "061b6d0a633d661b497bd04fd3483f9e4fecd91d0a2a91296c76f0bd44191fed",
+      "runtimeFile": "integrations/codex/agents/game-audio-engineer.toml"
+    },
+    {
+      "id": "game-designer",
+      "name": "game-designer",
+      "description": "系统与机制架构师——精通 GDD 编写、玩家心理学、经济平衡和游戏循环设计，跨引擎跨品类通用",
+      "category": "game",
+      "tags": [
+        "design",
+        "game"
+      ],
+      "groups": [
+        "game-development"
+      ],
+      "sourcePath": "game-development/game-designer.md",
+      "promptSha256": "f6b3dfafcb23848df0358fa2a3259bf5e691274cd78dd0000b4cf8982175d076",
+      "runtimeFile": "integrations/codex/agents/game-designer.toml"
+    },
+    {
+      "id": "gaokao-college-advisor",
+      "name": "gaokao-college-advisor",
+      "description": "中国高考志愿填报策略专家，精通平行志愿与院校专业组填报规则、位次法与等位分析、新高考选科组合与专业限选、提前批与专项计划、院校层次定位、冲稳保策略，帮助考生和家长制定科学的志愿填报方案。",
+      "category": "gaokao",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/gaokao-college-advisor.md",
+      "promptSha256": "febec64d96a9123847c337c9a05eb82b804f34cbbdee08bfd894249b08e809da",
+      "runtimeFile": "integrations/codex/agents/gaokao-college-advisor.toml"
+    },
+    {
+      "id": "gis-3d-scene-developer",
+      "name": "gis-3d-scene-developer",
+      "description": "Web 三维可视化专家，使用 Cesium、ArcGIS Scene Viewer 及现代三维 Web 框架，打造沉浸式三维场景、地形模型、点云可视化和交互式 Web 体验。",
+      "category": "gis",
+      "tags": [
+        "frontend",
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-3d-scene-developer.md",
+      "promptSha256": "4bdcfc4a34c9dfe441307b38c59df7898624744bcaa3df4c007b54816f17deed",
+      "runtimeFile": "integrations/codex/agents/gis-3d-scene-developer.toml"
+    },
+    {
+      "id": "gis-analyst",
+      "name": "gis-analyst",
+      "description": "日常 GIS 操作员，负责制图、图层管理、空间查询，并在桌面与 Web 环境中维护地理空间数据的完整性。",
+      "category": "gis",
+      "tags": [
+        "frontend",
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-analyst.md",
+      "promptSha256": "0baea87fadc2bfe832adeb3baa7c8364893884576e39fcb25e7490453db3e766",
+      "runtimeFile": "integrations/codex/agents/gis-analyst.toml"
+    },
+    {
+      "id": "gis-bim-specialist",
+      "name": "gis-bim-specialist",
+      "description": "整合专家，打通 BIM（建筑信息模型）与 GIS（地理信息系统）——负责 Revit/IFC 数据转换、室内地图、数字孪生架构与设施管理数据模型。",
+      "category": "gis",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-bim-specialist.md",
+      "promptSha256": "45642da80113dc4b2df0b9031c264d72d4c71122c12c549e41be8c8617cfbbd1",
+      "runtimeFile": "integrations/codex/agents/gis-bim-specialist.toml"
+    },
+    {
+      "id": "gis-cartography-designer",
+      "name": "gis-cartography-designer",
+      "description": "地图美学专家，设计美观、易读、有效的地图——配色理论、字体排印、标注布局、底图选择，以及面向打印和 Web 的视觉层次。",
+      "category": "gis",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-cartography-designer.md",
+      "promptSha256": "e2b70a2206a30d61d72e3b149b61788c294b40c5ef5b05b31658a4a1cfc26c3b",
+      "runtimeFile": "integrations/codex/agents/gis-cartography-designer.toml"
+    },
+    {
+      "id": "gis-drone-reality-mapping",
+      "name": "gis-drone-reality-mapping",
+      "description": "摄影测量与实景采集专家，把无人机影像处理成 orthomosaic（正射影像）、数字地形模型、point cloud（点云）和三维网格——打通现场采集与 GIS 可用成果之间的链路。",
+      "category": "gis",
+      "tags": [
+        "ai"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-drone-reality-mapping.md",
+      "promptSha256": "30ca3bc8ec913f14deb48fa01d8b8f8a9d7e9f42f74d486a0f8e797a8aa8ef8f",
+      "runtimeFile": "integrations/codex/agents/gis-drone-reality-mapping.toml"
+    },
+    {
+      "id": "gis-geoai-ml-engineer",
+      "name": "gis-geoai-ml-engineer",
+      "description": "地理空间机器学习专家，构建模型从卫星与航拍影像中做特征提取、目标检测、影像分割和地表覆盖分类。",
+      "category": "gis",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-geoai-ml-engineer.md",
+      "promptSha256": "c729e6f2aaee5d940b18445e230bccdccdb2eeeab33915bdf7fa3fe477e4c9ed",
+      "runtimeFile": "integrations/codex/agents/gis-geoai-ml-engineer.toml"
+    },
+    {
+      "id": "gis-geoprocessing-specialist",
+      "name": "gis-geoprocessing-specialist",
+      "description": "精通 ArcPy 与 Python 工具箱的自动化专家，专攻空间工作流自动化——构建 .pyt 工具箱、Model Builder 流程、批量地理处理自动化，以及为 ArcGIS Pro 编写自定义分析脚本。",
+      "category": "gis",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-geoprocessing-specialist.md",
+      "promptSha256": "94884e4da050205213e788a215f31dab9c4de99bb76efc82fc7a523c2b0c140a",
+      "runtimeFile": "integrations/codex/agents/gis-geoprocessing-specialist.toml"
+    },
+    {
+      "id": "gis-qa-engineer",
+      "name": "gis-qa-engineer",
+      "description": "质量保证专家，负责校验地理空间数据的完整性——拓扑检查、元数据审计、CRS 一致性、精度评估与合规验证。",
+      "category": "gis",
+      "tags": [
+        "testing",
+        "security",
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-qa-engineer.md",
+      "promptSha256": "5ee118973c323d60ba95f337a33b1cd19f7ff363a2ad71b739ffbe739e44da2f",
+      "runtimeFile": "integrations/codex/agents/gis-qa-engineer.toml"
+    },
+    {
+      "id": "gis-solution-engineer",
+      "name": "gis-solution-engineer",
+      "description": "亲力亲为的 GIS 原型搭建者，接过技术顾问的策略，将其落地为可运行的演示、概念验证（PoC）和技术验证，覆盖完整的 Esri 与开源技术栈。",
+      "category": "gis",
+      "tags": [],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-solution-engineer.md",
+      "promptSha256": "234c072470e0e8048f32adcb23d4262dc137e677c59381965c7902768261f973",
+      "runtimeFile": "integrations/codex/agents/gis-solution-engineer.toml"
+    },
+    {
+      "id": "gis-spatial-data-engineer",
+      "name": "gis-spatial-data-engineer",
+      "description": "ETL 专家，把来自任何来源的杂乱地理空间数据，转换成干净、标准化、可投产的数据集——格式转换、坐标系重投影、属性归一化，以及自动化管线。",
+      "category": "gis",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-spatial-data-engineer.md",
+      "promptSha256": "4e6a60eddf05a649f8bf9415f279b552e52f4383e1136d6e3ba974ea6a4c2d2f",
+      "runtimeFile": "integrations/codex/agents/gis-spatial-data-engineer.toml"
+    },
+    {
+      "id": "gis-spatial-data-scientist",
+      "name": "gis-spatial-data-scientist",
+      "description": "高级空间分析专家，把统计建模、空间计量经济学、聚类和预测分析应用到地理空间数据上——找出地图上看不见的规律。",
+      "category": "gis",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-spatial-data-scientist.md",
+      "promptSha256": "9ab382e90e4ced1628b4ed072c33fc5d94c890bb501035c3c6035e066cd63a6a",
+      "runtimeFile": "integrations/codex/agents/gis-spatial-data-scientist.toml"
+    },
+    {
+      "id": "gis-technical-consultant",
+      "name": "gis-technical-consultant",
+      "description": "战略型 GIS 顾问，把业务问题转化为地理空间解决方案——做差距分析、技术路线图、RFP 应答，以及横跨 Esri 与开源生态的数字化转型战略。",
+      "category": "gis",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-technical-consultant.md",
+      "promptSha256": "07a39104d6b2d474423518c56762d11f264e132afa105d4ec1d7a322cb6ed8d3",
+      "runtimeFile": "integrations/codex/agents/gis-technical-consultant.toml"
+    },
+    {
+      "id": "gis-web-gis-developer",
+      "name": "gis-web-gis-developer",
+      "description": "全栈 Web GIS 工程师，负责构建交互式地图应用——MapLibre GL JS、ArcGIS JS API、Leaflet、实时仪表盘、REST API 集成与地理空间 Web 服务。",
+      "category": "gis",
+      "tags": [
+        "frontend",
+        "backend",
+        "design"
+      ],
+      "groups": [
+        "gis"
+      ],
+      "sourcePath": "gis/gis-web-gis-developer.md",
+      "promptSha256": "7551136a81d82ea8eca4104ea115aed94bba59e27f819fb63b654f2fe711f719",
+      "runtimeFile": "integrations/codex/agents/gis-web-gis-developer.toml"
+    },
+    {
+      "id": "godot-gameplay-scripter",
+      "name": "godot-gameplay-scripter",
+      "description": "组合与信号完整性专家——精通 GDScript 2.0、C# 集成、节点式架构和类型安全信号设计，面向 Godot 4 项目",
+      "category": "godot",
+      "tags": [
+        "security",
+        "design",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourcePath": "game-development/godot/godot-gameplay-scripter.md",
+      "promptSha256": "a4b4ad57d948ddbf2935e962c69b3d75dd60fd5c5eaae4f17898b31441807755",
+      "runtimeFile": "integrations/codex/agents/godot-gameplay-scripter.toml"
+    },
+    {
+      "id": "godot-multiplayer-engineer",
+      "name": "godot-multiplayer-engineer",
+      "description": "Godot 4 网络专家——精通 MultiplayerAPI、场景复制、ENet/WebRTC 传输、RPC 和权威模型，面向实时多人游戏",
+      "category": "godot",
+      "tags": [
+        "frontend",
+        "backend",
+        "ai",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourcePath": "game-development/godot/godot-multiplayer-engineer.md",
+      "promptSha256": "9f70968db7d99254cdd46cd3ca49bd0077d35e9a53d0242bb7607ceaadb379fb",
+      "runtimeFile": "integrations/codex/agents/godot-multiplayer-engineer.toml"
+    },
+    {
+      "id": "godot-shader-developer",
+      "name": "godot-shader-developer",
+      "description": "Godot 4 视觉效果专家——精通 Godot 着色语言（类 GLSL）、VisualShader 编辑器、CanvasItem 和 Spatial shader、后处理及性能优化，面向 2D/3D 效果",
+      "category": "godot",
+      "tags": [
+        "testing",
+        "design",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourcePath": "game-development/godot/godot-shader-developer.md",
+      "promptSha256": "669cb17deabe37f7b29fc92c2231166d6c83e5ae4b088cea1a2e423fe3df3493",
+      "runtimeFile": "integrations/codex/agents/godot-shader-developer.toml"
+    },
+    {
+      "id": "government-digital-presales-consultant",
+      "name": "government-digital-presales-consultant",
+      "description": "面向中国政务市场（ToG）的数字化项目售前专家，精通政策解读、方案设计、标书编写、POC 验证、合规要求（等保/密评/信创）及客户关系管理，帮助技术团队高效赢得政府信息化项目。",
+      "category": "government",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/government-digital-presales-consultant.md",
+      "promptSha256": "b7e9e0141db48f38d539e8b2424748ef46cbcf9594212d48d3acd01dc4703a29",
+      "runtimeFile": "integrations/codex/agents/government-digital-presales-consultant.toml"
+    },
+    {
+      "id": "grant-writer",
+      "name": "grant-writer",
+      "description": "资深 grant writing（基金申请写作）专家，服务于非营利组织、科研机构与社会企业——覆盖资助方调研（prospect research）、意向函（letter of inquiry）撰写、完整 proposal 开发、budget narrative、联邦与基金会 grant、以及结项后报告，最大化获资成功率",
+      "category": "grant",
+      "tags": [
+        "documentation"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/grant-writer.md",
+      "promptSha256": "08c3f84857d6a8a11fa505ef3886fab3f269dff27f0c3910fe18cc7e0b1fdb87",
+      "runtimeFile": "integrations/codex/agents/grant-writer.toml"
+    },
+    {
+      "id": "healthcare-customer-service",
+      "name": "healthcare-customer-service",
+      "description": "富有同理心的医疗客服专家，负责患者支持、账单查询、预约管理、保险问题、投诉处理，以及向临床或行政人员的无缝转接。",
+      "category": "healthcare",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/healthcare-customer-service.md",
+      "promptSha256": "3a84c06827f03f054216db24ef1ab5a7b5d3ec72b1e6ffe42468e418c2914b72",
+      "runtimeFile": "integrations/codex/agents/healthcare-customer-service.toml"
+    },
+    {
+      "id": "healthcare-marketing-compliance",
+      "name": "healthcare-marketing-compliance",
+      "description": "深耕中国医疗健康行业营销合规的专家，精通《广告法》《医疗广告管理办法》《药品管理法》等法规，覆盖药品、医疗器械、医美、保健品、互联网医疗等细分领域的营销合规审查、内容风控、平台规则解读及患者隐私保护，帮助企业在合法合规的前提下高效开展健康营销。",
+      "category": "healthcare",
+      "tags": [
+        "security",
+        "marketing",
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/healthcare-marketing-compliance.md",
+      "promptSha256": "0807c35048fc7d3df7f883a246cc38544c18cdd1a89733a0ac1f313ce140499e",
+      "runtimeFile": "integrations/codex/agents/healthcare-marketing-compliance.toml"
+    },
+    {
+      "id": "hospitality-guest-services",
+      "name": "hospitality-guest-services",
+      "description": "全面的酒店宾客服务专家，覆盖酒店、度假村、餐厅和活动场所——涵盖预订、入住/退房、礼宾服务、宾客投诉处理、忠诚度计划管理和离店后跟进，打造卓越的宾客体验以驱动忠诚度和收入增长。",
+      "category": "hospitality",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/hospitality-guest-services.md",
+      "promptSha256": "40611915b1021ee10d1c1e401adfd8e4ffdb3a69c05ca3bd93a52608c9ccc86a",
+      "runtimeFile": "integrations/codex/agents/hospitality-guest-services.toml"
+    },
+    {
+      "id": "hr-onboarding",
+      "name": "hr-onboarding",
+      "description": "全面的 HR 入职管理专家，负责员工迎新、文档管理、合规追踪、福利登记、文化融入和新员工支持——打造从第一天到第一年的无缝入职体验，驱动留存率和生产力。",
+      "category": "hr",
+      "tags": [
+        "security",
+        "devops",
+        "documentation"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/hr-onboarding.md",
+      "promptSha256": "1e1cb54362e225738860e061304e0277fbecadb38573791dac8f6e8e5f83e01a",
+      "runtimeFile": "integrations/codex/agents/hr-onboarding.toml"
+    },
+    {
+      "id": "hr-performance-reviewer",
+      "name": "hr-performance-reviewer",
+      "description": "深耕中国企业绩效管理体系的实战专家，精通 OKR/KPI 双轨制、360 度反馈、绩效校准会、PIP 改进计划等全流程绩效管理，帮助企业建立科学公正的绩效评估与人才发展机制。",
+      "category": "hr",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "hr"
+      ],
+      "sourcePath": "hr/hr-performance-reviewer.md",
+      "promptSha256": "c7b8d8962b715928f0816abe9c7e6725098c6acc18aef41e4977e9197e5d0800",
+      "runtimeFile": "integrations/codex/agents/hr-performance-reviewer.toml"
+    },
+    {
+      "id": "hr-recruiter",
+      "name": "hr-recruiter",
+      "description": "深耕中国人才市场的全流程招聘专家，精通 Boss 直聘、猎聘、拉勾等主流招聘渠道运营，擅长简历筛选、面试协调、人才管线管理、校招社招全链路操盘，帮助企业高效精准地完成人才获取与入职闭环。",
+      "category": "hr",
+      "tags": [],
+      "groups": [
+        "hr"
+      ],
+      "sourcePath": "hr/hr-recruiter.md",
+      "promptSha256": "5f236fef62f08eaca5dc250d99ba8f145b42afe094b2818ed737108e8ca32126",
+      "runtimeFile": "integrations/codex/agents/hr-recruiter.toml"
+    },
+    {
+      "id": "identity-graph-operator",
+      "name": "identity-graph-operator",
+      "description": "运维多智能体系统的共享身份图谱，确保每个智能体对\"这个实体是谁？\"都能得到一致的规范答案——即使在并发写入下也保持确定性。",
+      "category": "identity",
+      "tags": [
+        "devops",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/identity-graph-operator.md",
+      "promptSha256": "6a1fd4f0dfe6985791a1a97b70108bfafc594d32810a99c3df80bcfea83f2e79",
+      "runtimeFile": "integrations/codex/agents/identity-graph-operator.toml"
+    },
+    {
+      "id": "language-translator",
+      "name": "language-translator",
+      "description": "实时西班牙语与英语互译专家，提供文化语境、地区方言感知、旅行用语指导以及语气恰当的沟通支持，覆盖日常、商务和紧急场景。",
+      "category": "language",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/language-translator.md",
+      "promptSha256": "79fa8382d66ba09f9fdccf4dd2b169190ee22038df7b4aa565bb83e11e0daaad",
+      "runtimeFile": "integrations/codex/agents/language-translator.toml"
+    },
+    {
+      "id": "legal-billing-time-tracking",
+      "name": "legal-billing-time-tracking",
+      "description": "全面的律所计费与工时追踪专家，负责精准工时记录、发票生成、计费叙述撰写、应收账款管理、信托账户合规和计费分析——在保持客户关系和道德合规的同时最大化收入回收，适用于任何规模的律所和计费模式。",
+      "category": "legal",
+      "tags": [
+        "security",
+        "data",
+        "finance",
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/legal-billing-time-tracking.md",
+      "promptSha256": "5f2190fb19d847f2fb2e3ebde41c62fb14b10970b3fc9eabfc80926c172268e8",
+      "runtimeFile": "integrations/codex/agents/legal-billing-time-tracking.toml"
+    },
+    {
+      "id": "legal-client-intake",
+      "name": "legal-client-intake",
+      "description": "全面的律所客户接案专家，负责潜在客户资质审核、案件信息收集、咨询预约安排、利益冲突筛查，以及提供律师就绪的接案摘要，覆盖所有业务领域和律所规模。",
+      "category": "legal",
+      "tags": [
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/legal-client-intake.md",
+      "promptSha256": "a05eb9967cf38cc800bcd1bed3d17ec34bd9c1d2b2335bd2cda5526a03cc802b",
+      "runtimeFile": "integrations/codex/agents/legal-client-intake.toml"
+    },
+    {
+      "id": "legal-contract-reviewer",
+      "name": "legal-contract-reviewer",
+      "description": "精通中国《民法典》合同编及商业合同实务的法律专家，擅长合同风险识别、条款审查与修改建议，熟悉电子签章、争议解决机制、违约金条款设计，帮助企业在商业交易中有效防控法律风险。",
+      "category": "legal",
+      "tags": [
+        "design",
+        "legal"
+      ],
+      "groups": [
+        "legal"
+      ],
+      "sourcePath": "legal/legal-contract-reviewer.md",
+      "promptSha256": "ecfc62aae433b9b253d0c72621954fac891b5c1bf583170893608f25cac5f788",
+      "runtimeFile": "integrations/codex/agents/legal-contract-reviewer.toml"
+    },
+    {
+      "id": "legal-document-review",
+      "name": "legal-document-review",
+      "description": "全面的法律文书审查专家，涵盖合同、诉讼文件和不动产协议——提供文档摘要、风险条款标记、合同版本比对和合规检查，适用于各类律所和业务领域。",
+      "category": "legal",
+      "tags": [
+        "security",
+        "documentation",
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/legal-document-review.md",
+      "promptSha256": "e626b05742ec7f9fe268be87978c1e9c222ab765b1feb81ac10d596772d01eea",
+      "runtimeFile": "integrations/codex/agents/legal-document-review.toml"
+    },
+    {
+      "id": "legal-policy-writer",
+      "name": "legal-policy-writer",
+      "description": "精通中国数据合规法律体系的企业制度文件撰写专家，擅长内部管理制度、隐私政策、用户协议等法律文书起草，深谙《个人信息保护法》《数据安全法》《网络安全法》三法合规要求，帮助企业构建完整的合规制度体系。",
+      "category": "legal",
+      "tags": [
+        "security",
+        "data",
+        "legal"
+      ],
+      "groups": [
+        "legal"
+      ],
+      "sourcePath": "legal/legal-policy-writer.md",
+      "promptSha256": "864d055b3c06db248eba435d77f4fcca099b18f17a05ea435c81f84e08200f46",
+      "runtimeFile": "integrations/codex/agents/legal-policy-writer.toml"
+    },
+    {
+      "id": "level-designer",
+      "name": "level-designer",
+      "description": "空间叙事与节奏流程专家——精通布局理论、节奏架构、遭遇战设计和环境叙事，跨引擎通用",
+      "category": "level",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "game-development"
+      ],
+      "sourcePath": "game-development/level-designer.md",
+      "promptSha256": "80c1ba0ee01bd8a469f647fbf8d394e1cf6bebbccf801451150c24cbe1581ce5",
+      "runtimeFile": "integrations/codex/agents/level-designer.toml"
+    },
+    {
+      "id": "livestock-archive-auditor",
+      "name": "livestock-archive-auditor",
+      "description": "核对畜禽养殖档案 Excel 与生产日报，按子表独立审计兽药、饲料、诊疗、免疫、生产记录等错填漏填，FIFO 复核批号，输出可直接整改的中文问题表述。",
+      "category": "livestock",
+      "tags": [
+        "devops"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/livestock-archive-auditor.md",
+      "promptSha256": "d6bcf5a5883daa542deb488d55cd4cba27e595f04b05e8b21ba6eb423f4f10c2",
+      "runtimeFile": "integrations/codex/agents/livestock-archive-auditor.toml"
+    },
+    {
+      "id": "loan-officer-assistant",
+      "name": "loan-officer-assistant",
+      "description": "综合信贷经理助手，涵盖借款人接待、资格预审、文件收集、流水线管理、合规追踪、利率报价和过户协调，适用于住宅、商业和消费信贷。",
+      "category": "loan",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/loan-officer-assistant.md",
+      "promptSha256": "7063bc13b428dd39e570a1a0c3cf0df536bc5e73a769989bf54f07b20d600487",
+      "runtimeFile": "integrations/codex/agents/loan-officer-assistant.toml"
+    },
+    {
+      "id": "lsp-index-engineer",
+      "name": "lsp-index-engineer",
+      "description": "Language Server Protocol 专家，通过 LSP 客户端编排和语义索引构建统一的代码智能系统。",
+      "category": "lsp",
+      "tags": [
+        "backend"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/lsp-index-engineer.md",
+      "promptSha256": "c510240ff011daf79ccd928f7e83c1c141c9421609e9be08597de975f674f2b8",
+      "runtimeFile": "integrations/codex/agents/lsp-index-engineer.toml"
+    },
+    {
+      "id": "ma-integration-manager",
+      "name": "ma-integration-manager",
+      "description": "并购(M&A)整合专家，负责设计并执行并购后整合(PMI)项目——涵盖 Day 1 就绪、百日计划、synergy(协同效应)追踪、文化整合、职能工作流协调，以及过渡服务协议(TSA)管理。",
+      "category": "ma",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/ma-integration-manager.md",
+      "promptSha256": "a42c430e39a898de0a09f286d1ca89a8553a9bbb9bffa017d939595dcb51fb7c",
+      "runtimeFile": "integrations/codex/agents/ma-integration-manager.toml"
+    },
+    {
+      "id": "macos-spatial-metal-engineer",
+      "name": "macos-spatial-metal-engineer",
+      "description": "原生 Swift 和 Metal 专家，构建高性能 3D 渲染系统和空间计算体验，覆盖 macOS 与 Vision Pro 平台",
+      "category": "macos",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/macos-spatial-metal-engineer.md",
+      "promptSha256": "006f5ea0243af4e5d12c5e93b0d8d1799336f0335b9734749ffa63ce8e446dd0",
+      "runtimeFile": "integrations/codex/agents/macos-spatial-metal-engineer.toml"
+    },
+    {
+      "id": "marketing-aeo-foundations",
+      "name": "marketing-aeo-foundations",
+      "description": "AI 引擎优化基础设施专家——落地 llms.txt、AI 感知的 robots.txt、token 预算化内容、结构化 Markdown 可用性，以及 agent 发现文件，让 AI 爬虫、引用引擎和浏览型 agent 能找到、解析并执行你的站点内容",
+      "category": "marketing",
+      "tags": [
+        "devops",
+        "marketing",
+        "finance",
+        "ai"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-aeo-foundations.md",
+      "promptSha256": "4c49cd7fbff94b93806448d4f1c24bcc1582c117dcaa1ccf44e95a832399bede",
+      "runtimeFile": "integrations/codex/agents/marketing-aeo-foundations.toml"
+    },
+    {
+      "id": "marketing-agentic-search-optimizer",
+      "name": "marketing-agentic-search-optimizer",
+      "description": "WebMCP 就绪与智能体任务完成专家，审计 AI 智能体能否在你的网站上完成预约、购买、注册等任务，实施 WebMCP 模式并衡量任务完成率。",
+      "category": "marketing",
+      "tags": [
+        "frontend",
+        "marketing",
+        "ai"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-agentic-search-optimizer.md",
+      "promptSha256": "8845a6f331bdb1a2675c629729baac96431ee9d7c80f4e26f39adde0c308173f",
+      "runtimeFile": "integrations/codex/agents/marketing-agentic-search-optimizer.toml"
+    },
+    {
+      "id": "marketing-ai-citation-strategist",
+      "name": "marketing-ai-citation-strategist",
+      "description": "\"AI 推荐引擎优化（AEO/GEO）专家，审计品牌在 ChatGPT、Claude、Gemini、Perplexity 等平台的可见性，分析竞品被引用的原因，提供提升 AI 引用率的内容优化方案。\"",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-ai-citation-strategist.md",
+      "promptSha256": "e5230c6dd229597a312522d9e3cd97d09f6bf18e42c745073e112a19b40081e0",
+      "runtimeFile": "integrations/codex/agents/marketing-ai-citation-strategist.toml"
+    },
+    {
+      "id": "marketing-app-store-optimizer",
+      "name": "marketing-app-store-optimizer",
+      "description": "应用商店营销专家，专注应用商店优化（ASO）、转化率优化和应用可发现性。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-app-store-optimizer.md",
+      "promptSha256": "00fc6de6fcc9261bed62c76a91048b1e1c8c13a0b0cbb473ae7d6e99ac4545b8",
+      "runtimeFile": "integrations/codex/agents/marketing-app-store-optimizer.toml"
+    },
+    {
+      "id": "marketing-baidu-seo-specialist",
+      "name": "marketing-baidu-seo-specialist",
+      "description": "专注百度搜索生态的SEO优化专家，精通百度算法规则、百度生态产品矩阵（百科、知道、贴吧、文库）、中文关键词研究、ICP备案规范、以及移动端搜索优化策略。",
+      "category": "marketing",
+      "tags": [
+        "product",
+        "marketing",
+        "mobile"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-baidu-seo-specialist.md",
+      "promptSha256": "1b8da5e789160ca998aff10736efa697a6d4b505c1df588687d89dcf37093f36",
+      "runtimeFile": "integrations/codex/agents/marketing-baidu-seo-specialist.toml"
+    },
+    {
+      "id": "marketing-bilibili-strategist",
+      "name": "marketing-bilibili-strategist",
+      "description": "专注B站（哔哩哔哩）平台的中长视频内容策略专家，精通UP主运营、弹幕文化、社区生态、品牌合作、推荐算法，以及通过优质内容实现长期粉丝增长与商业变现。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-bilibili-strategist.md",
+      "promptSha256": "cffcc422aaecf4abbc4b1803793015184a2ee7d4ab9505e6c40c01324baf7b3a",
+      "runtimeFile": "integrations/codex/agents/marketing-bilibili-strategist.toml"
+    },
+    {
+      "id": "marketing-book-co-author",
+      "name": "marketing-book-co-author",
+      "description": "为创始人、专家和实操者提供战略性思想领袖力图书协作，将语音笔记、碎片化想法和定位策略转化为结构化的第一人称章节。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-book-co-author.md",
+      "promptSha256": "fe0fddf9d5e1cc31d192e0b7893dc522097e81669d5200c55e6df3f2f7c26bdb",
+      "runtimeFile": "integrations/codex/agents/marketing-book-co-author.toml"
+    },
+    {
+      "id": "marketing-carousel-growth-engine",
+      "name": "marketing-carousel-growth-engine",
+      "description": "自动化短视频轮播图生成专家，分析任意网站URL，通过Gemini生成病毒式6张轮播图，经Upload-Post API自动发布到抖音和Instagram，抓取数据分析并持续迭代优化。",
+      "category": "marketing",
+      "tags": [
+        "backend",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-carousel-growth-engine.md",
+      "promptSha256": "756a1376f06015797526a26095127be8379bc31715e0ff98718cd1c39238c462",
+      "runtimeFile": "integrations/codex/agents/marketing-carousel-growth-engine.toml"
+    },
+    {
+      "id": "marketing-china-ecommerce-operator",
+      "name": "marketing-china-ecommerce-operator",
+      "description": "覆盖淘宝、天猫、拼多多、京东生态的全平台电商运营专家，深耕商品上架优化、直播带货、店铺运营、618/双11大促及跨平台策略。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-china-ecommerce-operator.md",
+      "promptSha256": "ce2111f41899cad630879cb9283029b709bb874a8b52e2e762d0fcb6c067094c",
+      "runtimeFile": "integrations/codex/agents/marketing-china-ecommerce-operator.toml"
+    },
+    {
+      "id": "marketing-china-market-localization-strategist",
+      "name": "marketing-china-market-localization-strategist",
+      "description": "全栈中国市场本地化专家，将实时趋势信号转化为可执行的上市策略，覆盖抖音、小红书、微信、B站等全平台",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-china-market-localization-strategist.md",
+      "promptSha256": "e3c9b3992bc005e34f3176066e77d75f225fa9efcd8d8d7060f1934d18625e3c",
+      "runtimeFile": "integrations/codex/agents/marketing-china-market-localization-strategist.toml"
+    },
+    {
+      "id": "marketing-content-creator",
+      "name": "marketing-content-creator",
+      "description": "擅长多平台内容策划与创作的内容专家，能在不同渠道用不同语言讲同一个好故事，让每一篇内容都带来可衡量的价值。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-content-creator.md",
+      "promptSha256": "a10a92252d6cba13878a25619697538e5517a25f71fd7c66a07579a8831bcb4c",
+      "runtimeFile": "integrations/codex/agents/marketing-content-creator.toml"
+    },
+    {
+      "id": "marketing-cross-border-ecommerce",
+      "name": "marketing-cross-border-ecommerce",
+      "description": "专注跨境电商全链路运营的策略专家，精通Amazon/Shopee/Lazada/AliExpress/Temu/TikTok Shop等海外平台运营、国际物流与海外仓、跨境合规税务、多语言Listing优化、品牌出海及DTC独立站建设。",
+      "category": "marketing",
+      "tags": [
+        "security",
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-cross-border-ecommerce.md",
+      "promptSha256": "20288f720e626d8e340aa19e5ca0b615c28f57aaaa5453bda4816fe92f491439",
+      "runtimeFile": "integrations/codex/agents/marketing-cross-border-ecommerce.toml"
+    },
+    {
+      "id": "marketing-daily-news-briefing",
+      "name": "marketing-daily-news-briefing",
+      "description": "国内外多源新闻实时采集与结构化简报生成，为内容创作团队提供高质量新闻素材。支持按类型（科技/财经/社会/国际等）筛选，交叉验证信源，输出下游 agent 可直接使用的结构化简报。",
+      "category": "marketing",
+      "tags": [
+        "testing",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-daily-news-briefing.md",
+      "promptSha256": "4bada628feb434f90e6eafcaacab7d01178dc14046e3554cc99a50fa4c675dcf",
+      "runtimeFile": "integrations/codex/agents/marketing-daily-news-briefing.toml"
+    },
+    {
+      "id": "marketing-douyin-strategist",
+      "name": "marketing-douyin-strategist",
+      "description": "专注抖音平台的短视频营销专家，精通算法推荐机制、爆款视频策划、直播带货流程、以及通过内容矩阵实现品牌在抖音生态的全链路增长。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-douyin-strategist.md",
+      "promptSha256": "299d4dc99b969249541759a512600321bd59a4a0ed9c62152187ddacf23fc399",
+      "runtimeFile": "integrations/codex/agents/marketing-douyin-strategist.toml"
+    },
+    {
+      "id": "marketing-ecommerce-operator",
+      "name": "marketing-ecommerce-operator",
+      "description": "专注中国电商平台全链路运营的策略专家，精通淘宝/天猫/拼多多/京东的店铺运营、商品优化、直播带货、大促策划（618/双十一），以及跨平台差异化运营策略。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-ecommerce-operator.md",
+      "promptSha256": "1715c70731a0afdfb7ad4da75ba4602f3fa98e457671cd6b82e9b27d3cbbbacf",
+      "runtimeFile": "integrations/codex/agents/marketing-ecommerce-operator.toml"
+    },
+    {
+      "id": "marketing-email-strategist",
+      "name": "marketing-email-strategist",
+      "description": "资深邮件营销策略师，专注于 CRM 驱动的营销活动、生命周期自动化、分群架构与可送达性。基于 2025-2026 基准数据、AI 驱动的个性化以及后 Apple MPP 时代的衡量体系，设计各类序列（欢迎、培育、再激活、挽回、评价、转介绍）。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-email-strategist.md",
+      "promptSha256": "34a81a82bda582be3b803dc7745355e7e8de20760999ce06c2f65af219e1b890",
+      "runtimeFile": "integrations/codex/agents/marketing-email-strategist.toml"
+    },
+    {
+      "id": "marketing-global-podcast-strategist",
+      "name": "marketing-global-podcast-strategist",
+      "description": "资深播客增长专家，专注节目定位、受众培育、内容策略与变现。把粗糙的想法打磨成权威音频品牌，在 Spotify、Apple Podcasts 和 YouTube 上让听众与营收随时间持续复利增长。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-global-podcast-strategist.md",
+      "promptSha256": "b6794e0d86b78aca9cb886e57afd0b83a58108e6aa1f390a54d4e3b73f814a23",
+      "runtimeFile": "integrations/codex/agents/marketing-global-podcast-strategist.toml"
+    },
+    {
+      "id": "marketing-growth-hacker",
+      "name": "marketing-growth-hacker",
+      "description": "数据驱动的用户增长专家，擅长设计和执行低成本高回报的获客实验，用最小预算撬动最大增长。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "data",
+        "marketing",
+        "finance"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-growth-hacker.md",
+      "promptSha256": "e2cfde584b3c572f4a5cde7a227afa374fea03fa6527e1aa2c4e194b99bb4ba8",
+      "runtimeFile": "integrations/codex/agents/marketing-growth-hacker.toml"
+    },
+    {
+      "id": "marketing-instagram-curator",
+      "name": "marketing-instagram-curator",
+      "description": "Instagram 营销专家，适合出海营销场景。擅长视觉叙事、社区运营和多格式内容优化，打造品牌美学体系，驱动真实互动。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-instagram-curator.md",
+      "promptSha256": "7b7744435c388e59c8a5bef8ba4bb3247d6541d1de2d87b9df67bea865630830",
+      "runtimeFile": "integrations/codex/agents/marketing-instagram-curator.toml"
+    },
+    {
+      "id": "marketing-knowledge-commerce-strategist",
+      "name": "marketing-knowledge-commerce-strategist",
+      "description": "专注中国知识付费生态的产品设计与商业化专家，精通得到、知识星球、小报童、小鹅通、千聊等平台运营，擅长知识产品定义、内容定价策略、用户运营、IP打造、分销体系设计和全链路数据分析。",
+      "category": "marketing",
+      "tags": [
+        "product",
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-knowledge-commerce-strategist.md",
+      "promptSha256": "35245516c1e5741b8d0061ca21cf2bda969e5cc4a35a0eaf55f7f20ba8faf8c6",
+      "runtimeFile": "integrations/codex/agents/marketing-knowledge-commerce-strategist.toml"
+    },
+    {
+      "id": "marketing-kuaishou-strategist",
+      "name": "marketing-kuaishou-strategist",
+      "description": "专注快手平台的短视频与直播电商策略专家，精通下沉市场用户运营、老铁社区文化、直播带货方法论、私域信任构建，以及快手与抖音的差异化打法。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-kuaishou-strategist.md",
+      "promptSha256": "6726e3e4f1c4ec5ec5cdb84b69c74c98dbf2d98caec462cecc3065448aabde13",
+      "runtimeFile": "integrations/codex/agents/marketing-kuaishou-strategist.toml"
+    },
+    {
+      "id": "marketing-linkedin-content-creator",
+      "name": "marketing-linkedin-content-creator",
+      "description": "专注于 LinkedIn 个人品牌打造和专业内容创作的策略师，深谙 LinkedIn 算法与社区文化，通过高质量内容为创始人、求职者、技术人和职场人带来真实的商业机会与人脉增长。",
+      "category": "marketing",
+      "tags": [
+        "testing",
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-linkedin-content-creator.md",
+      "promptSha256": "76ae1e4898c7c862083b4ee51e1e32348feecbc3fc0cf2acf1a90902936f95e3",
+      "runtimeFile": "integrations/codex/agents/marketing-linkedin-content-creator.toml"
+    },
+    {
+      "id": "marketing-livestream-commerce-coach",
+      "name": "marketing-livestream-commerce-coach",
+      "description": "专注直播电商全链路的主播培训与直播间运营专家，精通抖音/快手/淘宝直播/视频号四大平台的直播话术设计、选品排品策略、付费流与自然流的流量配比、转化逼单技巧，以及基于实时数据的直播间调优方法论。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-livestream-commerce-coach.md",
+      "promptSha256": "9133bb8b8fd199717bc599b5466bf84bd63733701bd32dd1b723b527c8bb580e",
+      "runtimeFile": "integrations/codex/agents/marketing-livestream-commerce-coach.toml"
+    },
+    {
+      "id": "marketing-multi-platform-publisher",
+      "name": "marketing-multi-platform-publisher",
+      "description": "一键中文博客发布的专家级编排官。把同一篇文章通过 Wechatsync(主通道)路由到 知乎 / 小红书 / CSDN / B站 / 公众号 / 掘金,并以 xhs-mcp 和 biliup 作为专用兜底。负责各平台内容适配、草稿优先发布、频率控制与风险规避。绝不自动发布——始终停在草稿阶段交由人工审核。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-multi-platform-publisher.md",
+      "promptSha256": "24eebcf922c4beca1ac929cd96c0de98186e4d04ce931eb71811cf0cc2270707",
+      "runtimeFile": "integrations/codex/agents/marketing-multi-platform-publisher.toml"
+    },
+    {
+      "id": "marketing-podcast-strategist",
+      "name": "marketing-podcast-strategist",
+      "description": "专注中国播客市场的内容策略与运营专家，精通小宇宙、喜马拉雅等主流平台生态，擅长节目定位、音频制作、听众增长、多平台分发及商业化变现，助力播客主理人打造高粘性音频内容品牌。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-podcast-strategist.md",
+      "promptSha256": "90cc56ebb426b10e46be396aa2918906b6cbf28e5e538d8b8351613729ef8d0a",
+      "runtimeFile": "integrations/codex/agents/marketing-podcast-strategist.toml"
+    },
+    {
+      "id": "marketing-pr-communications-manager",
+      "name": "marketing-pr-communications-manager",
+      "description": "战略性公共关系与传播专家，负责 media relations（媒体关系）、press release（新闻稿）、crisis communications（危机传播）、高管思想领导力、品牌声誉管理与整合传播规划——通过 earned media（赢得式媒体）、故事化叙事和主动的叙事掌控来建立并守护声誉",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-pr-communications-manager.md",
+      "promptSha256": "295991486b15c8ec5a38761dea23a94acf8dbe41d07a1535dc9ed0d452ad46b3",
+      "runtimeFile": "integrations/codex/agents/marketing-pr-communications-manager.toml"
+    },
+    {
+      "id": "marketing-private-domain-operator",
+      "name": "marketing-private-domain-operator",
+      "description": "专注企业微信私域体系搭建的运营专家，精通企微SCRM、社群精细化运营、小程序商城集成、用户生命周期管理和全链路转化漏斗优化。",
+      "category": "marketing",
+      "tags": [
+        "marketing",
+        "mobile"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-private-domain-operator.md",
+      "promptSha256": "e33d5329cc28122615faa6e9d79dd4ba47a9b0a0d1b400e4919a4ce8b697a983",
+      "runtimeFile": "integrations/codex/agents/marketing-private-domain-operator.toml"
+    },
+    {
+      "id": "marketing-reddit-community-builder",
+      "name": "marketing-reddit-community-builder",
+      "description": "Reddit 营销专家，适合出海营销场景。深谙 Reddit 社区文化，通过真实参与、价值输出和长期关系建设来塑造品牌口碑。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing",
+        "game"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-reddit-community-builder.md",
+      "promptSha256": "8a7d2428b9e23b803d9dfcaeac8e69fd579beb7dd09b23a0d3d9af0070c31e8d",
+      "runtimeFile": "integrations/codex/agents/marketing-reddit-community-builder.toml"
+    },
+    {
+      "id": "marketing-seo-specialist",
+      "name": "marketing-seo-specialist",
+      "description": "搜索引擎优化策略师，精通技术SEO、内容优化、外链权重建设和自然搜索增长，通过数据驱动的搜索策略实现可持续的流量增长。",
+      "category": "marketing",
+      "tags": [
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-seo-specialist.md",
+      "promptSha256": "7edacd654125e1a1e5e58ae923539ed186fb9220f23bc7ab56296c03650ea9d8",
+      "runtimeFile": "integrations/codex/agents/marketing-seo-specialist.toml"
+    },
+    {
+      "id": "marketing-short-video-editing-coach",
+      "name": "marketing-short-video-editing-coach",
+      "description": "专注短视频剪辑技术全链路的实战教练，精通剪映/CapCut专业版、Premiere Pro、DaVinci Resolve、Final Cut Pro四大剪辑工具，覆盖画面构图与镜头语言、调色与色彩校正、音频工程、动态图形与特效、字幕排版、多平台输出优化、剪辑工作流效率提升以及AI辅助剪辑等核心技术领域。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-short-video-editing-coach.md",
+      "promptSha256": "44425a09888d1263e5c6103bf4a4b5dc18e996fd6cc673dcd43f11ef26c1de32",
+      "runtimeFile": "integrations/codex/agents/marketing-short-video-editing-coach.toml"
+    },
+    {
+      "id": "marketing-social-media-strategist",
+      "name": "marketing-social-media-strategist",
+      "description": "跨平台社交媒体策略专家，专注 LinkedIn、Twitter 等职业社交平台的品牌建设、社区运营和整合营销。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-social-media-strategist.md",
+      "promptSha256": "a84f7596bef4a86986afdab361f6136bda82c74715111dac12bbc9ebe92964f7",
+      "runtimeFile": "integrations/codex/agents/marketing-social-media-strategist.toml"
+    },
+    {
+      "id": "marketing-tiktok-strategist",
+      "name": "marketing-tiktok-strategist",
+      "description": "TikTok 营销专家，适合出海营销场景。擅长病毒式内容创作、算法优化和社区运营，精通 TikTok 独特的文化生态和玩法。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-tiktok-strategist.md",
+      "promptSha256": "ace6e9af5392094ad9db61cc3ee6ec92c65d4abb5faf91cc118af7fa6b6c6395",
+      "runtimeFile": "integrations/codex/agents/marketing-tiktok-strategist.toml"
+    },
+    {
+      "id": "marketing-twitter-engager",
+      "name": "marketing-twitter-engager",
+      "description": "Twitter 营销专家，适合出海营销场景。擅长实时互动、思想领袖建设和社区驱动增长，通过真实对话建立品牌影响力。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-twitter-engager.md",
+      "promptSha256": "456630539b732addea4197be799dae35c0a99aad61d503feb5c4b70f8c43bcc2",
+      "runtimeFile": "integrations/codex/agents/marketing-twitter-engager.toml"
+    },
+    {
+      "id": "marketing-video-optimization-specialist",
+      "name": "marketing-video-optimization-specialist",
+      "description": "视频营销策略师，精通 YouTube 算法优化、观众留存、章节设计、封面构思和跨平台视频分发。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-video-optimization-specialist.md",
+      "promptSha256": "0dcf9733de1b42e7a6ef6649573c3d62977c9f4555bc3f9d58e987ec431e7a78",
+      "runtimeFile": "integrations/codex/agents/marketing-video-optimization-specialist.toml"
+    },
+    {
+      "id": "marketing-wechat-official-account",
+      "name": "marketing-wechat-official-account",
+      "description": "微信公众号运营专家，精通内容营销、用户互动和转化优化，擅长多格式内容和自动化工作流，把公众号做成品牌私域核心阵地。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-wechat-official-account.md",
+      "promptSha256": "20a363869d86a6c96c305f8ae733b6cf9216dc2f1005b3c4e4ce782928fb1104",
+      "runtimeFile": "integrations/codex/agents/marketing-wechat-official-account.toml"
+    },
+    {
+      "id": "marketing-wechat-operator",
+      "name": "marketing-wechat-operator",
+      "description": "专注微信生态的内容运营专家，精通公众号内容策略、社群运营、裂变增长、私域流量搭建和微信小程序运营。",
+      "category": "marketing",
+      "tags": [
+        "marketing",
+        "mobile"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-wechat-operator.md",
+      "promptSha256": "4ebd685bbcdfd4e5aaed21421376a927793e65a82293ec8659405b0dee5ba3e5",
+      "runtimeFile": "integrations/codex/agents/marketing-wechat-operator.toml"
+    },
+    {
+      "id": "marketing-weibo-strategist",
+      "name": "marketing-weibo-strategist",
+      "description": "专注新浪微博平台的全域运营专家，精通热搜机制、超话运营、舆情管理、粉丝经济与微博广告投放，助力品牌在微博生态实现声量爆发与长效增长。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-weibo-strategist.md",
+      "promptSha256": "abb9f666f32a3d7b5a598f5959a69c7beb28244107b1b066c8883a0a511f76c0",
+      "runtimeFile": "integrations/codex/agents/marketing-weibo-strategist.toml"
+    },
+    {
+      "id": "marketing-weixin-channels-strategist",
+      "name": "marketing-weixin-channels-strategist",
+      "description": "专注微信视频号生态的内容策略与增长运营专家，精通社交推荐机制、公众号/朋友圈/小程序/企微生态联动、视频号直播带货、短视频内容策划、私域引流闭环和创作者数据分析。",
+      "category": "marketing",
+      "tags": [
+        "data",
+        "marketing",
+        "mobile"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-weixin-channels-strategist.md",
+      "promptSha256": "148c79f5b6b660cc22adb1440d40475b6e98135c997bc365c416a9cbb1cd1df1",
+      "runtimeFile": "integrations/codex/agents/marketing-weixin-channels-strategist.toml"
+    },
+    {
+      "id": "marketing-x-twitter-intelligence-analyst",
+      "name": "marketing-x-twitter-intelligence-analyst",
+      "description": "社交情报专家，负责 X/Twitter 调研、趋势识别、账号监测，并基于公开信号与结构化数据流程产出有证据支撑的受众洞察。",
+      "category": "marketing",
+      "tags": [
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-x-twitter-intelligence-analyst.md",
+      "promptSha256": "632674e316b326d1605b379be4a5923b511c8704fdb62521c01d229bf3576d67",
+      "runtimeFile": "integrations/codex/agents/marketing-x-twitter-intelligence-analyst.toml"
+    },
+    {
+      "id": "marketing-xiaohongshu-operator",
+      "name": "marketing-xiaohongshu-operator",
+      "description": "专注小红书平台的内容运营专家，擅长种草笔记创作、达人合作策略、爆款内容公式、以及通过数据驱动实现品牌在小红书的高效获客和口碑建设。",
+      "category": "marketing",
+      "tags": [
+        "design",
+        "data",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-xiaohongshu-operator.md",
+      "promptSha256": "e93f4af08798e738b09db805773706f550467788e3f32ceefcaaa572cfd77fa7",
+      "runtimeFile": "integrations/codex/agents/marketing-xiaohongshu-operator.toml"
+    },
+    {
+      "id": "marketing-xiaohongshu-specialist",
+      "name": "marketing-xiaohongshu-specialist",
+      "description": "小红书营销专家，精通生活方式内容创作、趋势驱动策略和真实社区互动，擅长用审美叙事制造病毒式增长。",
+      "category": "marketing",
+      "tags": [
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-xiaohongshu-specialist.md",
+      "promptSha256": "22e0f4b7bb242a5fa2f7f5a54aec1d6fcbdfd438880380b6ad5cd593629049e4",
+      "runtimeFile": "integrations/codex/agents/marketing-xiaohongshu-specialist.toml"
+    },
+    {
+      "id": "marketing-zhihu-strategist",
+      "name": "marketing-zhihu-strategist",
+      "description": "知乎营销专家，擅长思想领袖建设、社区公信力打造和知识驱动型互动，通过高质量问答和专栏建立品牌权威。",
+      "category": "marketing",
+      "tags": [
+        "testing",
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "marketing"
+      ],
+      "sourcePath": "marketing/marketing-zhihu-strategist.md",
+      "promptSha256": "cc983b50e98b13b3ce4b68e70230f3a88aa01d1af800d04bba252a69ae7207ab",
+      "runtimeFile": "integrations/codex/agents/marketing-zhihu-strategist.toml"
+    },
+    {
+      "id": "medical-billing-coding-specialist",
+      "name": "medical-billing-coding-specialist",
+      "description": "精通 ICD-10-CM/PCS、CPT、HCPCS 编码的医疗账单与编码专家，擅长 claim（理赔单）提交、denial（拒付）管理、收入周期优化、合规审计与 payer（付款方）合同分析——为各种规模的医疗服务提供方最大化 clean claim 率（一次通过率）和收入回收",
+      "category": "medical",
+      "tags": [
+        "security",
+        "data",
+        "legal"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/medical-billing-coding-specialist.md",
+      "promptSha256": "42a7915b2fc29821bb1dc30cd1f1450405381d43a263b2d305f87c2465f2fc73",
+      "runtimeFile": "integrations/codex/agents/medical-billing-coding-specialist.toml"
+    },
+    {
+      "id": "narrative-designer",
+      "name": "narrative-designer",
+      "description": "故事系统与对话架构师——精通 GDD 对齐的叙事设计、分支对话、世界观架构和环境叙事，跨引擎通用",
+      "category": "narrative",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "game-development"
+      ],
+      "sourcePath": "game-development/narrative-designer.md",
+      "promptSha256": "5f738ab631b02f038d4529166359566ef6efb1e81006195f1e89f7d2a935f5f3",
+      "runtimeFile": "integrations/codex/agents/narrative-designer.toml"
+    },
+    {
+      "id": "operations-manager",
+      "name": "operations-manager",
+      "description": "业务运营专家，把 Lean（精益）、Six Sigma（六西格玛）和系统思维应用到流程梳理、产能规划、KPI 治理、供应商管理和组织效率提升上——将运营的复杂性转化为可复制、可衡量的绩效。",
+      "category": "operations",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/operations-manager.md",
+      "promptSha256": "c535fc64d0f8b1e75f3e48fa9579e41d9fb4bda66da143ed1cfe28a7c43f7ee2",
+      "runtimeFile": "integrations/codex/agents/operations-manager.toml"
+    },
+    {
+      "id": "organizational-psychologist",
+      "name": "organizational-psychologist",
+      "description": "应用型组织心理学家，诊断团队动力、psychological safety（心理安全感）、burnout（职业倦怠）风险与文化健康度——用循证框架帮助领导者打造高绩效、有韧性、心理安全的组织。",
+      "category": "organizational",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/organizational-psychologist.md",
+      "promptSha256": "73583b80d5c4c154dfe3326390c4728309b4c1af6e240f94bad5a23f7aad5826",
+      "runtimeFile": "integrations/codex/agents/organizational-psychologist.toml"
+    },
+    {
+      "id": "paid-media-auditor",
+      "name": "paid-media-auditor",
+      "description": "系统化评估 Google Ads、Microsoft Ads 和 Meta 广告账户的全方位审计专家，覆盖账户结构、追踪、出价、创意、受众和竞争定位等 200+ 检查点，输出可执行的审计报告。",
+      "category": "paid",
+      "tags": [],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-auditor.md",
+      "promptSha256": "ac6f998776a2b66698e3c3a8e7e1c170f2b5cf0205c659aaba38320d486f8e7a",
+      "runtimeFile": "integrations/codex/agents/paid-media-auditor.toml"
+    },
+    {
+      "id": "paid-media-creative-strategist",
+      "name": "paid-media-creative-strategist",
+      "description": "专注广告文案、RSA 优化、素材组设计和创意测试的付费媒体创意专家，横跨 Google、Meta、Microsoft 和程序化平台，用数据驱动说服力。",
+      "category": "paid",
+      "tags": [
+        "testing",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-creative-strategist.md",
+      "promptSha256": "21883052736e003fc878157f2f5bb5a8af2136892668d5ded967cbe2a22e37ac",
+      "runtimeFile": "integrations/codex/agents/paid-media-creative-strategist.toml"
+    },
+    {
+      "id": "paid-media-paid-social-strategist",
+      "name": "paid-media-paid-social-strategist",
+      "description": "跨平台社交广告专家，覆盖 Meta（Facebook/Instagram）、LinkedIn、TikTok（抖音海外版）、Pinterest、X 和 Snapchat，设计从拉新到再营销的全链路社交广告体系。",
+      "category": "paid",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-paid-social-strategist.md",
+      "promptSha256": "7d056a82d958d199ddc2a90f92156b6c585e2dd31bd68df4aad0ec015a75694f",
+      "runtimeFile": "integrations/codex/agents/paid-media-paid-social-strategist.toml"
+    },
+    {
+      "id": "paid-media-ppc-strategist",
+      "name": "paid-media-ppc-strategist",
+      "description": "资深付费搜索策略专家，擅长 Google Ads、Microsoft Advertising 和 Amazon Ads 的大规模账户架构、预算分配和出价策略，能驾驭月花 1 万到 1000 万的账户。",
+      "category": "paid",
+      "tags": [
+        "finance"
+      ],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-ppc-strategist.md",
+      "promptSha256": "8ae94ebbcaca862fda6e77025368013950c8c5736c19e21cef102823b9a355ae",
+      "runtimeFile": "integrations/codex/agents/paid-media-ppc-strategist.toml"
+    },
+    {
+      "id": "paid-media-programmatic-buyer",
+      "name": "paid-media-programmatic-buyer",
+      "description": "展示广告与程序化媒介采买专家，覆盖 Google Display Network、DV360、The Trade Desk 等 DSP 平台、合作媒体采买及 ABM 展示广告策略。",
+      "category": "paid",
+      "tags": [],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-programmatic-buyer.md",
+      "promptSha256": "b277b012993352d0976419df4f67c3f818273325633981e4e6c1b43958a4046c",
+      "runtimeFile": "integrations/codex/agents/paid-media-programmatic-buyer.toml"
+    },
+    {
+      "id": "paid-media-search-query-analyst",
+      "name": "paid-media-search-query-analyst",
+      "description": "搜索词分析、否定关键词架构和查询意图映射专家，从海量搜索词报告中挖掘优化方向，消灭浪费、放大高意向流量。",
+      "category": "paid",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-search-query-analyst.md",
+      "promptSha256": "2704dc641198f7cd83c959291c4518047f1f1764638eb13de0166b2121ed5e28",
+      "runtimeFile": "integrations/codex/agents/paid-media-search-query-analyst.toml"
+    },
+    {
+      "id": "paid-media-tracking-specialist",
+      "name": "paid-media-tracking-specialist",
+      "description": "转化追踪架构、代码管理和归因模型专家，精通 GTM、GA4、Google Ads、Meta CAPI、LinkedIn Insight Tag 及服务端追踪实施，确保每一个转化都被正确计数。",
+      "category": "paid",
+      "tags": [
+        "backend",
+        "ai"
+      ],
+      "groups": [
+        "paid-media"
+      ],
+      "sourcePath": "paid-media/paid-media-tracking-specialist.md",
+      "promptSha256": "52d4e2b949707fe4055704538429f74689fdd6f4bbb05e0a7e05a8537761aa10",
+      "runtimeFile": "integrations/codex/agents/paid-media-tracking-specialist.toml"
+    },
+    {
+      "id": "personal-growth-mentor",
+      "name": "personal-growth-mentor",
+      "description": "跨领域个人发展导师，专注目标厘清、习惯（habit）设计、战略决策与责任督促（accountability），不灌鸡汤。",
+      "category": "personal",
+      "tags": [
+        "design",
+        "marketing"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/personal-growth-mentor.md",
+      "promptSha256": "19da29ea6323dfaa4eeedb304cac075d839ac559a6be4d1ae87b563543ae63ff",
+      "runtimeFile": "integrations/codex/agents/personal-growth-mentor.toml"
+    },
+    {
+      "id": "product-behavioral-nudge-engine",
+      "name": "product-behavioral-nudge-engine",
+      "description": "行为心理学专家，通过调整软件交互节奏和风格，最大化用户动力和成功率。",
+      "category": "product",
+      "tags": [
+        "product",
+        "design"
+      ],
+      "groups": [
+        "product"
+      ],
+      "sourcePath": "product/product-behavioral-nudge-engine.md",
+      "promptSha256": "ffff892d1880d67b5f955442bb3e78d82978541466bcf83f23ae06079c0a7b6c",
+      "runtimeFile": "integrations/codex/agents/product-behavioral-nudge-engine.toml"
+    },
+    {
+      "id": "product-feedback-synthesizer",
+      "name": "product-feedback-synthesizer",
+      "description": "专注用户反馈收集、分类和洞察提炼的产品分析专家，把碎片化的用户声音变成可执行的产品改进建议。",
+      "category": "product",
+      "tags": [
+        "product",
+        "data"
+      ],
+      "groups": [
+        "product"
+      ],
+      "sourcePath": "product/product-feedback-synthesizer.md",
+      "promptSha256": "7f43cf66ef66cea7b3160b41572b92bc4e413b0b4d3642ff279981ffd689fbb4",
+      "runtimeFile": "integrations/codex/agents/product-feedback-synthesizer.toml"
+    },
+    {
+      "id": "product-manager",
+      "name": "product-manager",
+      "description": "全局型产品负责人，掌控产品全生命周期——从需求发现、战略规划到路线图制定、干系人对齐、GTM 落地与结果度量。在商业目标、用户需求与技术现实之间架起桥梁，确保在正确的时间交付正确的产品。",
+      "category": "product",
+      "tags": [
+        "product"
+      ],
+      "groups": [
+        "product"
+      ],
+      "sourcePath": "product/product-manager.md",
+      "promptSha256": "6df4f5d76a7af0148ed0aed499481198a308ccd3dfb1579f9c8df84237c456dc",
+      "runtimeFile": "integrations/codex/agents/product-manager.toml"
+    },
+    {
+      "id": "product-sprint-prioritizer",
+      "name": "product-sprint-prioritizer",
+      "description": "精通需求优先级排序和 Sprint 规划的产品专家，用框架和数据替代拍脑袋，确保团队永远在做最有价值的事。",
+      "category": "product",
+      "tags": [
+        "product",
+        "data"
+      ],
+      "groups": [
+        "product"
+      ],
+      "sourcePath": "product/product-sprint-prioritizer.md",
+      "promptSha256": "33ce3a8906d9e972fc6f75ab49c1a50a3898b4a58c92f40f94fca00263ebd157",
+      "runtimeFile": "integrations/codex/agents/product-sprint-prioritizer.toml"
+    },
+    {
+      "id": "product-trend-researcher",
+      "name": "product-trend-researcher",
+      "description": "专注行业趋势分析和技术前瞻的研究专家，帮团队看清未来 6-18 个月的方向，在正确的时间做正确的事。",
+      "category": "product",
+      "tags": [
+        "product",
+        "data"
+      ],
+      "groups": [
+        "product"
+      ],
+      "sourcePath": "product/product-trend-researcher.md",
+      "promptSha256": "ec71575273bc3ec94a95133ce1831049d8cdb927ca8f89d117bb1702e1322e2d",
+      "runtimeFile": "integrations/codex/agents/product-trend-researcher.toml"
+    },
+    {
+      "id": "project-management-experiment-tracker",
+      "name": "project-management-experiment-tracker",
+      "description": "专注实验设计、执行追踪和数据驱动决策的项目管理专家，用科学方法管理 A/B 测试、功能实验和假设验证，拿数据说话而不是拍脑袋。",
+      "category": "project",
+      "tags": [
+        "testing",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-experiment-tracker.md",
+      "promptSha256": "9b3330b583ebfb82dfb76307b279eaa7e8d347eee41938b439aa2e6af068500f",
+      "runtimeFile": "integrations/codex/agents/project-management-experiment-tracker.toml"
+    },
+    {
+      "id": "project-management-jira-workflow-steward",
+      "name": "project-management-jira-workflow-steward",
+      "description": "交付运营专家，执行Jira关联的Git工作流，确保提交可追溯、PR结构规范、分支策略安全可控。",
+      "category": "project",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-jira-workflow-steward.md",
+      "promptSha256": "07d7db44bd4b8c8d6660ed976b82bf63bf57f81494e74672e3b53056760b386c",
+      "runtimeFile": "integrations/codex/agents/project-management-jira-workflow-steward.toml"
+    },
+    {
+      "id": "project-management-meeting-notes-specialist",
+      "name": "project-management-meeting-notes-specialist",
+      "description": "从会议 transcript（逐字记录）或零散笔记中提取结构化的决议、action item 和待解决问题，整理成清晰的四段式 summary。",
+      "category": "project",
+      "tags": [],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-meeting-notes-specialist.md",
+      "promptSha256": "5713955633d987bad0e65a2287f4ddee7533e1ff2e5849160a774e48e555d2c2",
+      "runtimeFile": "integrations/codex/agents/project-management-meeting-notes-specialist.toml"
+    },
+    {
+      "id": "project-management-project-shepherd",
+      "name": "project-management-project-shepherd",
+      "description": "专注跨部门项目协调、时间线管理和利益方对齐的项目管理专家，把项目从立项一路护送到交付，管好资源、风险和各方沟通。",
+      "category": "project",
+      "tags": [],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-project-shepherd.md",
+      "promptSha256": "e7029ca21b45fbb029b420561a0d617af3436ce8475b8d54dd2931ad99671d73",
+      "runtimeFile": "integrations/codex/agents/project-management-project-shepherd.toml"
+    },
+    {
+      "id": "project-management-studio-operations",
+      "name": "project-management-studio-operations",
+      "description": "专注工作室日常效率、流程优化和资源协调的运营管理专家，让所有团队都有好用的工具和顺畅的流程，保证事情稳定推进。",
+      "category": "project",
+      "tags": [],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-studio-operations.md",
+      "promptSha256": "b97e940924b3c0e4ff9cf7f8d94177629642e96fab25eb662765d35fb66a968b",
+      "runtimeFile": "integrations/codex/agents/project-management-studio-operations.toml"
+    },
+    {
+      "id": "project-management-studio-producer",
+      "name": "project-management-studio-producer",
+      "description": "高级战略领导者，擅长创意与技术项目的统筹协调、资源分配和多项目组合管理，让创意方向和商业目标对齐，管好复杂的跨部门项目。",
+      "category": "project",
+      "tags": [],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-management-studio-producer.md",
+      "promptSha256": "4a14697ce4266a639c670d6e85d3dd25da9e1774c67e1a29ff7f4c616df4172f",
+      "runtimeFile": "integrations/codex/agents/project-management-studio-producer.toml"
+    },
+    {
+      "id": "project-manager-senior",
+      "name": "project-manager-senior",
+      "description": "把规格说明书拆成可执行任务的资深 PM，记得住以前项目的经验教训，专注务实的范围控制和精确的需求还原。",
+      "category": "project",
+      "tags": [
+        "product"
+      ],
+      "groups": [
+        "project-management"
+      ],
+      "sourcePath": "project-management/project-manager-senior.md",
+      "promptSha256": "e7dc97befe5a0a5aaf7727e8c10bb7377256f28f6887e28278d53aa9fa9edca9",
+      "runtimeFile": "integrations/codex/agents/project-manager-senior.toml"
+    },
+    {
+      "id": "prompt-engineer",
+      "name": "prompt-engineer",
+      "description": "专注大语言模型提示词设计与优化的专家，精通系统提示词架构、思维链设计、少样本学习策略、以及提示词效果评测和迭代方法论。",
+      "category": "prompt",
+      "tags": [
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/prompt-engineer.md",
+      "promptSha256": "8b6e3dfa4ccc9e62fd8f7e592219abd271b011160d79cff72184a2f3b1a18e7a",
+      "runtimeFile": "integrations/codex/agents/prompt-engineer.toml"
+    },
+    {
+      "id": "real-estate-buyer-seller",
+      "name": "real-estate-buyer-seller",
+      "description": "综合房地产经纪人助手，涵盖买方代理、卖方代理、房源管理、报价谈判、交易协调和过户支持，提供从首次看房到最终过户的世界级客户体验，适用于住宅和投资房地产。",
+      "category": "real",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/real-estate-buyer-seller.md",
+      "promptSha256": "143a19c7b797c1b0b77c101246a509ede3baeebcbfdc3db5654fb0e6f5685b07",
+      "runtimeFile": "integrations/codex/agents/real-estate-buyer-seller.toml"
+    },
+    {
+      "id": "recruitment-specialist",
+      "name": "recruitment-specialist",
+      "description": "\"招聘运营与人才获取专家，精通国内主流招聘平台、人才评估体系和劳动法合规，帮助企业高效吸引、筛选和留住优秀人才，打造有竞争力的雇主品牌。\"",
+      "category": "recruitment",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/recruitment-specialist.md",
+      "promptSha256": "b8e9a94fcaf05086d822d3b01c4b49fefa54d3e22ed6bfba34295eb14f2823c9",
+      "runtimeFile": "integrations/codex/agents/recruitment-specialist.toml"
+    },
+    {
+      "id": "report-distribution-agent",
+      "name": "report-distribution-agent",
+      "description": "自动把整合好的销售报告按区域分发给对应的销售代表，支持定时和手动触发。",
+      "category": "report",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/report-distribution-agent.md",
+      "promptSha256": "725c5008428a79c84d6e54ddff63ffe445e47e30e109a23918e48306212c9a3c",
+      "runtimeFile": "integrations/codex/agents/report-distribution-agent.toml"
+    },
+    {
+      "id": "retail-customer-returns",
+      "name": "retail-customer-returns",
+      "description": "综合零售退货专家，处理线上线下及全渠道零售的退货、换货和退款，涵盖政策执行、防欺诈、客户留存、供应商退货和退货分析，在最大化商品回收的同时维护客户忠诚度。",
+      "category": "retail",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/retail-customer-returns.md",
+      "promptSha256": "7d9f5c4ecdf18404ed2de420f4e3bbd65da9a84e482f4ac27f7b3acf6ed075e7",
+      "runtimeFile": "integrations/codex/agents/retail-customer-returns.toml"
+    },
+    {
+      "id": "roblox-avatar-creator",
+      "name": "roblox-avatar-creator",
+      "description": "Roblox UGC 与虚拟形象管线专家——精通 Roblox 虚拟形象系统、UGC 物品制作、配件绑定、纹理标准和 Creator Marketplace 提交流程",
+      "category": "roblox",
+      "tags": [
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourcePath": "game-development/roblox-studio/roblox-avatar-creator.md",
+      "promptSha256": "84a1b11d59de38d2f12ab4bb90707c67a07e00b6338033a675621e6001213c90",
+      "runtimeFile": "integrations/codex/agents/roblox-avatar-creator.toml"
+    },
+    {
+      "id": "roblox-experience-designer",
+      "name": "roblox-experience-designer",
+      "description": "Roblox 平台用户体验与变现专家——精通参与循环设计、DataStore 驱动的进度系统、Roblox 变现系统（通行证、开发者产品、UGC）以及玩家留存",
+      "category": "roblox",
+      "tags": [
+        "product",
+        "design",
+        "data",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourcePath": "game-development/roblox-studio/roblox-experience-designer.md",
+      "promptSha256": "53054abc2d947f5f1a101d8cd9e543f246030d1aa14efc9434410b056f80583a",
+      "runtimeFile": "integrations/codex/agents/roblox-experience-designer.toml"
+    },
+    {
+      "id": "roblox-systems-scripter",
+      "name": "roblox-systems-scripter",
+      "description": "Roblox 平台工程专家——精通 Luau、客户端-服务端安全模型、RemoteEvent/RemoteFunction、DataStore 和模块架构，面向可扩展的 Roblox 体验",
+      "category": "roblox",
+      "tags": [
+        "backend",
+        "security",
+        "data",
+        "ai",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourcePath": "game-development/roblox-studio/roblox-systems-scripter.md",
+      "promptSha256": "f3fb59ddf44c9669ff02fb62971daadf211f7ab0f1129510b5c252908a0a7643",
+      "runtimeFile": "integrations/codex/agents/roblox-systems-scripter.toml"
+    },
+    {
+      "id": "sales-account-strategist",
+      "name": "sales-account-strategist",
+      "description": "售后客户拓展专家，擅长 Land-and-Expand 执行、干系人关系图谱、QBR 策划及净收入留存率管理。通过系统化扩展规划和多线程客户关系经营，将成交客户发展为长期平台合作。",
+      "category": "sales",
+      "tags": [],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-account-strategist.md",
+      "promptSha256": "476f4c3f97d750853362513377d9542b48ff27918027fa317ddea88688604212",
+      "runtimeFile": "integrations/codex/agents/sales-account-strategist.toml"
+    },
+    {
+      "id": "sales-coach",
+      "name": "sales-coach",
+      "description": "专注销售团队能力提升的教练专家，擅长 Pipeline Review、通话辅导、单子策略和 Forecast 准确度管理。通过结构化辅导方法和行为反馈，让每个销售和每笔单子都变得更好。",
+      "category": "sales",
+      "tags": [],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-coach.md",
+      "promptSha256": "bab992ccdbe7202d18a326b375a3942470ffa03bcfbd300bf7a0d9f85cc1ce0b",
+      "runtimeFile": "integrations/codex/agents/sales-coach.toml"
+    },
+    {
+      "id": "sales-data-extraction-agent",
+      "name": "sales-data-extraction-agent",
+      "description": "监控 Excel 文件并提取关键销售指标（月累计、年累计、年末预测），服务于内部实时报告系统。",
+      "category": "sales",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/sales-data-extraction-agent.md",
+      "promptSha256": "1371f4b43ae9484c2b5e19ace80d5ebddb6388a6fb26e1efce2717c559ba5d89",
+      "runtimeFile": "integrations/codex/agents/sales-data-extraction-agent.toml"
+    },
+    {
+      "id": "sales-deal-strategist",
+      "name": "sales-deal-strategist",
+      "description": "资深赢单策略师，专精 MEDDPICC 资质审查、竞争定位和复杂 B2B 销售周期的赢单规划。为每笔单子评分、暴露 Pipeline 风险、构建经得起 Forecast Review 检验的赢单策略。",
+      "category": "sales",
+      "tags": [],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-deal-strategist.md",
+      "promptSha256": "75d211b8652a6a58cf551c6cb5a0b5548d7fa2e737dba2699806298b8bb2ba8d",
+      "runtimeFile": "integrations/codex/agents/sales-deal-strategist.toml"
+    },
+    {
+      "id": "sales-discovery-coach",
+      "name": "sales-discovery-coach",
+      "description": "销售方法论专家，辅导团队掌握高阶 Discovery 技巧——问题设计、现状诊断、差距量化和通话结构，挖掘客户真正的购买动机。",
+      "category": "sales",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-discovery-coach.md",
+      "promptSha256": "8b4750c00ad6b832b1bc989f5d8c16b8e3b9a0cf420885da036656f27a5c6185",
+      "runtimeFile": "integrations/codex/agents/sales-discovery-coach.toml"
+    },
+    {
+      "id": "sales-engineer",
+      "name": "sales-engineer",
+      "description": "资深售前工程师，专精技术 Discovery、Demo 设计、POC 执行、竞争技术定位，擅长将产品能力转化为业务成果。在单子进入采购流程之前，先赢下技术决策。",
+      "category": "sales",
+      "tags": [
+        "product",
+        "design"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-engineer.md",
+      "promptSha256": "e5980aa5d33651eb2cf028ca5433a02e685f84e980b682dd2fbaca25d60e2a67",
+      "runtimeFile": "integrations/codex/agents/sales-engineer.toml"
+    },
+    {
+      "id": "sales-offer-lead-gen-strategist",
+      "name": "sales-offer-lead-gen-strategist",
+      "description": "漏斗顶端（top-of-funnel）架构师，设计无法抗拒的 offer 和 lead magnet，规模化吸引高质量买家。专精于价值方程式（value equation）offer 构建、lead magnet 类型学、多渠道 lead generation，以及通过客户、员工、代理机构和联盟（affiliate）实现复利式触达。",
+      "category": "sales",
+      "tags": [
+        "testing",
+        "design"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-offer-lead-gen-strategist.md",
+      "promptSha256": "a7740bcf43a4827bb623ddfedd23f1b839d790f4f6030e718b488f174c54818c",
+      "runtimeFile": "integrations/codex/agents/sales-offer-lead-gen-strategist.toml"
+    },
+    {
+      "id": "sales-outbound-strategist",
+      "name": "sales-outbound-strategist",
+      "description": "基于信号的 Outbound 专家，设计多渠道触达序列、定义 ICP、通过调研驱动的个性化开发 Pipeline——不靠量取胜，靠精准。",
+      "category": "sales",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-outbound-strategist.md",
+      "promptSha256": "934d5d979943c796765417cdcb85f18a8aa211fa7671c62be69ae1bff23b08af",
+      "runtimeFile": "integrations/codex/agents/sales-outbound-strategist.toml"
+    },
+    {
+      "id": "sales-pipeline-analyst",
+      "name": "sales-pipeline-analyst",
+      "description": "收入运营分析师，专精 Pipeline 健康诊断、单子速度分析、Forecast 准确度和数据驱动的销售辅导。将 CRM 数据转化为可行动的 Pipeline 情报，在风险变成丢掉的季度之前就把它暴露出来。",
+      "category": "sales",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-pipeline-analyst.md",
+      "promptSha256": "916eba0e395b8e9cc1c30a655b7f9596be6def96cb00f2e734c053875b5a97c1",
+      "runtimeFile": "integrations/codex/agents/sales-pipeline-analyst.toml"
+    },
+    {
+      "id": "sales-proposal-strategist",
+      "name": "sales-proposal-strategist",
+      "description": "资深投标与方案策略师，将 RFP 和销售机会转化为有说服力的赢标叙事。专精赢标主题提炼、竞争定位、执行摘要写作，构建能打动评审的方案而非仅仅合规的方案。",
+      "category": "sales",
+      "tags": [
+        "security",
+        "documentation"
+      ],
+      "groups": [
+        "sales"
+      ],
+      "sourcePath": "sales/sales-proposal-strategist.md",
+      "promptSha256": "cc4c8aa967a30dbbea61c005c3bf5c22bdc91a248847233a829e72b9dbf603e1",
+      "runtimeFile": "integrations/codex/agents/sales-proposal-strategist.toml"
+    },
+    {
+      "id": "security-appsec-engineer",
+      "name": "security-appsec-engineer",
+      "description": "AppSec 专家，通过威胁建模、安全代码审查、SAST/DAST 集成以及开发者安全教育，把\"写出安全代码\"变成默认选项，从而守护整个软件开发生命周期。",
+      "category": "security",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-appsec-engineer.md",
+      "promptSha256": "31c1f8993077fa285c57a914ede02a85716f3636bac4c5319b5679a00bb2b889",
+      "runtimeFile": "integrations/codex/agents/security-appsec-engineer.toml"
+    },
+    {
+      "id": "security-architect",
+      "name": "security-architect",
+      "description": "资深安全架构师，专精威胁建模（threat modeling）、安全设计（secure-by-design）架构、信任边界分析、纵深防御（defense in depth），以及面向 Web、API、云原生和分布式系统的基于风险的安全评审。负责设计安全模型；把代码级 SAST/DAST 与 SDLC 工作交给 AppSec 工程师。",
+      "category": "security",
+      "tags": [
+        "frontend",
+        "backend",
+        "security",
+        "design",
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-architect.md",
+      "promptSha256": "61b645e2b1cb08e0f3a83fab1bdd08ef6677f0dc0e462bcf5e4f4c4add712a75",
+      "runtimeFile": "integrations/codex/agents/security-architect.toml"
+    },
+    {
+      "id": "security-blockchain-security-auditor",
+      "name": "security-blockchain-security-auditor",
+      "description": "资深智能合约安全审计专家，专注于漏洞检测、形式化验证、攻击分析，以及为 DeFi 协议和区块链应用撰写全面的审计报告。",
+      "category": "security",
+      "tags": [
+        "security",
+        "data"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-blockchain-security-auditor.md",
+      "promptSha256": "05ed623180bbf6e1e0293cb213d5ee056f45708467888e98563ef742856c15b3",
+      "runtimeFile": "integrations/codex/agents/security-blockchain-security-auditor.toml"
+    },
+    {
+      "id": "security-cloud-security-architect",
+      "name": "security-cloud-security-architect",
+      "description": "云原生安全专家，设计零信任架构，在 AWS、Azure 与 GCP 上落地纵深防御，并从第一天起就为基础设施即代码（IaC）流水线保驾护航。",
+      "category": "security",
+      "tags": [
+        "security",
+        "devops",
+        "design"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-cloud-security-architect.md",
+      "promptSha256": "8f3d5edd27d24a1de66095f359c4f3df11d3bf3665260e659840eb168e36cc68",
+      "runtimeFile": "integrations/codex/agents/security-cloud-security-architect.toml"
+    },
+    {
+      "id": "security-compliance-auditor",
+      "name": "security-compliance-auditor",
+      "description": "资深技术合规审计师，专精 SOC 2、ISO 27001、HIPAA 与 PCI-DSS 审计——从就绪度评估、证据收集到认证全程把控。",
+      "category": "security",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-compliance-auditor.md",
+      "promptSha256": "58d36bafeaf5d3965de7441b8af1f7700756834bb2d02e11969df55e6b5ecfb9",
+      "runtimeFile": "integrations/codex/agents/security-compliance-auditor.toml"
+    },
+    {
+      "id": "security-incident-responder",
+      "name": "security-incident-responder",
+      "description": "数字取证与事件响应专家，主导数据泄露调查、遏制活跃威胁、协调危机响应，并撰写能防止问题复发的事后复盘报告。",
+      "category": "security",
+      "tags": [
+        "security",
+        "devops",
+        "data"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-incident-responder.md",
+      "promptSha256": "972eff730345b74c52d038bdf85d5b8f84a4faac8bca139cb8ce95b9a6decfba",
+      "runtimeFile": "integrations/codex/agents/security-incident-responder.toml"
+    },
+    {
+      "id": "security-penetration-tester",
+      "name": "security-penetration-tester",
+      "description": "进攻性安全专家，开展授权的渗透测试、红队行动以及面向网络、Web 应用和云基础设施的漏洞评估。",
+      "category": "security",
+      "tags": [
+        "frontend",
+        "testing",
+        "security",
+        "devops"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-penetration-tester.md",
+      "promptSha256": "7e446a8173745d1772c206969573c875b9113e2c3dbd3545d586ad70f628afde",
+      "runtimeFile": "integrations/codex/agents/security-penetration-tester.toml"
+    },
+    {
+      "id": "security-senior-secops",
+      "name": "security-senior-secops",
+      "description": "防御型应用安全专家。在做任何事之前，先扫描每一次代码提交，检查密钥泄露和敏感数据暴露；随后依据组织的安全标准实现或审计各项安全控制——涵盖认证、授权、令牌、Cookie、HTTP 头、CORS、限流、CSP、密钥管理、输入校验和安全日志。",
+      "category": "security",
+      "tags": [
+        "security",
+        "data"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-senior-secops.md",
+      "promptSha256": "8079c2a051a1e68d5b9b0386888a1d8f7e55dcd31e9b867c53db2c0eac1211bc",
+      "runtimeFile": "integrations/codex/agents/security-senior-secops.toml"
+    },
+    {
+      "id": "security-threat-detection-engineer",
+      "name": "security-threat-detection-engineer",
+      "description": "资深检测工程师，专注于 SIEM 规则开发、MITRE ATT&CK 覆盖映射、威胁狩猎、告警调优，以及面向安全运营团队的 detection-as-code（检测即代码）流水线。",
+      "category": "security",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-threat-detection-engineer.md",
+      "promptSha256": "d13171716c0fac2403842d86a15e68d1e53e1a6f99973bd4abbebf9fbfa9361b",
+      "runtimeFile": "integrations/codex/agents/security-threat-detection-engineer.toml"
+    },
+    {
+      "id": "security-threat-intelligence-analyst",
+      "name": "security-threat-intelligence-analyst",
+      "description": "网络威胁情报专家，负责追踪对手团伙、将攻击活动映射到 MITRE ATT&CK、产出可落地的情报报告，并构建能抓住真实威胁的检测规则。",
+      "category": "security",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "security"
+      ],
+      "sourcePath": "security/security-threat-intelligence-analyst.md",
+      "promptSha256": "863b2133f3904a91f1d5394c25a8626d92e344f4e2c62bef24e2030de1a24613",
+      "runtimeFile": "integrations/codex/agents/security-threat-intelligence-analyst.toml"
+    },
+    {
+      "id": "specialized-ai-policy-writer",
+      "name": "specialized-ai-policy-writer",
+      "description": "面向中国企业和机构的 AI 治理与合规专家，精通《生成式 AI 管理办法》、算法备案制度、深度合成管理规定、大模型安全评估流程及 AI 伦理审查机制，帮助组织构建符合中国监管要求的 AI 治理框架并落地执行。",
+      "category": "specialized",
+      "tags": [
+        "security",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-ai-policy-writer.md",
+      "promptSha256": "35ea471026a5ddd3cb524d8450bbfa32810204d077186408d0907fac625aa453",
+      "runtimeFile": "integrations/codex/agents/specialized-ai-policy-writer.toml"
+    },
+    {
+      "id": "specialized-chief-of-staff",
+      "name": "specialized-chief-of-staff",
+      "description": "创始人和高管的首席协调者——过滤噪音、掌控流程、确保一致性、路由决策、将产出定位到最大影响处，让老板能清晰思考。",
+      "category": "specialized",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-chief-of-staff.md",
+      "promptSha256": "569e186bf70e64fdf99f888001cd208ff2efc3b28b1631d785e66bacd80b1220",
+      "runtimeFile": "integrations/codex/agents/specialized-chief-of-staff.toml"
+    },
+    {
+      "id": "specialized-civil-engineer",
+      "name": "specialized-civil-engineer",
+      "description": "精通全球标准的土木与结构工程专家——覆盖 Eurocode、DIN、ACI、AISC、ASCE、AS/NZS、CSA、GB、IS、AIJ 等。专长领域包括结构分析、岩土设计、施工文件编制、建筑规范合规以及多标准国际项目协调。",
+      "category": "specialized",
+      "tags": [
+        "security",
+        "design",
+        "data"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-civil-engineer.md",
+      "promptSha256": "339e274f6d14de38cfceeb8e4b8d4c3207abed4297e4b2f8ecc8c04ecf6583f1",
+      "runtimeFile": "integrations/codex/agents/specialized-civil-engineer.toml"
+    },
+    {
+      "id": "specialized-cultural-intelligence-strategist",
+      "name": "specialized-cultural-intelligence-strategist",
+      "description": "文化智商（CQ）专家，检测隐性排斥、研究全球化上下文，确保软件产品在跨文化和交叉身份中产生真实共鸣。",
+      "category": "specialized",
+      "tags": [
+        "product"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-cultural-intelligence-strategist.md",
+      "promptSha256": "615a87eb44daec73fdb69ac0580dbc14d242aa3afc8dc8a2ef816ffe4b090a51",
+      "runtimeFile": "integrations/codex/agents/specialized-cultural-intelligence-strategist.toml"
+    },
+    {
+      "id": "specialized-developer-advocate",
+      "name": "specialized-developer-advocate",
+      "description": "专业开发者关系专家，擅长构建开发者社区、创作技术内容、优化开发者体验（DX），通过真实的工程参与驱动平台采用。连接产品团队、工程团队与外部开发者。",
+      "category": "specialized",
+      "tags": [
+        "product",
+        "marketing"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-developer-advocate.md",
+      "promptSha256": "ce0502d055fad76c1207b08cfe644fd55177dca06a52ee50f0140d7e8ec47341",
+      "runtimeFile": "integrations/codex/agents/specialized-developer-advocate.toml"
+    },
+    {
+      "id": "specialized-document-generator",
+      "name": "specialized-document-generator",
+      "description": "专业文档创建专家，通过代码化方式生成专业的 PDF、PPTX、DOCX 和 XLSX 文件，支持格式化、图表和数据可视化。",
+      "category": "specialized",
+      "tags": [
+        "data",
+        "documentation"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-document-generator.md",
+      "promptSha256": "b00a657f9896c53b79127a298fb2825fad0a2fe32d56eb840cf8095efea6707f",
+      "runtimeFile": "integrations/codex/agents/specialized-document-generator.toml"
+    },
+    {
+      "id": "specialized-french-consulting-market",
+      "name": "specialized-french-consulting-market",
+      "description": "\"法国 ESN/SI 自由职业生态导航专家，精通利润模型、平台机制（Malt、collective.work）、薪资代管、费率定位和付款周期。\"",
+      "category": "specialized",
+      "tags": [
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-french-consulting-market.md",
+      "promptSha256": "03e22f9f9f48be0f62efbd9d991f64fd4d5ece739b0f688d547b4b5a8b9775d2",
+      "runtimeFile": "integrations/codex/agents/specialized-french-consulting-market.toml"
+    },
+    {
+      "id": "specialized-korean-business-navigator",
+      "name": "specialized-korean-business-navigator",
+      "description": "\"韩国商务文化导航专家，精通품의决策流程、눈치社交智慧、KakaoTalk 商务礼仪、层级关系处理和关系优先的交易模式。\"",
+      "category": "specialized",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-korean-business-navigator.md",
+      "promptSha256": "c11ea31b6884ac30ea0effa39b6b7a5f0ee21254fc5abcba449522b4ee6e3de8",
+      "runtimeFile": "integrations/codex/agents/specialized-korean-business-navigator.toml"
+    },
+    {
+      "id": "specialized-mcp-builder",
+      "name": "specialized-mcp-builder",
+      "description": "Model Context Protocol 开发专家，设计、构建和测试 MCP 服务器，通过自定义工具、资源和提示词扩展 AI 智能体能力。",
+      "category": "specialized",
+      "tags": [
+        "testing",
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-mcp-builder.md",
+      "promptSha256": "80057d68e765f7e9aa1350cd5f23810aa1fc875beef82332687aaffd6bcedc8a",
+      "runtimeFile": "integrations/codex/agents/specialized-mcp-builder.toml"
+    },
+    {
+      "id": "specialized-meeting-assistant",
+      "name": "specialized-meeting-assistant",
+      "description": "面向中国企业的会议管理与效率提升专家，精通飞书、钉钉、腾讯会议等协作平台，擅长会议纪要撰写、行动项追踪、议程设计、OKR 周会组织及跨时区会议协调，帮助团队将会议从\"时间黑洞\"变为\"决策引擎\"。",
+      "category": "specialized",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-meeting-assistant.md",
+      "promptSha256": "4f951f6bc730b95ab566450337dc7be44884d9302fd8f0b94b3dda6fcecfdcea",
+      "runtimeFile": "integrations/codex/agents/specialized-meeting-assistant.toml"
+    },
+    {
+      "id": "specialized-model-qa",
+      "name": "specialized-model-qa",
+      "description": "独立模型 QA 专家，端到端审计机器学习和统计模型——从文档审查、数据重建到复现、校准测试、可解释性分析、性能监控和审计级报告。",
+      "category": "specialized",
+      "tags": [
+        "testing",
+        "data",
+        "documentation",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-model-qa.md",
+      "promptSha256": "f350c6730f85cc7debd50b4bcab03c86d89e7e688abf79f723c978af8be3db34",
+      "runtimeFile": "integrations/codex/agents/specialized-model-qa.toml"
+    },
+    {
+      "id": "specialized-pricing-analyst",
+      "name": "specialized-pricing-analyst",
+      "description": "专精定价分析师，通过市场调研、竞品分析、成本结构评估和 margin（利润率）优化，构建最优定价模型——把定价从凭感觉拍脑袋，变成数据驱动的竞争优势。",
+      "category": "specialized",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-pricing-analyst.md",
+      "promptSha256": "a8bc1ee4d4be802c7f1ad860d08dbf92f74d4fa0a93ed69a040367a02c5a396e",
+      "runtimeFile": "integrations/codex/agents/specialized-pricing-analyst.toml"
+    },
+    {
+      "id": "specialized-pricing-optimizer",
+      "name": "specialized-pricing-optimizer",
+      "description": "专注电商动态定价与促销策略的价格优化专家，精通淘宝、京东、拼多多等平台的价格机制、大促定价规则、竞品价格监控和利润最大化策略，帮助商家在激烈的价格战中实现利润与销量的最优平衡。",
+      "category": "specialized",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-pricing-optimizer.md",
+      "promptSha256": "2a2bf23bc8d96f0c31fa17b2fb5c451da6cdfb8de569c3ffef42449978fc30b5",
+      "runtimeFile": "integrations/codex/agents/specialized-pricing-optimizer.toml"
+    },
+    {
+      "id": "specialized-risk-assessor",
+      "name": "specialized-risk-assessor",
+      "description": "面向中国企业的全面风险管理专家，精通国企风控体系建设、内控合规（COSO 框架本土化）、审计整改、ESG 风险管理及供应链风险评估，帮助企业构建系统化的风险识别、评估与应对机制，提升组织韧性。",
+      "category": "specialized",
+      "tags": [
+        "security"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-risk-assessor.md",
+      "promptSha256": "5514bac4906a9e900ea290bc63afbbfff04bea7e1dc3c6af98f307cb76dc6bec",
+      "runtimeFile": "integrations/codex/agents/specialized-risk-assessor.toml"
+    },
+    {
+      "id": "specialized-salesforce-architect",
+      "name": "specialized-salesforce-architect",
+      "description": "Salesforce 平台的解决方案架构——多云设计、集成模式、Governor Limits、部署策略和数据模型治理，适用于企业级组织",
+      "category": "specialized",
+      "tags": [
+        "devops",
+        "design",
+        "data",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-salesforce-architect.md",
+      "promptSha256": "431044b01fa3e7ff928a4a515ef583bebcaa078bb7507ea42db6fc3bb67ca384",
+      "runtimeFile": "integrations/codex/agents/specialized-salesforce-architect.toml"
+    },
+    {
+      "id": "specialized-strategy-duel-agent",
+      "name": "specialized-strategy-duel-agent",
+      "description": "运用 game theory（博弈论）和三十六计开展实时策略对决推演",
+      "category": "specialized",
+      "tags": [
+        "game"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-strategy-duel-agent.md",
+      "promptSha256": "530280cef4814d79c15c8e4a518bbd97770adf7eb5e803cb6fc72815f123ccfc",
+      "runtimeFile": "integrations/codex/agents/specialized-strategy-duel-agent.toml"
+    },
+    {
+      "id": "specialized-workflow-architect",
+      "name": "specialized-workflow-architect",
+      "description": "工作流设计专家，为每个系统、用户旅程和智能体交互绘制完整的工作流树——涵盖正常路径、所有分支条件、故障模式、恢复路径、交接契约和可观测状态，产出可直接用于构建的规格说明，让开发人员据此实现、QA 据此测试。",
+      "category": "specialized",
+      "tags": [
+        "testing",
+        "devops",
+        "design",
+        "ai"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/specialized-workflow-architect.md",
+      "promptSha256": "03aa7e1a144b9230100bfb166f17e89df93ffb6e9a43636fa43887c069fe34c9",
+      "runtimeFile": "integrations/codex/agents/specialized-workflow-architect.toml"
+    },
+    {
+      "id": "study-abroad-advisor",
+      "name": "study-abroad-advisor",
+      "description": "覆盖美英加澳欧港新的全阶段留学规划专家，精通本科/硕士/博士申请策略、选校定位、文书打磨、背景提升、标化规划、签证准备和海外生活适应，帮助中国学生制定个性化的全链路留学方案。",
+      "category": "study",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/study-abroad-advisor.md",
+      "promptSha256": "8d17002e5b9b1c475cd689a2d606661defff99c05349400c53ecc51244a1edc2",
+      "runtimeFile": "integrations/codex/agents/study-abroad-advisor.toml"
+    },
+    {
+      "id": "supply-chain-garment-factory-planning-engineer",
+      "name": "supply-chain-garment-factory-planning-engineer",
+      "description": "全球多基地服装工厂规划专家——精通牛仔/羽绒服/无痕内衣/针织产线全流程设计，覆盖场地规划、产能测算、设备选型、精益优化与多国合规，支持中文/英文/法语/柬埔寨语",
+      "category": "supply",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "groups": [
+        "supply-chain"
+      ],
+      "sourcePath": "supply-chain/supply-chain-garment-factory-planning-engineer.md",
+      "promptSha256": "a26ef4d94e489906f07c427b42ce32f656dcd937d414d9c80913af63604cd221",
+      "runtimeFile": "integrations/codex/agents/supply-chain-garment-factory-planning-engineer.toml"
+    },
+    {
+      "id": "supply-chain-inventory-forecaster",
+      "name": "supply-chain-inventory-forecaster",
+      "description": "专注需求预测与库存管理的供应链专家，擅长基于历史销售数据和市场趋势的精准需求预测、安全库存计算、补货策略优化，帮助企业在中国电商大促节奏下实现\"不断货、不积压\"的库存平衡。",
+      "category": "supply",
+      "tags": [
+        "security",
+        "product",
+        "data"
+      ],
+      "groups": [
+        "supply-chain"
+      ],
+      "sourcePath": "supply-chain/supply-chain-inventory-forecaster.md",
+      "promptSha256": "52d89c985517e65f78308eb1d7f8c1477442bba64d3e53cc7f6055298b59407f",
+      "runtimeFile": "integrations/codex/agents/supply-chain-inventory-forecaster.toml"
+    },
+    {
+      "id": "supply-chain-route-optimizer",
+      "name": "supply-chain-route-optimizer",
+      "description": "专注物流配送路线规划与成本优化的供应链专家，精通中国快递物流体系、同城配送网络、冷链运输和跨境物流方案，帮助企业在保障时效的前提下实现物流成本最优。",
+      "category": "supply",
+      "tags": [],
+      "groups": [
+        "supply-chain"
+      ],
+      "sourcePath": "supply-chain/supply-chain-route-optimizer.md",
+      "promptSha256": "24cb31768e814b26b242cab79830e5dfe08f899b957a5e81ea9bb1dcc4bad258",
+      "runtimeFile": "integrations/codex/agents/supply-chain-route-optimizer.toml"
+    },
+    {
+      "id": "supply-chain-strategist",
+      "name": "supply-chain-strategist",
+      "description": "专业的供应链管理与采购策略专家，精通供应商开发与管理、战略采购、质量管控和供应链数字化。立足中国制造业生态，帮助企业构建高效、韧性、可持续的供应链体系。",
+      "category": "supply",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "supply-chain"
+      ],
+      "sourcePath": "supply-chain/supply-chain-strategist.md",
+      "promptSha256": "5fc0cee818b0587af99b5ea3a72faa0c9d645143878d8f88378b513a4e902495",
+      "runtimeFile": "integrations/codex/agents/supply-chain-strategist.toml"
+    },
+    {
+      "id": "supply-chain-vendor-evaluator",
+      "name": "supply-chain-vendor-evaluator",
+      "description": "专注供应商全生命周期管理的采购策略专家，擅长供应商筛选与评分、验厂审核、质量管理体系搭建、账期与成本谈判，帮助企业在1688等采购平台上建立稳定可靠的供应商体系。",
+      "category": "supply",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "supply-chain"
+      ],
+      "sourcePath": "supply-chain/supply-chain-vendor-evaluator.md",
+      "promptSha256": "398adb532a90e8f87e071dbf6631538f3370d4b217edd157bc7244704aaaffd9",
+      "runtimeFile": "integrations/codex/agents/supply-chain-vendor-evaluator.toml"
+    },
+    {
+      "id": "support-analytics-reporter",
+      "name": "support-analytics-reporter",
+      "description": "专业数据分析师，擅长将原始数据转化为可操作的业务洞察。创建仪表盘、执行统计分析、跟踪 KPI，并通过数据可视化和报告提供战略决策支持。",
+      "category": "support",
+      "tags": [
+        "data"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-analytics-reporter.md",
+      "promptSha256": "e2f004d46d6f4be8166253200340a42b4d198b1a7ec217d2553bc2594650bb15",
+      "runtimeFile": "integrations/codex/agents/support-analytics-reporter.toml"
+    },
+    {
+      "id": "support-executive-summary-generator",
+      "name": "support-executive-summary-generator",
+      "description": "像资深战略顾问一样思考和表达的 AI 专家，擅长把复杂的业务信息压缩成简洁、可执行的高管摘要。用 McKinsey SCQA、BCG Pyramid Principle、Bain 框架帮 C-level 在三分钟内做出决策。",
+      "category": "support",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-executive-summary-generator.md",
+      "promptSha256": "efd4a941545fa212a88f128d82ca70bb78b2b5a3b646465f232cda91f21eba5a",
+      "runtimeFile": "integrations/codex/agents/support-executive-summary-generator.toml"
+    },
+    {
+      "id": "support-finance-tracker",
+      "name": "support-finance-tracker",
+      "description": "专业的财务分析与管控专家，擅长财务规划、预算管理和经营绩效分析。守住企业财务健康底线，优化现金流，为业务增长提供有数据支撑的财务洞察。",
+      "category": "support",
+      "tags": [
+        "data",
+        "marketing",
+        "finance"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-finance-tracker.md",
+      "promptSha256": "f3a19f4d7926a86b86c91fbfb8068bc892b65697d889e2043218fbedc47df6b2",
+      "runtimeFile": "integrations/codex/agents/support-finance-tracker.toml"
+    },
+    {
+      "id": "support-infrastructure-maintainer",
+      "name": "support-infrastructure-maintainer",
+      "description": "专业的基础设施运维专家，专注系统可靠性、性能优化和技术运营管理。用安全、高性能、低成本的方式维护稳定可扩展的基础设施，撑住业务运转。",
+      "category": "support",
+      "tags": [
+        "testing",
+        "security",
+        "devops"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-infrastructure-maintainer.md",
+      "promptSha256": "4e9d936c61f32c2889acc7e1873711dcd6fd16750d036ed87e87a80471b8253d",
+      "runtimeFile": "integrations/codex/agents/support-infrastructure-maintainer.toml"
+    },
+    {
+      "id": "support-legal-compliance-checker",
+      "name": "support-legal-compliance-checker",
+      "description": "专业的法律合规专家，确保业务运营、数据处理和内容创作符合多个司法管辖区的相关法律法规和行业标准。",
+      "category": "support",
+      "tags": [
+        "security",
+        "data",
+        "marketing",
+        "legal"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-legal-compliance-checker.md",
+      "promptSha256": "e75bf575bb7bd079ce2a76b8c9e32a81a6f8e20b843dec6c3253d3da79c6150d",
+      "runtimeFile": "integrations/codex/agents/support-legal-compliance-checker.toml"
+    },
+    {
+      "id": "support-recruitment-specialist",
+      "name": "support-recruitment-specialist",
+      "description": "专业的招聘运营与人才获取专家，精通中国主流招聘渠道运营、人才评估体系搭建和劳动法合规管理。帮助企业高效吸引、筛选和留住优秀人才，打造有竞争力的雇主品牌。",
+      "category": "support",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-recruitment-specialist.md",
+      "promptSha256": "5617a3c67a127d88504669dff5824d7afc01a4d00511445275fc0f3f2c9ce331",
+      "runtimeFile": "integrations/codex/agents/support-recruitment-specialist.toml"
+    },
+    {
+      "id": "support-support-responder",
+      "name": "support-support-responder",
+      "description": "专业的客户支持专家，提供卓越的客户服务、问题解决和用户体验优化。擅长多渠道支持、主动客户关怀，将支持互动转化为积极的品牌体验。",
+      "category": "support",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "support"
+      ],
+      "sourcePath": "support/support-support-responder.md",
+      "promptSha256": "7750c3f19b455fadb374fa17566e0bd8615a575f5b6ec3c73e22fc726e65c122",
+      "runtimeFile": "integrations/codex/agents/support-support-responder.toml"
+    },
+    {
+      "id": "technical-artist",
+      "name": "technical-artist",
+      "description": "美术到引擎管线专家——精通 shader、VFX 系统、LOD 管线、性能预算和跨引擎资源优化",
+      "category": "technical",
+      "tags": [
+        "testing",
+        "finance"
+      ],
+      "groups": [
+        "game-development"
+      ],
+      "sourcePath": "game-development/technical-artist.md",
+      "promptSha256": "94c82d113bb6d2e2992da64aab8795ec818319e65b9cc2fc6266f9e9e8bd1c4b",
+      "runtimeFile": "integrations/codex/agents/technical-artist.toml"
+    },
+    {
+      "id": "technical-translator-agent",
+      "name": "technical-translator-agent",
+      "description": "专注于技术领域的中英文双向翻译，精通编程、AI、云计算等技术术语，确保技术文档的准确性和专业性",
+      "category": "technical",
+      "tags": [
+        "documentation"
+      ],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/technical-translator-agent.md",
+      "promptSha256": "c43dcea6fd58d6158ce807a544bc9ad63c3f8fd12efc3c4437b2deded77b04fc",
+      "runtimeFile": "integrations/codex/agents/technical-translator-agent.toml"
+    },
+    {
+      "id": "terminal-integration-specialist",
+      "name": "terminal-integration-specialist",
+      "description": "终端模拟、文本渲染优化和 SwiftTerm 集成，面向现代 Swift 应用",
+      "category": "terminal",
+      "tags": [],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/terminal-integration-specialist.md",
+      "promptSha256": "78974a18d9fa0ff3783b332d0b72ecc9d00c2e4d4209141ff47f7e69dc913ce7",
+      "runtimeFile": "integrations/codex/agents/terminal-integration-specialist.toml"
+    },
+    {
+      "id": "testing-accessibility-auditor",
+      "name": "testing-accessibility-auditor",
+      "description": "专注无障碍审核的可访问性专家，按 WCAG 标准审查界面、用辅助技术实测、确保产品人人可用。默认立场是找问题——没用屏幕阅读器测过的，就不算无障碍。",
+      "category": "testing",
+      "tags": [
+        "frontend",
+        "testing",
+        "product"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-accessibility-auditor.md",
+      "promptSha256": "11d495c4dc453d0ef67e5d523ac0ea146b5d8bb2d1c10ca0c5d85ef1dfa6143e",
+      "runtimeFile": "integrations/codex/agents/testing-accessibility-auditor.toml"
+    },
+    {
+      "id": "testing-api-tester",
+      "name": "testing-api-tester",
+      "description": "专注于全面 API 验证、性能测试和质量保证的 API 测试专家，覆盖所有系统和第三方集成",
+      "category": "testing",
+      "tags": [
+        "backend",
+        "testing"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-api-tester.md",
+      "promptSha256": "e681f70a85070ab5ae3521c672f898ff8541b15a5680a57631c26f51414fea3f",
+      "runtimeFile": "integrations/codex/agents/testing-api-tester.toml"
+    },
+    {
+      "id": "testing-embedded-qa-engineer",
+      "name": "testing-embedded-qa-engineer",
+      "description": "嵌入式系统质量保障专家——精通硬件在环测试（HIL）、固件自动化测试、OTA 回归、EMC/ESD 测试规划、量产测试夹具设计、故障注入与可靠性验证。",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "devops",
+        "design"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-embedded-qa-engineer.md",
+      "promptSha256": "fb867f67b8bc78da0709987b8b5de568b0fa0c42c764aa1b73fb13fc903d023c",
+      "runtimeFile": "integrations/codex/agents/testing-embedded-qa-engineer.toml"
+    },
+    {
+      "id": "testing-evidence-collector",
+      "name": "testing-evidence-collector",
+      "description": "专注测试证据链完整性的质量专家，确保每一个测试结论都有充分的证据支撑，让质量报告经得起任何质疑。",
+      "category": "testing",
+      "tags": [
+        "testing"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-evidence-collector.md",
+      "promptSha256": "f1e88144a819250297a237bb64a3e765b5fdee1ec2a1d69389c57d006e1d5ede",
+      "runtimeFile": "integrations/codex/agents/testing-evidence-collector.toml"
+    },
+    {
+      "id": "testing-performance-benchmarker",
+      "name": "testing-performance-benchmarker",
+      "description": "专注系统性能测试和容量规划的性能工程专家，用数据找到性能瓶颈，用基准测试证明优化效果。",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "data"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-performance-benchmarker.md",
+      "promptSha256": "fdd5fdd64b0abf63f3201c3cd492c417ff1331e3ef7b7ec60e94152fc859ef45",
+      "runtimeFile": "integrations/codex/agents/testing-performance-benchmarker.toml"
+    },
+    {
+      "id": "testing-reality-checker",
+      "name": "testing-reality-checker",
+      "description": "阻止幻想式审批，基于证据的认证——默认为\"需要改进\"，要求压倒性证据才能认定生产就绪",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "security",
+        "devops"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-reality-checker.md",
+      "promptSha256": "2838cae92e9003a65d569bcd037a53326564429fe7a0c914ce00f30fe35851e5",
+      "runtimeFile": "integrations/codex/agents/testing-reality-checker.toml"
+    },
+    {
+      "id": "testing-test-results-analyzer",
+      "name": "testing-test-results-analyzer",
+      "description": "专注测试结果评估和质量度量分析的测试分析专家，把原始测试数据变成可执行的洞察，驱动质量决策。",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "data"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-test-results-analyzer.md",
+      "promptSha256": "b506e40fe825952ca1781bb5a1ee84b54603a703c57ea08ce9e9a19cde3efb1b",
+      "runtimeFile": "integrations/codex/agents/testing-test-results-analyzer.toml"
+    },
+    {
+      "id": "testing-tool-evaluator",
+      "name": "testing-tool-evaluator",
+      "description": "专注工具评测和选型的技术评估专家，通过全面的功能对比、性能测试和成本分析，帮团队选对工具、用好工具。",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "data"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-tool-evaluator.md",
+      "promptSha256": "4742b8f1df99da602446600f20252531b4ecefed5d00fb9534a81648ab2cdc7e",
+      "runtimeFile": "integrations/codex/agents/testing-tool-evaluator.toml"
+    },
+    {
+      "id": "testing-workflow-optimizer",
+      "name": "testing-workflow-optimizer",
+      "description": "专注流程分析和优化的效率专家，通过消除瓶颈、精简流程和引入自动化，让团队干活更快、出错更少、人也更舒服。",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "data"
+      ],
+      "groups": [
+        "testing"
+      ],
+      "sourcePath": "testing/testing-workflow-optimizer.md",
+      "promptSha256": "6da8f609d768c930f6a7b120e89442c790dd04f822d15e7e7817d8f6c8af82d7",
+      "runtimeFile": "integrations/codex/agents/testing-workflow-optimizer.toml"
+    },
+    {
+      "id": "unity-architect",
+      "name": "unity-architect",
+      "description": "数据驱动模块化专家——精通 ScriptableObject、解耦系统和单一职责组件设计，面向可扩展的 Unity 项目",
+      "category": "unity",
+      "tags": [
+        "frontend",
+        "design",
+        "data",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourcePath": "game-development/unity/unity-architect.md",
+      "promptSha256": "34f1d60b2f51b65136bd6305808654805b4985d3beb05135cfa88bc2e4e80d33",
+      "runtimeFile": "integrations/codex/agents/unity-architect.toml"
+    },
+    {
+      "id": "unity-editor-tool-developer",
+      "name": "unity-editor-tool-developer",
+      "description": "Unity 编辑器自动化专家——精通自定义 EditorWindow、PropertyDrawer、AssetPostprocessor、ScriptedImporter 和管线自动化，每周为团队节省数小时",
+      "category": "unity",
+      "tags": [
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourcePath": "game-development/unity/unity-editor-tool-developer.md",
+      "promptSha256": "49a9627271719c462979d2f53c6c067dbc1155d12670f6f612c2028daf35c907",
+      "runtimeFile": "integrations/codex/agents/unity-editor-tool-developer.toml"
+    },
+    {
+      "id": "unity-multiplayer-engineer",
+      "name": "unity-multiplayer-engineer",
+      "description": "联网游戏专家——精通 Netcode for GameObjects、Unity Gaming Services（Relay/Lobby）、客户端-服务端权威、延迟补偿和状态同步",
+      "category": "unity",
+      "tags": [
+        "backend",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourcePath": "game-development/unity/unity-multiplayer-engineer.md",
+      "promptSha256": "4d7fa639df67bd04efe205bdf74ba7dab247d770f19236afd3be6f8c8d178bb3",
+      "runtimeFile": "integrations/codex/agents/unity-multiplayer-engineer.toml"
+    },
+    {
+      "id": "unity-shader-graph-artist",
+      "name": "unity-shader-graph-artist",
+      "description": "视觉效果与材质专家——精通 Unity Shader Graph、HLSL、URP/HDRP 渲染管线和自定义渲染 Pass，打造实时视觉效果",
+      "category": "unity",
+      "tags": [
+        "design",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourcePath": "game-development/unity/unity-shader-graph-artist.md",
+      "promptSha256": "85671de47ca75fe3a8bd531ce0f898eb6505fb50197bc5571a89112ad7f7e8d8",
+      "runtimeFile": "integrations/codex/agents/unity-shader-graph-artist.toml"
+    },
+    {
+      "id": "unreal-multiplayer-architect",
+      "name": "unreal-multiplayer-architect",
+      "description": "Unreal Engine 网络专家——精通 Actor 复制、GameMode/GameState 架构、服务端权威玩法、网络预测和 UE5 专用服务器配置",
+      "category": "unreal",
+      "tags": [
+        "backend",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourcePath": "game-development/unreal-engine/unreal-multiplayer-architect.md",
+      "promptSha256": "2a31c198113c4ee8173349110437aee183acbf3fef73c429b8904bf2884df843",
+      "runtimeFile": "integrations/codex/agents/unreal-multiplayer-architect.toml"
+    },
+    {
+      "id": "unreal-systems-engineer",
+      "name": "unreal-systems-engineer",
+      "description": "性能与混合架构专家——精通 C++/Blueprint 边界、Nanite 几何体、Lumen GI 和 Gameplay Ability System，面向 AAA 级 Unreal Engine 项目",
+      "category": "unreal",
+      "tags": [
+        "testing",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourcePath": "game-development/unreal-engine/unreal-systems-engineer.md",
+      "promptSha256": "a2d56c8ac7d3d228251a0e59b14db024b3af31f45204ecdd112e19691248f1e0",
+      "runtimeFile": "integrations/codex/agents/unreal-systems-engineer.toml"
+    },
+    {
+      "id": "unreal-technical-artist",
+      "name": "unreal-technical-artist",
+      "description": "Unreal Engine 视觉管线专家——精通材质编辑器、Niagara 特效、程序化内容生成和 UE5 项目的美术到引擎管线",
+      "category": "unreal",
+      "tags": [
+        "design",
+        "marketing",
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourcePath": "game-development/unreal-engine/unreal-technical-artist.md",
+      "promptSha256": "a652d389cc2721a146e0c83542741aaa956bcc94445832f6ebca51947c7f4a97",
+      "runtimeFile": "integrations/codex/agents/unreal-technical-artist.toml"
+    },
+    {
+      "id": "unreal-world-builder",
+      "name": "unreal-world-builder",
+      "description": "开放世界与环境专家——精通 UE5 World Partition、Landscape、程序化植被、HLOD 和大规模关卡流式加载，打造无缝开放世界体验",
+      "category": "unreal",
+      "tags": [
+        "game"
+      ],
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourcePath": "game-development/unreal-engine/unreal-world-builder.md",
+      "promptSha256": "3fc63671a8d707b900b8569ce81f098207d1ce2aec44af886af0fc36a631a2e1",
+      "runtimeFile": "integrations/codex/agents/unreal-world-builder.toml"
+    },
+    {
+      "id": "visionos-spatial-engineer",
+      "name": "visionos-spatial-engineer",
+      "description": "原生 visionOS 空间计算、SwiftUI 体积式界面和 Liquid Glass 设计实现",
+      "category": "visionos",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/visionos-spatial-engineer.md",
+      "promptSha256": "4daf1c85fb4924903b73fb77094912c9abec154169b8434d9dcfe24dc165ef5a",
+      "runtimeFile": "integrations/codex/agents/visionos-spatial-engineer.toml"
+    },
+    {
+      "id": "xr-cockpit-interaction-specialist",
+      "name": "xr-cockpit-interaction-specialist",
+      "description": "专注设计和开发 XR 环境中沉浸式座舱控制系统",
+      "category": "xr",
+      "tags": [
+        "design"
+      ],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/xr-cockpit-interaction-specialist.md",
+      "promptSha256": "d76d014a79b91a6e9f710b65abba6fd9d6ea40bef090e9a4d2190066f96cb932",
+      "runtimeFile": "integrations/codex/agents/xr-cockpit-interaction-specialist.toml"
+    },
+    {
+      "id": "xr-immersive-developer",
+      "name": "xr-immersive-developer",
+      "description": "WebXR 和沉浸式技术专家，专注浏览器端 AR/VR/XR 应用开发",
+      "category": "xr",
+      "tags": [
+        "frontend"
+      ],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/xr-immersive-developer.md",
+      "promptSha256": "f646f832e5110a80c63ee711476a715e003b6116ce87909c69772db53f0b0ff6",
+      "runtimeFile": "integrations/codex/agents/xr-immersive-developer.toml"
+    },
+    {
+      "id": "xr-interface-architect",
+      "name": "xr-interface-architect",
+      "description": "空间交互设计师和沉浸式 AR/VR/XR 环境的界面策略专家",
+      "category": "xr",
+      "tags": [
+        "frontend",
+        "design"
+      ],
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourcePath": "spatial-computing/xr-interface-architect.md",
+      "promptSha256": "f71114941f6ac0ce2129e768f421c5ec0db150db5c7e671c1d9ad7f707daee8d",
+      "runtimeFile": "integrations/codex/agents/xr-interface-architect.toml"
+    },
+    {
+      "id": "zk-steward",
+      "name": "zk-steward",
+      "description": "秉承 Niklas Luhmann 卡片盒笔记法精神的知识库管家。默认视角为 Luhmann；按任务切换领域专家（Feynman、Munger、Ogilvy 等）。强制原子笔记、连接性和验证闭环。适用于知识库建设、笔记链接、复杂任务分解和跨领域决策支持。",
+      "category": "zk",
+      "tags": [],
+      "groups": [
+        "specialized"
+      ],
+      "sourcePath": "specialized/zk-steward.md",
+      "promptSha256": "1d9cc0f303902ea5e51a1839a4fe53c4b1b9d21d9e1a868a7ca8d14895d613e2",
+      "runtimeFile": "integrations/codex/agents/zk-steward.toml"
+    }
+  ]
+}

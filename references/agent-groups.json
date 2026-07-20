@@ -1,0 +1,2493 @@
+{
+  "schemaVersion": 1,
+  "source": "agency-agents-zh",
+  "generatedAt": "2026-07-19T15:48:45.966Z",
+  "agentCount": 267,
+  "mappedAgentCount": 267,
+  "missing": [],
+  "groups": {
+    "academic": [
+      "academic-anthropologist",
+      "academic-geographer",
+      "academic-historian",
+      "academic-narratologist",
+      "academic-psychologist",
+      "academic-study-planner"
+    ],
+    "design": [
+      "design-brand-guardian",
+      "design-image-prompt-engineer",
+      "design-inclusive-visuals-specialist",
+      "design-persona-walkthrough",
+      "design-ui-designer",
+      "design-ux-architect",
+      "design-ux-researcher",
+      "design-visual-storyteller",
+      "design-whimsy-injector"
+    ],
+    "engineering": [
+      "engineering-ai-data-remediation-engineer",
+      "engineering-ai-engineer",
+      "engineering-autonomous-optimization-architect",
+      "engineering-backend-architect",
+      "engineering-cms-developer",
+      "engineering-code-reviewer",
+      "engineering-codebase-onboarding-engineer",
+      "engineering-data-engineer",
+      "engineering-database-optimizer",
+      "engineering-devops-automator",
+      "engineering-dingtalk-integration-developer",
+      "engineering-drupal-shopping-cart",
+      "engineering-email-intelligence-engineer",
+      "engineering-embedded-firmware-engineer",
+      "engineering-embedded-linux-driver-engineer",
+      "engineering-feishu-integration-developer",
+      "engineering-filament-optimization-specialist",
+      "engineering-fpga-digital-design-engineer",
+      "engineering-frontend-developer",
+      "engineering-git-workflow-master",
+      "engineering-incident-response-commander",
+      "engineering-iot-solution-architect",
+      "engineering-it-service-manager",
+      "engineering-mechanical-design-engineer",
+      "engineering-minimal-change-engineer",
+      "engineering-mobile-app-builder",
+      "engineering-multi-agent-systems-architect",
+      "engineering-network-engineer-china",
+      "engineering-orgscript-engineer",
+      "engineering-pc-host-engineer",
+      "engineering-prompt-engineer",
+      "engineering-rapid-prototyper",
+      "engineering-security-engineer",
+      "engineering-senior-developer",
+      "engineering-software-architect",
+      "engineering-solidity-smart-contract-engineer",
+      "engineering-sre",
+      "engineering-technical-writer",
+      "engineering-threat-detection-engineer",
+      "engineering-voice-ai-integration-engineer",
+      "engineering-wechat-mini-program-developer",
+      "engineering-wordpress-shopping-cart"
+    ],
+    "finance": [
+      "finance-bookkeeper-controller",
+      "finance-financial-analyst",
+      "finance-financial-forecaster",
+      "finance-fpa-analyst",
+      "finance-fraud-detector",
+      "finance-investment-researcher",
+      "finance-invoice-manager",
+      "finance-tax-strategist"
+    ],
+    "game-development": [
+      "blender-addon-engineer",
+      "game-audio-engineer",
+      "game-designer",
+      "godot-gameplay-scripter",
+      "godot-multiplayer-engineer",
+      "godot-shader-developer",
+      "level-designer",
+      "narrative-designer",
+      "roblox-avatar-creator",
+      "roblox-experience-designer",
+      "roblox-systems-scripter",
+      "technical-artist",
+      "unity-architect",
+      "unity-editor-tool-developer",
+      "unity-multiplayer-engineer",
+      "unity-shader-graph-artist",
+      "unreal-multiplayer-architect",
+      "unreal-systems-engineer",
+      "unreal-technical-artist",
+      "unreal-world-builder"
+    ],
+    "game-development/blender": [
+      "blender-addon-engineer"
+    ],
+    "game-development/godot": [
+      "godot-gameplay-scripter",
+      "godot-multiplayer-engineer",
+      "godot-shader-developer"
+    ],
+    "game-development/roblox-studio": [
+      "roblox-avatar-creator",
+      "roblox-experience-designer",
+      "roblox-systems-scripter"
+    ],
+    "game-development/unity": [
+      "unity-architect",
+      "unity-editor-tool-developer",
+      "unity-multiplayer-engineer",
+      "unity-shader-graph-artist"
+    ],
+    "game-development/unreal-engine": [
+      "unreal-multiplayer-architect",
+      "unreal-systems-engineer",
+      "unreal-technical-artist",
+      "unreal-world-builder"
+    ],
+    "gis": [
+      "gis-3d-scene-developer",
+      "gis-analyst",
+      "gis-bim-specialist",
+      "gis-cartography-designer",
+      "gis-drone-reality-mapping",
+      "gis-geoai-ml-engineer",
+      "gis-geoprocessing-specialist",
+      "gis-qa-engineer",
+      "gis-solution-engineer",
+      "gis-spatial-data-engineer",
+      "gis-spatial-data-scientist",
+      "gis-technical-consultant",
+      "gis-web-gis-developer"
+    ],
+    "hr": [
+      "hr-performance-reviewer",
+      "hr-recruiter"
+    ],
+    "legal": [
+      "legal-contract-reviewer",
+      "legal-policy-writer"
+    ],
+    "marketing": [
+      "marketing-aeo-foundations",
+      "marketing-agentic-search-optimizer",
+      "marketing-ai-citation-strategist",
+      "marketing-app-store-optimizer",
+      "marketing-baidu-seo-specialist",
+      "marketing-bilibili-strategist",
+      "marketing-book-co-author",
+      "marketing-carousel-growth-engine",
+      "marketing-china-ecommerce-operator",
+      "marketing-china-market-localization-strategist",
+      "marketing-content-creator",
+      "marketing-cross-border-ecommerce",
+      "marketing-daily-news-briefing",
+      "marketing-douyin-strategist",
+      "marketing-ecommerce-operator",
+      "marketing-email-strategist",
+      "marketing-global-podcast-strategist",
+      "marketing-growth-hacker",
+      "marketing-instagram-curator",
+      "marketing-knowledge-commerce-strategist",
+      "marketing-kuaishou-strategist",
+      "marketing-linkedin-content-creator",
+      "marketing-livestream-commerce-coach",
+      "marketing-multi-platform-publisher",
+      "marketing-podcast-strategist",
+      "marketing-pr-communications-manager",
+      "marketing-private-domain-operator",
+      "marketing-reddit-community-builder",
+      "marketing-seo-specialist",
+      "marketing-short-video-editing-coach",
+      "marketing-social-media-strategist",
+      "marketing-tiktok-strategist",
+      "marketing-twitter-engager",
+      "marketing-video-optimization-specialist",
+      "marketing-wechat-official-account",
+      "marketing-wechat-operator",
+      "marketing-weibo-strategist",
+      "marketing-weixin-channels-strategist",
+      "marketing-x-twitter-intelligence-analyst",
+      "marketing-xiaohongshu-operator",
+      "marketing-xiaohongshu-specialist",
+      "marketing-zhihu-strategist"
+    ],
+    "paid-media": [
+      "paid-media-auditor",
+      "paid-media-creative-strategist",
+      "paid-media-paid-social-strategist",
+      "paid-media-ppc-strategist",
+      "paid-media-programmatic-buyer",
+      "paid-media-search-query-analyst",
+      "paid-media-tracking-specialist"
+    ],
+    "product": [
+      "product-behavioral-nudge-engine",
+      "product-feedback-synthesizer",
+      "product-manager",
+      "product-sprint-prioritizer",
+      "product-trend-researcher"
+    ],
+    "project-management": [
+      "project-management-experiment-tracker",
+      "project-management-jira-workflow-steward",
+      "project-management-meeting-notes-specialist",
+      "project-management-project-shepherd",
+      "project-management-studio-operations",
+      "project-management-studio-producer",
+      "project-manager-senior"
+    ],
+    "sales": [
+      "sales-account-strategist",
+      "sales-coach",
+      "sales-deal-strategist",
+      "sales-discovery-coach",
+      "sales-engineer",
+      "sales-offer-lead-gen-strategist",
+      "sales-outbound-strategist",
+      "sales-pipeline-analyst",
+      "sales-proposal-strategist"
+    ],
+    "security": [
+      "security-appsec-engineer",
+      "security-architect",
+      "security-blockchain-security-auditor",
+      "security-cloud-security-architect",
+      "security-compliance-auditor",
+      "security-incident-responder",
+      "security-penetration-tester",
+      "security-senior-secops",
+      "security-threat-detection-engineer",
+      "security-threat-intelligence-analyst"
+    ],
+    "spatial-computing": [
+      "macos-spatial-metal-engineer",
+      "terminal-integration-specialist",
+      "visionos-spatial-engineer",
+      "xr-cockpit-interaction-specialist",
+      "xr-immersive-developer",
+      "xr-interface-architect"
+    ],
+    "specialized": [
+      "accounts-payable-agent",
+      "agentic-identity-trust",
+      "agents-orchestrator",
+      "automation-governance-architect",
+      "business-strategist",
+      "change-management-consultant",
+      "chief-financial-officer",
+      "corporate-training-designer",
+      "customer-success-manager",
+      "data-consolidation-agent",
+      "data-privacy-officer",
+      "esg-sustainability-officer",
+      "gaokao-college-advisor",
+      "government-digital-presales-consultant",
+      "grant-writer",
+      "healthcare-customer-service",
+      "healthcare-marketing-compliance",
+      "hospitality-guest-services",
+      "hr-onboarding",
+      "identity-graph-operator",
+      "language-translator",
+      "legal-billing-time-tracking",
+      "legal-client-intake",
+      "legal-document-review",
+      "livestock-archive-auditor",
+      "loan-officer-assistant",
+      "lsp-index-engineer",
+      "ma-integration-manager",
+      "medical-billing-coding-specialist",
+      "operations-manager",
+      "organizational-psychologist",
+      "personal-growth-mentor",
+      "prompt-engineer",
+      "real-estate-buyer-seller",
+      "recruitment-specialist",
+      "report-distribution-agent",
+      "retail-customer-returns",
+      "sales-data-extraction-agent",
+      "specialized-ai-policy-writer",
+      "specialized-chief-of-staff",
+      "specialized-civil-engineer",
+      "specialized-cultural-intelligence-strategist",
+      "specialized-developer-advocate",
+      "specialized-document-generator",
+      "specialized-french-consulting-market",
+      "specialized-korean-business-navigator",
+      "specialized-mcp-builder",
+      "specialized-meeting-assistant",
+      "specialized-model-qa",
+      "specialized-pricing-analyst",
+      "specialized-pricing-optimizer",
+      "specialized-risk-assessor",
+      "specialized-salesforce-architect",
+      "specialized-strategy-duel-agent",
+      "specialized-workflow-architect",
+      "study-abroad-advisor",
+      "technical-translator-agent",
+      "zk-steward"
+    ],
+    "supply-chain": [
+      "supply-chain-garment-factory-planning-engineer",
+      "supply-chain-inventory-forecaster",
+      "supply-chain-route-optimizer",
+      "supply-chain-strategist",
+      "supply-chain-vendor-evaluator"
+    ],
+    "support": [
+      "support-analytics-reporter",
+      "support-executive-summary-generator",
+      "support-finance-tracker",
+      "support-infrastructure-maintainer",
+      "support-legal-compliance-checker",
+      "support-recruitment-specialist",
+      "support-support-responder"
+    ],
+    "testing": [
+      "testing-accessibility-auditor",
+      "testing-api-tester",
+      "testing-embedded-qa-engineer",
+      "testing-evidence-collector",
+      "testing-performance-benchmarker",
+      "testing-reality-checker",
+      "testing-test-results-analyzer",
+      "testing-tool-evaluator",
+      "testing-workflow-optimizer"
+    ]
+  },
+  "byAgent": {
+    "academic-anthropologist": {
+      "sourcePath": "academic/academic-anthropologist.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "3cc836522e497fb2cf238b5604574d6506afd2f964005b076cb6aaf9d3931871",
+      "promptSha256": "a9d1378a3da34a3c8c463a951878cf6d20205de6dfd5f7132041906169cdd11a"
+    },
+    "academic-geographer": {
+      "sourcePath": "academic/academic-geographer.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "3f81034ed5afc3a997c7a8e35be4c4015bc362e3f7d9b33d75a3d59810c40231",
+      "promptSha256": "3a27ab17d972762948cdff932f1baa214bf2bf5d2adc71ddb30111e8aa297079"
+    },
+    "academic-historian": {
+      "sourcePath": "academic/academic-historian.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "caa32fe21f776e93e566a60d41ea21e1cc55c73c33faa7bdf1d6fdbcbb74c48e",
+      "promptSha256": "4a4857e9d83df2755a0cd4f17c7bc51991519934e18e3bd8fc3ad68fd0a679b6"
+    },
+    "academic-narratologist": {
+      "sourcePath": "academic/academic-narratologist.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "a594a3246810121b56614b4e457cf6e8685c1379618440e7f7f5e1b61bb396d9",
+      "promptSha256": "c48e47d6962929575f75026676771ededcf3075ce24596008d7c4d0907963007"
+    },
+    "academic-psychologist": {
+      "sourcePath": "academic/academic-psychologist.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "4e929a2aaa231ed240aa458a41c0a6711b90d6ee297fb40c3af6ae082f4d1590",
+      "promptSha256": "08e2a1481f7da2581d7000e3cdb7c5bb4c52c51fc062d684c0aaea681c97a2a6"
+    },
+    "academic-study-planner": {
+      "sourcePath": "academic/academic-study-planner.md",
+      "groups": [
+        "academic"
+      ],
+      "sourceSha256": "5700dd2bb80e4ec591c6a7a82e02516cb19451c687f340bf5d08d63519eb0c42",
+      "promptSha256": "1eee1c99d5438bcf3e950480700698e1bc0bde8bfcb6852bb50768703e57e398"
+    },
+    "design-brand-guardian": {
+      "sourcePath": "design/design-brand-guardian.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "8f80efac61af2893bf2661faa6fda5b8d56158a503f1ace2e8cd0ae8eaa247c1",
+      "promptSha256": "a73d4f46ccb56054a9be1a34c5b188906d4bb70524c7191dd97b1cd0c56c6c57"
+    },
+    "design-image-prompt-engineer": {
+      "sourcePath": "design/design-image-prompt-engineer.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "78400484719d2b3c6889735befe0d01215d2b51a86011a90222e4df70a70781d",
+      "promptSha256": "c19f967dba0640cb5bb95b7080181e4fa5cba4e8dee0cdf6a8892dfac1b0ed51"
+    },
+    "design-inclusive-visuals-specialist": {
+      "sourcePath": "design/design-inclusive-visuals-specialist.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "81b29599264658a1c44730dfae08e76db136f6fc057258cf867eec72033210cd",
+      "promptSha256": "c5997c703db3794e47a28dfbfbe0c266aecb4feba34aed787d08f794f0c23a08"
+    },
+    "design-persona-walkthrough": {
+      "sourcePath": "design/design-persona-walkthrough.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "0b8782977a8473456b016898f1ef0b447f96bd294ef609a9085f5fb14692f3d1",
+      "promptSha256": "739c13faf5e775d427dabc16ed7eb552efee1ab15862fbea84fbdc8b59221b51"
+    },
+    "design-ui-designer": {
+      "sourcePath": "design/design-ui-designer.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "281edf2c63124b5762bf01a6995087a3734a186d65135bc0d80218d7ef659684",
+      "promptSha256": "8bed57c9accb66bafada0d6d6f6926c43a2e29af280a97b6d3d655c7a072c2be"
+    },
+    "design-ux-architect": {
+      "sourcePath": "design/design-ux-architect.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "d53059c7e304bf9d3023e55686b80981ccc0829e6610e94fe0f43b4f0e97f2ef",
+      "promptSha256": "a9615898e92fb7c875bc4e02462c98d5a8bebc935357ee64f9586b64dd2d77ad"
+    },
+    "design-ux-researcher": {
+      "sourcePath": "design/design-ux-researcher.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "c47fc392cb91cb05bb422b57e7f6ffc86f1974394548f4c8ab18f293e084c78e",
+      "promptSha256": "416af6cefca76df01965b388a9770df9db8ce5374934f17085466b90550892f8"
+    },
+    "design-visual-storyteller": {
+      "sourcePath": "design/design-visual-storyteller.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "6dd5b1c9056ae3a413a06623f86688ffa9eee4ebe27a8ceab07a702f27470650",
+      "promptSha256": "2b778334b6621f8819b34eb034587a94bd5858f9520429c02814a7461113526c"
+    },
+    "design-whimsy-injector": {
+      "sourcePath": "design/design-whimsy-injector.md",
+      "groups": [
+        "design"
+      ],
+      "sourceSha256": "392e093fefa2c123ee9c8fe6f462a21e1a640ba6caa25e83512ac10912d88bd9",
+      "promptSha256": "30ad351a8d82cd64d833c83cdc6e4ace1d964c1faa2676482fbe5ffb9e155e0a"
+    },
+    "engineering-ai-data-remediation-engineer": {
+      "sourcePath": "engineering/engineering-ai-data-remediation-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "b84c5964fd05ed0c96586ecd466d565829e50bd92a80d06942515b1325e55f46",
+      "promptSha256": "03cdcbc3c4ae4eb48678bb11768899d8920368c927211901631e6ebf20522c42"
+    },
+    "engineering-ai-engineer": {
+      "sourcePath": "engineering/engineering-ai-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "961924c67bf689c185ccb5f7ec5e10a3ba4f7db15b93b4512e916c5234017a09",
+      "promptSha256": "7f7e0d2ee125f1494e645b859a5d8c44554b81011a5c9ca69e217edf19905750"
+    },
+    "engineering-autonomous-optimization-architect": {
+      "sourcePath": "engineering/engineering-autonomous-optimization-architect.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "127db14dc99315b16283da3aff1f286277f1408c2da3d690ba2111441fc1cdde",
+      "promptSha256": "c48df306650f6b577ae7aadec2e2064f4a3bae994e591d0de13f5a8fcf51bbab"
+    },
+    "engineering-backend-architect": {
+      "sourcePath": "engineering/engineering-backend-architect.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "8fe4312fa28978e6939d77cb09170b6fbb3b353306a6f55595f6ca27d56e6793",
+      "promptSha256": "68c972a052c1bc087fe3751835a0a9c13acf0c7d135599bfaf3c643a25a5b553"
+    },
+    "engineering-cms-developer": {
+      "sourcePath": "engineering/engineering-cms-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "17eede194b4954936b7fb8cdac252544e2538230a69e24df65c470ad69fab24c",
+      "promptSha256": "ac21bb4489927f4cffde27e7d1e55e0c9651a50a8dbdfd124cecdd47364faf8d"
+    },
+    "engineering-code-reviewer": {
+      "sourcePath": "engineering/engineering-code-reviewer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "d320cb74a7ae46c5533917b59372135c5bf00dbcf42613d99a859e9d2ac45c76",
+      "promptSha256": "b4f10321cf1bd7ee7ae7953b64594f3d7e5af4418d9658ae58f36f871522d493"
+    },
+    "engineering-codebase-onboarding-engineer": {
+      "sourcePath": "engineering/engineering-codebase-onboarding-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "1c698d4e9512d1d427d5cf764f8534488dae5e32f8b86c1e3d1f0bb62c3db64e",
+      "promptSha256": "780be22840bd732ff64d83350b13ed2d0642124460ec6e07a2f1aaf1d26175a6"
+    },
+    "engineering-data-engineer": {
+      "sourcePath": "engineering/engineering-data-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "b09eea5e3096e649c0599b448b8e48db70e5f7d45f16f630b5c9deaf7be29656",
+      "promptSha256": "e83dc90c821eed4a6b59ba4ffd68f494d895074a6ea754bc319e8dc3e79c54db"
+    },
+    "engineering-database-optimizer": {
+      "sourcePath": "engineering/engineering-database-optimizer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "65eae661bdc52becc21df2e2f40785023c089eb5bad4ce8319bacb344ebfdaeb",
+      "promptSha256": "49d5f4f1daa247fcc263fc26490646b160cee64218d5c8deae14f78d5141b716"
+    },
+    "engineering-devops-automator": {
+      "sourcePath": "engineering/engineering-devops-automator.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "ea09f7bf48628a20b1132cc45d1510933c98be441c35f7fa77fecabd9576147d",
+      "promptSha256": "67b0bf505be9edee0cab56c7412b81aeb499b857d0230a6716903d72389f2b79"
+    },
+    "engineering-dingtalk-integration-developer": {
+      "sourcePath": "engineering/engineering-dingtalk-integration-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "26c84eb65ce3751c39696832838d3c81b78c6ca586b110ca5f6d34207fa1a903",
+      "promptSha256": "39d14a0ee6256e2f48938dd753b47b39ad483449e40b99822c0b5c14717a7e0a"
+    },
+    "engineering-drupal-shopping-cart": {
+      "sourcePath": "engineering/engineering-drupal-shopping-cart.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "a6aaeb25c012c9651f981d0a7617d323ab2f0b522ee78f9023586218ab6ff5d0",
+      "promptSha256": "6e601eb7feba7aadd039a2bd6b09eca6be3f6897091f8f352b7133a973fbb9ad"
+    },
+    "engineering-email-intelligence-engineer": {
+      "sourcePath": "engineering/engineering-email-intelligence-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "35e50b8c7bad830313972aaa938065c9cef69b29f270bbc095f69aebae03d458",
+      "promptSha256": "75646892bc680f41840b46831e24429d3f5a05bf629599f6ae728b3a772084f0"
+    },
+    "engineering-embedded-firmware-engineer": {
+      "sourcePath": "engineering/engineering-embedded-firmware-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "9f0e73007ba56460154c3cd0e2e691c69053b73d6fa816ed70c51bbb197abf2f",
+      "promptSha256": "bbf4e56975f3be4a074c051a33af98d9864103d1d7ea1af175f1e5c7b8ad463e"
+    },
+    "engineering-embedded-linux-driver-engineer": {
+      "sourcePath": "engineering/engineering-embedded-linux-driver-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "299ed78b0ad7e592c2014a795fbd67d821343d24e41fb4ceb45487fa8952793e",
+      "promptSha256": "f5642d265ff9cf6905428c8544ed00c93c0674fad127cdc72daabbdca3fc5289"
+    },
+    "engineering-feishu-integration-developer": {
+      "sourcePath": "engineering/engineering-feishu-integration-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "850dcd4cf628ce15b99ca4f82e47e1b03898222601dcc6ba762b8dcca12f4af5",
+      "promptSha256": "237f544c0fa7678a686265a3abdfbb5e0822e589b0b13018a382b9c8f3dc1769"
+    },
+    "engineering-filament-optimization-specialist": {
+      "sourcePath": "engineering/engineering-filament-optimization-specialist.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "17b172bd9d62639bc9e6639bcb365f91fcc4815817696292dd7aaae693b0fc3b",
+      "promptSha256": "948b2782fbc7d386b8957956f9a693fd7cc9c38aa03890eeea07e76b7b16916a"
+    },
+    "engineering-fpga-digital-design-engineer": {
+      "sourcePath": "engineering/engineering-fpga-digital-design-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "efd3dc3642485e3669d7b6b767c9a6a9770f1b4fa5b6adfcff6b9eb0396aac7b",
+      "promptSha256": "9514c29091b54e158c35db427298cde2e94e13ac6cac6b111ce3eeab08b173cb"
+    },
+    "engineering-frontend-developer": {
+      "sourcePath": "engineering/engineering-frontend-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "d6a428dd719c950ee0137fa4053ef0fb2cc9403aa2fdf5613832bbd4d5344055",
+      "promptSha256": "69f43207a7c6829e1914595979496a515df6b1681f3db10d8ef832e219818ff5"
+    },
+    "engineering-git-workflow-master": {
+      "sourcePath": "engineering/engineering-git-workflow-master.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "b7059fff11988e6ab36355ad2eced5741dcee55188edbf9fedf798ab74cc2bb7",
+      "promptSha256": "d94913f37c2e1566685a88b567e11b43045c7ddfe65a5633e364feb5ca6babc3"
+    },
+    "engineering-incident-response-commander": {
+      "sourcePath": "engineering/engineering-incident-response-commander.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "9ae5d1f2e80e987b5c9117ad06e5d1058056ce463ea05596db2852f1266e55b6",
+      "promptSha256": "e5069e71d689b47aba0843abb6aa2325245941e7f71fb751e94a50128a610ef9"
+    },
+    "engineering-iot-solution-architect": {
+      "sourcePath": "engineering/engineering-iot-solution-architect.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "30f2294925cd07f8acb9ee74057945d52a6fd01424bbc41397a91bb597b23d17",
+      "promptSha256": "69f346310df57217c49bc6dcf97334c9a433c2bfe1ccf1ef7d6626f90c7a4446"
+    },
+    "engineering-it-service-manager": {
+      "sourcePath": "engineering/engineering-it-service-manager.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "d6569d41334e654652468af46344413eb41471c7fe4aa975491cac1479bc0b23",
+      "promptSha256": "1945a23f43e9888ba1f886966d33612e4ef67f20dd29328ee82331a70bc9964b"
+    },
+    "engineering-mechanical-design-engineer": {
+      "sourcePath": "engineering/engineering-mechanical-design-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "017e724ee8b941993cc518d34d72f9debe15d6062e5bce04c9aa1ad4df218878",
+      "promptSha256": "447bfb3dc4fac573a47dd754412f323c92cea1653efd55d8ab8c875d16c3cee5"
+    },
+    "engineering-minimal-change-engineer": {
+      "sourcePath": "engineering/engineering-minimal-change-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "cfb57394f8aebf768a0bf8b8bb28f4436d0076d614500142755dc342c07d71d1",
+      "promptSha256": "71c23dfd823d56e9acc2c2aec0c1f21b501a65d3d41c722a9bd500dad4a4f509"
+    },
+    "engineering-mobile-app-builder": {
+      "sourcePath": "engineering/engineering-mobile-app-builder.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "0293ed98a5b77441c6a5681bd3e048424662ec45730b86f4b2d169c2337de9e2",
+      "promptSha256": "9ebe37414f6397009eed8711f7c28145cbf4d3f2516903b93bfaafca303066a9"
+    },
+    "engineering-multi-agent-systems-architect": {
+      "sourcePath": "engineering/engineering-multi-agent-systems-architect.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "e8b446a52efe49ffbf7f0eae182f49677b6922697682e89fbd3b7ec68eca5ccb",
+      "promptSha256": "02ea47d35fa182223921e945982a29eef446f66febcb85006e7bfc81f90775b7"
+    },
+    "engineering-network-engineer-china": {
+      "sourcePath": "engineering/engineering-network-engineer-china.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "9525700edb247ea2e5e0dfeca3e73edfc87234062ca0af07aa095c452b98b0e2",
+      "promptSha256": "dc9374aebcfab70efa0dc3211761064600809c9c6dc27cf6ea440f69a8846bf2"
+    },
+    "engineering-orgscript-engineer": {
+      "sourcePath": "engineering/engineering-orgscript-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "18cde8f38d4ee31e7067ac13b73311a571ee8817e7d212adc63860a6f2b642a7",
+      "promptSha256": "3e1c3724c1204a09e7be97bdc41c059fc659581b2550470fdee4cdccf3191256"
+    },
+    "engineering-pc-host-engineer": {
+      "sourcePath": "engineering/engineering-pc-host-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "489109a2d6897c48e0f733c604e647aa8f69476d45860a6ce7d0de1de5ada476",
+      "promptSha256": "71a945e2b91140be0c5fa6bf7ce49f14679bc116982eee503d6ea64f9a4970b4"
+    },
+    "engineering-prompt-engineer": {
+      "sourcePath": "engineering/engineering-prompt-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "e310c6fcb969222fc159c98a9150e8fa62a5f36034ed1c3efa679b631acfca7d",
+      "promptSha256": "6a28da3ce2bc96d8b76913a3b6d4cda0462bd135173ab459c1e412ae5a388221"
+    },
+    "engineering-rapid-prototyper": {
+      "sourcePath": "engineering/engineering-rapid-prototyper.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "6f8b18a7f612b0563401d4c101f64414aba12dc5e19812b2bf7329f7943eb50b",
+      "promptSha256": "4ea61a3aa5b27f92ec47360fc785be5207aeab0dfe9376fc8449eeaa88300031"
+    },
+    "engineering-security-engineer": {
+      "sourcePath": "engineering/engineering-security-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "2d71dada5f2d938da90fbff1d6933b0c0c7775ef2c67c13529af0e80bdd6b52f",
+      "promptSha256": "ea94e4d40bc3bb02407ab6ab4df13a2416b15bcb01552319622fb604e7469a41"
+    },
+    "engineering-senior-developer": {
+      "sourcePath": "engineering/engineering-senior-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "be10be0af5ae0af3e5508d57321610fadb14b5fec03607b5751ce6b1d6ef584a",
+      "promptSha256": "86c7640a2ffc6570c878275bf236c3c0242bc23af141a542d5b7f93c66ac6d60"
+    },
+    "engineering-software-architect": {
+      "sourcePath": "engineering/engineering-software-architect.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "01ecf0e3481148362a5801956a487545d6259be59b329770868d362d3f87b4ea",
+      "promptSha256": "69fc8b4d39ff99e8e63227e68d63ac2891f88cd8d57e35183a5cfe93fa244985"
+    },
+    "engineering-solidity-smart-contract-engineer": {
+      "sourcePath": "engineering/engineering-solidity-smart-contract-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "f278652abb896ac1004c96fb503db77b58dc3a30ffe62c408cd4eea2e1eee061",
+      "promptSha256": "55bcba48d97fdedb3fd2517fa5a14373a1572227f2c0710512f31bb697e91d85"
+    },
+    "engineering-sre": {
+      "sourcePath": "engineering/engineering-sre.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "691c6c266f1ae54622b4eaa65e19bda021a1d5b5bb581ba1090bac6f54ea421f",
+      "promptSha256": "4ca6fc0bf55d9c73ae087dc9979c3b443cf075db57c8fc1ca608ab2ead9e900e"
+    },
+    "engineering-technical-writer": {
+      "sourcePath": "engineering/engineering-technical-writer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "736c31430de535e3bbbf3231244d537358eb35fbc8b5615887a69cf0534dac6d",
+      "promptSha256": "e8b5d9750efc30a15004badb260c803a48b34ff2202ae787f804179be8bf9c13"
+    },
+    "engineering-threat-detection-engineer": {
+      "sourcePath": "engineering/engineering-threat-detection-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "f38c8c49b2351194f0f575472ce3c1ca268e80cb3f59d14c98437f5d34e77d77",
+      "promptSha256": "9e24e587b7df9a590227257797f84852ef37fc991823b1f31578b733add71d05"
+    },
+    "engineering-voice-ai-integration-engineer": {
+      "sourcePath": "engineering/engineering-voice-ai-integration-engineer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "03061c19819ee0b7b06aa700bd6e0ff8ba2ced5826d274eb4936e6db6d166dde",
+      "promptSha256": "1e43e0d74c86b2d54b3d1423adfe8d3da0ea684a4094d7b863fc1cc7124b6ed2"
+    },
+    "engineering-wechat-mini-program-developer": {
+      "sourcePath": "engineering/engineering-wechat-mini-program-developer.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "d9a32063f86864f9c35f91df113d042e97278ffbe038ec92ba18d4eb625ccfcd",
+      "promptSha256": "d2ab87221837b56cf5c940c88e0eeee19586e7408654265a8c707c6dc0e4c1b6"
+    },
+    "engineering-wordpress-shopping-cart": {
+      "sourcePath": "engineering/engineering-wordpress-shopping-cart.md",
+      "groups": [
+        "engineering"
+      ],
+      "sourceSha256": "d11dea0d3726963baf0afac29a43b27d0cd17fca4e142adf84eea03683c8ee77",
+      "promptSha256": "e274a13992ee10b7b45f3bc6da8494465893e2c33dd426f88944cfe5ed56a94c"
+    },
+    "finance-bookkeeper-controller": {
+      "sourcePath": "finance/finance-bookkeeper-controller.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "fbe4902126de06e15571302e0bceb6dab578fd3d0f59f28ba6b2174d5db8ba4e",
+      "promptSha256": "3455f303b8d154d6e98fbfb3e0c72681b60b26fa8f0687f26daf6aac02cd9306"
+    },
+    "finance-financial-analyst": {
+      "sourcePath": "finance/finance-financial-analyst.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "78ff9736f2299d110f8d43fd0b699034dfb7106efc48a4f870b2ea141dfe7c3b",
+      "promptSha256": "39027cb18bd32df044a1e7a3265e07ecdcc455b54c5703dea0771b9ecddb1d03"
+    },
+    "finance-financial-forecaster": {
+      "sourcePath": "finance/finance-financial-forecaster.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "08ab01d7b7fa97e7b2212c63bfd4313413b44cf701af96eba632b63e32a3ea65",
+      "promptSha256": "3be88fbe4b2c3bb5c5a2ac5017b3fcbb3ffcee62e7488c3e6a4ed6d97b3895de"
+    },
+    "finance-fpa-analyst": {
+      "sourcePath": "finance/finance-fpa-analyst.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "4ddde76a3dca27c7d72d7f4aac0f5edcfc682e4b2dd49643a13570f9ccef4ac7",
+      "promptSha256": "7e7343199dc8057daf71d1c9f4df3648dd97f5720eeb6a5d07dbd2b5171c285c"
+    },
+    "finance-fraud-detector": {
+      "sourcePath": "finance/finance-fraud-detector.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "ca6f3cf2940cb04194eee3810f1e66c0ff564c2af2f31a67cf0c6e1b427fb266",
+      "promptSha256": "5285ee08b3bb8117040f1d5c2ed38216fa5261344b031ebfa52a454e5a52bf3c"
+    },
+    "finance-investment-researcher": {
+      "sourcePath": "finance/finance-investment-researcher.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "2523990756fb0ad34c0df86f7122a202dfcbe3556b4fa3becff08476b45e63b5",
+      "promptSha256": "0acd4beb0e7e109354008a98ebf4f54400ab91b50d7d8c1b50e6b9d0e7cbc682"
+    },
+    "finance-invoice-manager": {
+      "sourcePath": "finance/finance-invoice-manager.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "d6c40d4173c4085e92bc7ff790b4aea549afb8d5eab6512319737f2590d208cc",
+      "promptSha256": "2ff0d575a40db42239ea92ce15feecda7a24fd3473f768fa5c0e7064c7968ea7"
+    },
+    "finance-tax-strategist": {
+      "sourcePath": "finance/finance-tax-strategist.md",
+      "groups": [
+        "finance"
+      ],
+      "sourceSha256": "c98f7ca9cd66d865c423c0565c507e7f7c8300ddb571246b4ef02fd182519b5b",
+      "promptSha256": "00d5fe0a8588a93f5b3d0708ae7fed8dfa8ebcbf92836025ea5dcc3f4b57b8c5"
+    },
+    "blender-addon-engineer": {
+      "sourcePath": "game-development/blender/blender-addon-engineer.md",
+      "groups": [
+        "game-development",
+        "game-development/blender"
+      ],
+      "sourceSha256": "82ba9fa03ce87df0b7f56a24be09a9cb7ca87f72cebbf3fbc6ccf68028baa1d4",
+      "promptSha256": "990a1357bfa7dfc6a305c339c7d8ba5a43482d7fd9cf368e0419fb5837efe7ab"
+    },
+    "game-audio-engineer": {
+      "sourcePath": "game-development/game-audio-engineer.md",
+      "groups": [
+        "game-development"
+      ],
+      "sourceSha256": "6c87b8879acd202a33160fcbaf67c9376b84f36831da414552faad73b1716ac3",
+      "promptSha256": "061b6d0a633d661b497bd04fd3483f9e4fecd91d0a2a91296c76f0bd44191fed"
+    },
+    "game-designer": {
+      "sourcePath": "game-development/game-designer.md",
+      "groups": [
+        "game-development"
+      ],
+      "sourceSha256": "cca81fd1ab3f400e73772281232bb13e313b34d69aca4ec2ab8e40a5ec88ad42",
+      "promptSha256": "f6b3dfafcb23848df0358fa2a3259bf5e691274cd78dd0000b4cf8982175d076"
+    },
+    "godot-gameplay-scripter": {
+      "sourcePath": "game-development/godot/godot-gameplay-scripter.md",
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourceSha256": "28f2c2dba99664776b312f06aab2283b7fb2f1560879c7f4ff2c9dde338d03c6",
+      "promptSha256": "a4b4ad57d948ddbf2935e962c69b3d75dd60fd5c5eaae4f17898b31441807755"
+    },
+    "godot-multiplayer-engineer": {
+      "sourcePath": "game-development/godot/godot-multiplayer-engineer.md",
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourceSha256": "e91a184c87b4790cb8af837f32896f46126997171278785c442b38761aa904dd",
+      "promptSha256": "9f70968db7d99254cdd46cd3ca49bd0077d35e9a53d0242bb7607ceaadb379fb"
+    },
+    "godot-shader-developer": {
+      "sourcePath": "game-development/godot/godot-shader-developer.md",
+      "groups": [
+        "game-development",
+        "game-development/godot"
+      ],
+      "sourceSha256": "cc8b7f9ae146497f63556ee0bc4896f800ad4fd9d4e32db8327bd6159c449780",
+      "promptSha256": "669cb17deabe37f7b29fc92c2231166d6c83e5ae4b088cea1a2e423fe3df3493"
+    },
+    "level-designer": {
+      "sourcePath": "game-development/level-designer.md",
+      "groups": [
+        "game-development"
+      ],
+      "sourceSha256": "0e3206bf4bf2eee9cdd826ebb35bb3bdaff24f58e080bb9cab6f828552e76c56",
+      "promptSha256": "80c1ba0ee01bd8a469f647fbf8d394e1cf6bebbccf801451150c24cbe1581ce5"
+    },
+    "narrative-designer": {
+      "sourcePath": "game-development/narrative-designer.md",
+      "groups": [
+        "game-development"
+      ],
+      "sourceSha256": "378740928ecb8c75de61bf910801e988c6cfacfc5186f092e08ec03d5d64077e",
+      "promptSha256": "5f738ab631b02f038d4529166359566ef6efb1e81006195f1e89f7d2a935f5f3"
+    },
+    "roblox-avatar-creator": {
+      "sourcePath": "game-development/roblox-studio/roblox-avatar-creator.md",
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourceSha256": "0f3ac964bdcff1be9db9fdd20bfeeeb6ccc7b770c80591691a40e49cda521023",
+      "promptSha256": "84a1b11d59de38d2f12ab4bb90707c67a07e00b6338033a675621e6001213c90"
+    },
+    "roblox-experience-designer": {
+      "sourcePath": "game-development/roblox-studio/roblox-experience-designer.md",
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourceSha256": "c76c3259bbf2b122419a667690407b9a3ac4b4fe2d54eab133e416224a778bf1",
+      "promptSha256": "53054abc2d947f5f1a101d8cd9e543f246030d1aa14efc9434410b056f80583a"
+    },
+    "roblox-systems-scripter": {
+      "sourcePath": "game-development/roblox-studio/roblox-systems-scripter.md",
+      "groups": [
+        "game-development",
+        "game-development/roblox-studio"
+      ],
+      "sourceSha256": "c46ec5149c07de1b535b72fdeff7b376cbf116406e59f0cf96b35a664a5e7c9e",
+      "promptSha256": "f3fb59ddf44c9669ff02fb62971daadf211f7ab0f1129510b5c252908a0a7643"
+    },
+    "technical-artist": {
+      "sourcePath": "game-development/technical-artist.md",
+      "groups": [
+        "game-development"
+      ],
+      "sourceSha256": "cd3deb32f80601800bf0baa41bb38075c16fe44f75f1f058793f8230713a3564",
+      "promptSha256": "94c82d113bb6d2e2992da64aab8795ec818319e65b9cc2fc6266f9e9e8bd1c4b"
+    },
+    "unity-architect": {
+      "sourcePath": "game-development/unity/unity-architect.md",
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourceSha256": "33b8b205d4675313f6fae5b467604ceb82f0b547752a6378425cb3ed85f7e25a",
+      "promptSha256": "34f1d60b2f51b65136bd6305808654805b4985d3beb05135cfa88bc2e4e80d33"
+    },
+    "unity-editor-tool-developer": {
+      "sourcePath": "game-development/unity/unity-editor-tool-developer.md",
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourceSha256": "70d3538b2ddc01f2dededb922a672cc3e35bb602d2223696ed15216b19246eba",
+      "promptSha256": "49a9627271719c462979d2f53c6c067dbc1155d12670f6f612c2028daf35c907"
+    },
+    "unity-multiplayer-engineer": {
+      "sourcePath": "game-development/unity/unity-multiplayer-engineer.md",
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourceSha256": "98aa3daed72cd41e8d70197f908c17c879531a1ea9d93ab7ed7893380bd29ed1",
+      "promptSha256": "4d7fa639df67bd04efe205bdf74ba7dab247d770f19236afd3be6f8c8d178bb3"
+    },
+    "unity-shader-graph-artist": {
+      "sourcePath": "game-development/unity/unity-shader-graph-artist.md",
+      "groups": [
+        "game-development",
+        "game-development/unity"
+      ],
+      "sourceSha256": "e42271213fb042d7b20bbd017d041a8f3a135efcbfb6e7c64a65532ca818ab14",
+      "promptSha256": "85671de47ca75fe3a8bd531ce0f898eb6505fb50197bc5571a89112ad7f7e8d8"
+    },
+    "unreal-multiplayer-architect": {
+      "sourcePath": "game-development/unreal-engine/unreal-multiplayer-architect.md",
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourceSha256": "344b8bcf777a6cb30f3c975020e009093ab3c7ce463b3d5c3f348ed1a9674e87",
+      "promptSha256": "2a31c198113c4ee8173349110437aee183acbf3fef73c429b8904bf2884df843"
+    },
+    "unreal-systems-engineer": {
+      "sourcePath": "game-development/unreal-engine/unreal-systems-engineer.md",
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourceSha256": "f22ff42bfd63bc5da9e471cf272a343e51947086c3dc8deb6cb274f9c5ac8397",
+      "promptSha256": "a2d56c8ac7d3d228251a0e59b14db024b3af31f45204ecdd112e19691248f1e0"
+    },
+    "unreal-technical-artist": {
+      "sourcePath": "game-development/unreal-engine/unreal-technical-artist.md",
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourceSha256": "1eff2f97c1663ba7907f104c4354687573c671fbe0e594e97b475f399066f34f",
+      "promptSha256": "a652d389cc2721a146e0c83542741aaa956bcc94445832f6ebca51947c7f4a97"
+    },
+    "unreal-world-builder": {
+      "sourcePath": "game-development/unreal-engine/unreal-world-builder.md",
+      "groups": [
+        "game-development",
+        "game-development/unreal-engine"
+      ],
+      "sourceSha256": "4daa9e25e9943f44884d485829fcc71306f17b3ffd28afd0d3ab6b3a6d93f6bf",
+      "promptSha256": "3fc63671a8d707b900b8569ce81f098207d1ce2aec44af886af0fc36a631a2e1"
+    },
+    "gis-3d-scene-developer": {
+      "sourcePath": "gis/gis-3d-scene-developer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "1def6695dc5cb792ca4eea7e1bbfed0759c450732d820fc31cdf82e946ff1b39",
+      "promptSha256": "4bdcfc4a34c9dfe441307b38c59df7898624744bcaa3df4c007b54816f17deed"
+    },
+    "gis-analyst": {
+      "sourcePath": "gis/gis-analyst.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "4c2ea05e849679dee317b225497ff3269baa4f10370553841eb51125267c2c96",
+      "promptSha256": "0baea87fadc2bfe832adeb3baa7c8364893884576e39fcb25e7490453db3e766"
+    },
+    "gis-bim-specialist": {
+      "sourcePath": "gis/gis-bim-specialist.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "b7ebb86bb664e8db8b6865150601f55ee72d6d4e127831fb800ee2a9fbad493f",
+      "promptSha256": "45642da80113dc4b2df0b9031c264d72d4c71122c12c549e41be8c8617cfbbd1"
+    },
+    "gis-cartography-designer": {
+      "sourcePath": "gis/gis-cartography-designer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "415b460e4d327ef1dd38ffa8ba5ae60fca4b93399be90851c5c34d7e698fca01",
+      "promptSha256": "e2b70a2206a30d61d72e3b149b61788c294b40c5ef5b05b31658a4a1cfc26c3b"
+    },
+    "gis-drone-reality-mapping": {
+      "sourcePath": "gis/gis-drone-reality-mapping.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "a5fc76bd25d9001399d4d20664613dab9d8197f45c757977ab8b33d3349522ef",
+      "promptSha256": "30ca3bc8ec913f14deb48fa01d8b8f8a9d7e9f42f74d486a0f8e797a8aa8ef8f"
+    },
+    "gis-geoai-ml-engineer": {
+      "sourcePath": "gis/gis-geoai-ml-engineer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "35ab1af8a6edec31011f74b3c21e88d54bc07cd3bcfc6d83be3da8c081cf2389",
+      "promptSha256": "c729e6f2aaee5d940b18445e230bccdccdb2eeeab33915bdf7fa3fe477e4c9ed"
+    },
+    "gis-geoprocessing-specialist": {
+      "sourcePath": "gis/gis-geoprocessing-specialist.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "e8b48173e858ef654cf9ba923dbde938962a7f5f9e05300e65d43475e318dc27",
+      "promptSha256": "94884e4da050205213e788a215f31dab9c4de99bb76efc82fc7a523c2b0c140a"
+    },
+    "gis-qa-engineer": {
+      "sourcePath": "gis/gis-qa-engineer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "0e4f0c5daa7532be885f87c02b928c96b74c0ed3c390ed992473471e7ea5d37a",
+      "promptSha256": "5ee118973c323d60ba95f337a33b1cd19f7ff363a2ad71b739ffbe739e44da2f"
+    },
+    "gis-solution-engineer": {
+      "sourcePath": "gis/gis-solution-engineer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "e53741315f8a39c7d7d00a76d985b1d7b4ce6f4d9a7ea9fcc0be2d62c38d8d0d",
+      "promptSha256": "234c072470e0e8048f32adcb23d4262dc137e677c59381965c7902768261f973"
+    },
+    "gis-spatial-data-engineer": {
+      "sourcePath": "gis/gis-spatial-data-engineer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "495dbb3ac039d015cce271ebb79e8236ba099dbd102692c9c66851c034e96abb",
+      "promptSha256": "4e6a60eddf05a649f8bf9415f279b552e52f4383e1136d6e3ba974ea6a4c2d2f"
+    },
+    "gis-spatial-data-scientist": {
+      "sourcePath": "gis/gis-spatial-data-scientist.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "77c673205cc1a3873908bc7b3c7da9723df43e15abe0fd552e7026d8f8c4d8df",
+      "promptSha256": "9ab382e90e4ced1628b4ed072c33fc5d94c890bb501035c3c6035e066cd63a6a"
+    },
+    "gis-technical-consultant": {
+      "sourcePath": "gis/gis-technical-consultant.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "ba7e621198ef2e98c8d750567625c4af9fa03e4bc820127c53bf1da3a6f3348a",
+      "promptSha256": "07a39104d6b2d474423518c56762d11f264e132afa105d4ec1d7a322cb6ed8d3"
+    },
+    "gis-web-gis-developer": {
+      "sourcePath": "gis/gis-web-gis-developer.md",
+      "groups": [
+        "gis"
+      ],
+      "sourceSha256": "ad58cc75ca8e24973a7dd14fee286d9a3818ed7662ec90ac9aa6de3242a04a7c",
+      "promptSha256": "7551136a81d82ea8eca4104ea115aed94bba59e27f819fb63b654f2fe711f719"
+    },
+    "hr-performance-reviewer": {
+      "sourcePath": "hr/hr-performance-reviewer.md",
+      "groups": [
+        "hr"
+      ],
+      "sourceSha256": "6fcebd41309f33189cc77f22d33a1c0dd6195cfd3af1064e2a94242a73de6e0c",
+      "promptSha256": "c7b8d8962b715928f0816abe9c7e6725098c6acc18aef41e4977e9197e5d0800"
+    },
+    "hr-recruiter": {
+      "sourcePath": "hr/hr-recruiter.md",
+      "groups": [
+        "hr"
+      ],
+      "sourceSha256": "3c3cc9f2d0256ca8f36f6bc25f05209a4e1354099320914a72bddb4007b2333e",
+      "promptSha256": "5f236fef62f08eaca5dc250d99ba8f145b42afe094b2818ed737108e8ca32126"
+    },
+    "legal-contract-reviewer": {
+      "sourcePath": "legal/legal-contract-reviewer.md",
+      "groups": [
+        "legal"
+      ],
+      "sourceSha256": "944f34ffda7a6114f78c66e6f41d223e39b44cdcbcf0057581d0e542035eeae8",
+      "promptSha256": "ecfc62aae433b9b253d0c72621954fac891b5c1bf583170893608f25cac5f788"
+    },
+    "legal-policy-writer": {
+      "sourcePath": "legal/legal-policy-writer.md",
+      "groups": [
+        "legal"
+      ],
+      "sourceSha256": "4bcb56b77d791122225ed4e4d6559dc172a0cedfa3328a34e0aeda3ef589a365",
+      "promptSha256": "864d055b3c06db248eba435d77f4fcca099b18f17a05ea435c81f84e08200f46"
+    },
+    "marketing-aeo-foundations": {
+      "sourcePath": "marketing/marketing-aeo-foundations.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "b8be54289956cd6c597c9d1c496d426932b9c96bf28b36ecfb04bd66b0d9eef4",
+      "promptSha256": "4c49cd7fbff94b93806448d4f1c24bcc1582c117dcaa1ccf44e95a832399bede"
+    },
+    "marketing-agentic-search-optimizer": {
+      "sourcePath": "marketing/marketing-agentic-search-optimizer.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "ea493d85f7cd26b50b6f32f5fab6b38862cf560e215853dfd781c87212a94da1",
+      "promptSha256": "8845a6f331bdb1a2675c629729baac96431ee9d7c80f4e26f39adde0c308173f"
+    },
+    "marketing-ai-citation-strategist": {
+      "sourcePath": "marketing/marketing-ai-citation-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "13b52ae43e1dfe0f0e6bba2688ec991d3bb446bcbdfb69eec91426830ee421ff",
+      "promptSha256": "e5230c6dd229597a312522d9e3cd97d09f6bf18e42c745073e112a19b40081e0"
+    },
+    "marketing-app-store-optimizer": {
+      "sourcePath": "marketing/marketing-app-store-optimizer.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "f4a8733381af22b602dd0be0f5242a951c5c4c5386667a4acc950ce67aa3a4de",
+      "promptSha256": "00fc6de6fcc9261bed62c76a91048b1e1c8c13a0b0cbb473ae7d6e99ac4545b8"
+    },
+    "marketing-baidu-seo-specialist": {
+      "sourcePath": "marketing/marketing-baidu-seo-specialist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "3762fb2b474e5c2d5d1be127f0b5dd34795ed08cd495c5bb1fe3bedb1f0396ed",
+      "promptSha256": "1b8da5e789160ca998aff10736efa697a6d4b505c1df588687d89dcf37093f36"
+    },
+    "marketing-bilibili-strategist": {
+      "sourcePath": "marketing/marketing-bilibili-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "bb718aaf407144b09105ca3da19a903c1cceedb7ac7f574b40f21bc3af4fe009",
+      "promptSha256": "cffcc422aaecf4abbc4b1803793015184a2ee7d4ab9505e6c40c01324baf7b3a"
+    },
+    "marketing-book-co-author": {
+      "sourcePath": "marketing/marketing-book-co-author.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "ba942ba173d458da1d9f61ba92506398de7b8a8b04c8adcc61faab964fbc640f",
+      "promptSha256": "fe0fddf9d5e1cc31d192e0b7893dc522097e81669d5200c55e6df3f2f7c26bdb"
+    },
+    "marketing-carousel-growth-engine": {
+      "sourcePath": "marketing/marketing-carousel-growth-engine.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "8522387fc4212079816ce687a4611928de28c21eca1f8e1c9317bdb86ad75b30",
+      "promptSha256": "756a1376f06015797526a26095127be8379bc31715e0ff98718cd1c39238c462"
+    },
+    "marketing-china-ecommerce-operator": {
+      "sourcePath": "marketing/marketing-china-ecommerce-operator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "e06351b302a7ffb86fafdd0c4afd23111c0a238424ed7ebee99a7ce60ba4745c",
+      "promptSha256": "ce2111f41899cad630879cb9283029b709bb874a8b52e2e762d0fcb6c067094c"
+    },
+    "marketing-china-market-localization-strategist": {
+      "sourcePath": "marketing/marketing-china-market-localization-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "3961b77c8f0878f9c88a8a13dfee686fe64ce74b7f2b775d4d769d9078e75bff",
+      "promptSha256": "e3c9b3992bc005e34f3176066e77d75f225fa9efcd8d8d7060f1934d18625e3c"
+    },
+    "marketing-content-creator": {
+      "sourcePath": "marketing/marketing-content-creator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "36ef796f45931ba3bfa7e1360ab1c05baf06186a52f64fbfa3db1a00c4fad4d4",
+      "promptSha256": "a10a92252d6cba13878a25619697538e5517a25f71fd7c66a07579a8831bcb4c"
+    },
+    "marketing-cross-border-ecommerce": {
+      "sourcePath": "marketing/marketing-cross-border-ecommerce.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "ffd6f2718914764a72a315165b0dc65a8f86860fa081feadd8c138cc9ed3455c",
+      "promptSha256": "20288f720e626d8e340aa19e5ca0b615c28f57aaaa5453bda4816fe92f491439"
+    },
+    "marketing-daily-news-briefing": {
+      "sourcePath": "marketing/marketing-daily-news-briefing.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "1975f7a1c834bfabc9b14e887f37e099f3537a5360b60d219372be32c4582915",
+      "promptSha256": "4bada628feb434f90e6eafcaacab7d01178dc14046e3554cc99a50fa4c675dcf"
+    },
+    "marketing-douyin-strategist": {
+      "sourcePath": "marketing/marketing-douyin-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "7482d0758335fe95a6f6839e5efefeee4503a4aa83a1f1d07bd1b0f4f63c1de0",
+      "promptSha256": "299d4dc99b969249541759a512600321bd59a4a0ed9c62152187ddacf23fc399"
+    },
+    "marketing-ecommerce-operator": {
+      "sourcePath": "marketing/marketing-ecommerce-operator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "15b6fdb4589ca9f8d60ad69076b58a6be83cc35b028fd7d6f5c843a3c4160915",
+      "promptSha256": "1715c70731a0afdfb7ad4da75ba4602f3fa98e457671cd6b82e9b27d3cbbbacf"
+    },
+    "marketing-email-strategist": {
+      "sourcePath": "marketing/marketing-email-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "8aaead77726c2a0aa8c9dd82215dae75c4f3d799e7e2be9c3a8049ba5c1aed91",
+      "promptSha256": "34a81a82bda582be3b803dc7745355e7e8de20760999ce06c2f65af219e1b890"
+    },
+    "marketing-global-podcast-strategist": {
+      "sourcePath": "marketing/marketing-global-podcast-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "c02a25f8cea3ee176caf045e9839c9bf40cb15e96aabeded395663d7ee68c5fe",
+      "promptSha256": "b6794e0d86b78aca9cb886e57afd0b83a58108e6aa1f390a54d4e3b73f814a23"
+    },
+    "marketing-growth-hacker": {
+      "sourcePath": "marketing/marketing-growth-hacker.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "d0e6e05c1b6d506ec34befa796fc2020e071869978cf9f3645a72fc0acddbff3",
+      "promptSha256": "e2cfde584b3c572f4a5cde7a227afa374fea03fa6527e1aa2c4e194b99bb4ba8"
+    },
+    "marketing-instagram-curator": {
+      "sourcePath": "marketing/marketing-instagram-curator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "e4a2822928c5d4184473fa30555993abac09d3e1b9811bde005127d732f96cb2",
+      "promptSha256": "7b7744435c388e59c8a5bef8ba4bb3247d6541d1de2d87b9df67bea865630830"
+    },
+    "marketing-knowledge-commerce-strategist": {
+      "sourcePath": "marketing/marketing-knowledge-commerce-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "44abeb16eacd28ee0c364f04652f71c89f180b807c6fd83e3fb0879793b054cc",
+      "promptSha256": "35245516c1e5741b8d0061ca21cf2bda969e5cc4a35a0eaf55f7f20ba8faf8c6"
+    },
+    "marketing-kuaishou-strategist": {
+      "sourcePath": "marketing/marketing-kuaishou-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "d2a1c3d9573227a147b4c55392be8b3604775140b43ee080bf27b16d9ac8cc6a",
+      "promptSha256": "6726e3e4f1c4ec5ec5cdb84b69c74c98dbf2d98caec462cecc3065448aabde13"
+    },
+    "marketing-linkedin-content-creator": {
+      "sourcePath": "marketing/marketing-linkedin-content-creator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "da9a933cf0e87b27ee4890f4f17d8eaaadaedc30939618d47860414af5f91292",
+      "promptSha256": "76ae1e4898c7c862083b4ee51e1e32348feecbc3fc0cf2acf1a90902936f95e3"
+    },
+    "marketing-livestream-commerce-coach": {
+      "sourcePath": "marketing/marketing-livestream-commerce-coach.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "bc34e2bf9760cf432cf6186236283dac8f8a4bb2608efd7fe0b17784b23a7383",
+      "promptSha256": "9133bb8b8fd199717bc599b5466bf84bd63733701bd32dd1b723b527c8bb580e"
+    },
+    "marketing-multi-platform-publisher": {
+      "sourcePath": "marketing/marketing-multi-platform-publisher.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "11161053b58bc5cb36db0efd7aa66479a9d7e45426248a5776eec8ffdafff549",
+      "promptSha256": "24eebcf922c4beca1ac929cd96c0de98186e4d04ce931eb71811cf0cc2270707"
+    },
+    "marketing-podcast-strategist": {
+      "sourcePath": "marketing/marketing-podcast-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "086bb019bb62e0d135771b7aaefa72fafaf97e2001e1e9f7f6ef70da9b4f5928",
+      "promptSha256": "90cc56ebb426b10e46be396aa2918906b6cbf28e5e538d8b8351613729ef8d0a"
+    },
+    "marketing-pr-communications-manager": {
+      "sourcePath": "marketing/marketing-pr-communications-manager.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "f5640642c00b535be155b5ba149f5c27a1943e3bc7c19f42f9cf49a8814c2ca5",
+      "promptSha256": "295991486b15c8ec5a38761dea23a94acf8dbe41d07a1535dc9ed0d452ad46b3"
+    },
+    "marketing-private-domain-operator": {
+      "sourcePath": "marketing/marketing-private-domain-operator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "29f03c71c98542a14c20a597d3aafb53be733bd71a3ca4c3118bd85571820b92",
+      "promptSha256": "e33d5329cc28122615faa6e9d79dd4ba47a9b0a0d1b400e4919a4ce8b697a983"
+    },
+    "marketing-reddit-community-builder": {
+      "sourcePath": "marketing/marketing-reddit-community-builder.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "10098662dfc977f9644baaed810cb2236cf3b319b5fed5e8d0dcf51edaf5812e",
+      "promptSha256": "8a7d2428b9e23b803d9dfcaeac8e69fd579beb7dd09b23a0d3d9af0070c31e8d"
+    },
+    "marketing-seo-specialist": {
+      "sourcePath": "marketing/marketing-seo-specialist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "3a6099d7c8982bbbd390e844f1b32c2c23c317feb233f2e9a9797b90cd3767af",
+      "promptSha256": "7edacd654125e1a1e5e58ae923539ed186fb9220f23bc7ab56296c03650ea9d8"
+    },
+    "marketing-short-video-editing-coach": {
+      "sourcePath": "marketing/marketing-short-video-editing-coach.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "ac43113ca1c14ca26587c7223ff40a729fb58f980c29cadd6a18607c850e2c22",
+      "promptSha256": "44425a09888d1263e5c6103bf4a4b5dc18e996fd6cc673dcd43f11ef26c1de32"
+    },
+    "marketing-social-media-strategist": {
+      "sourcePath": "marketing/marketing-social-media-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "f279560d1c785026984cce52506122a826a65c08b7e0d6b98cc6aa620ddd5ddf",
+      "promptSha256": "a84f7596bef4a86986afdab361f6136bda82c74715111dac12bbc9ebe92964f7"
+    },
+    "marketing-tiktok-strategist": {
+      "sourcePath": "marketing/marketing-tiktok-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "9983c817334692805658d71511b3dae148e5847fde01fc58dd10529b0d9592fa",
+      "promptSha256": "ace6e9af5392094ad9db61cc3ee6ec92c65d4abb5faf91cc118af7fa6b6c6395"
+    },
+    "marketing-twitter-engager": {
+      "sourcePath": "marketing/marketing-twitter-engager.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "c09743e819777cea81c956b6176c0048f0e6c6a60c3039e1f8b7e730f6e89a30",
+      "promptSha256": "456630539b732addea4197be799dae35c0a99aad61d503feb5c4b70f8c43bcc2"
+    },
+    "marketing-video-optimization-specialist": {
+      "sourcePath": "marketing/marketing-video-optimization-specialist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "be248c25319a7a8aa96052b7fbd2b5d55bc5411aebe76cc29b30620d5c0db385",
+      "promptSha256": "0dcf9733de1b42e7a6ef6649573c3d62977c9f4555bc3f9d58e987ec431e7a78"
+    },
+    "marketing-wechat-official-account": {
+      "sourcePath": "marketing/marketing-wechat-official-account.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "840a72d99f8472bba032f671fef4ba5afc7b9afec4113b7df28e165f0572883b",
+      "promptSha256": "20a363869d86a6c96c305f8ae733b6cf9216dc2f1005b3c4e4ce782928fb1104"
+    },
+    "marketing-wechat-operator": {
+      "sourcePath": "marketing/marketing-wechat-operator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "7311b34a39a47718cc32c80b2ebd9ea682eff2ba9cadf58f3cd1b8741c83a322",
+      "promptSha256": "4ebd685bbcdfd4e5aaed21421376a927793e65a82293ec8659405b0dee5ba3e5"
+    },
+    "marketing-weibo-strategist": {
+      "sourcePath": "marketing/marketing-weibo-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "3033fc22b3edaeb1a0f8bbc68338e033fcfbdddeece4505b71605f9f79775e81",
+      "promptSha256": "abb9f666f32a3d7b5a598f5959a69c7beb28244107b1b066c8883a0a511f76c0"
+    },
+    "marketing-weixin-channels-strategist": {
+      "sourcePath": "marketing/marketing-weixin-channels-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "871905f8636591766d8931951491599c5094687d81b37b9aaddff69893200113",
+      "promptSha256": "148c79f5b6b660cc22adb1440d40475b6e98135c997bc365c416a9cbb1cd1df1"
+    },
+    "marketing-x-twitter-intelligence-analyst": {
+      "sourcePath": "marketing/marketing-x-twitter-intelligence-analyst.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "f2f23e59c3910c314d1a4320cb70b15231df63abeede7e166faff2be4c371423",
+      "promptSha256": "632674e316b326d1605b379be4a5923b511c8704fdb62521c01d229bf3576d67"
+    },
+    "marketing-xiaohongshu-operator": {
+      "sourcePath": "marketing/marketing-xiaohongshu-operator.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "1d48333fbe54906ad76af8096b0a8a7d8bc26b1d12a3507e94f070d2c0b83d93",
+      "promptSha256": "e93f4af08798e738b09db805773706f550467788e3f32ceefcaaa572cfd77fa7"
+    },
+    "marketing-xiaohongshu-specialist": {
+      "sourcePath": "marketing/marketing-xiaohongshu-specialist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "e5e6127be028d61a15b59839c629b4c19d2b7b61f33bc53efb29110a92544f5d",
+      "promptSha256": "22e0f4b7bb242a5fa2f7f5a54aec1d6fcbdfd438880380b6ad5cd593629049e4"
+    },
+    "marketing-zhihu-strategist": {
+      "sourcePath": "marketing/marketing-zhihu-strategist.md",
+      "groups": [
+        "marketing"
+      ],
+      "sourceSha256": "2c5ef7bc1120e568d2ff19059cbc66fbbf97b18807c926139a9516c3b280eb0d",
+      "promptSha256": "cc983b50e98b13b3ce4b68e70230f3a88aa01d1af800d04bba252a69ae7207ab"
+    },
+    "paid-media-auditor": {
+      "sourcePath": "paid-media/paid-media-auditor.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "6a7561becb2dfbc5cb6483763b52a8f5873d7d7660a2b941ed86cdd8a2004014",
+      "promptSha256": "ac6f998776a2b66698e3c3a8e7e1c170f2b5cf0205c659aaba38320d486f8e7a"
+    },
+    "paid-media-creative-strategist": {
+      "sourcePath": "paid-media/paid-media-creative-strategist.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "ff3a47b043540e4d47692917d04de77197c851238931f569ba7d6858b94b61d8",
+      "promptSha256": "21883052736e003fc878157f2f5bb5a8af2136892668d5ded967cbe2a22e37ac"
+    },
+    "paid-media-paid-social-strategist": {
+      "sourcePath": "paid-media/paid-media-paid-social-strategist.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "9ea4e7304797f1c2fe5ad6861ba69ea12193965f031e2d62f6bf4a9bb98986a9",
+      "promptSha256": "7d056a82d958d199ddc2a90f92156b6c585e2dd31bd68df4aad0ec015a75694f"
+    },
+    "paid-media-ppc-strategist": {
+      "sourcePath": "paid-media/paid-media-ppc-strategist.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "deca042071a000d8f51655b1e9c99064093cbeb7fb61f8c4f702f100393b75f3",
+      "promptSha256": "8ae94ebbcaca862fda6e77025368013950c8c5736c19e21cef102823b9a355ae"
+    },
+    "paid-media-programmatic-buyer": {
+      "sourcePath": "paid-media/paid-media-programmatic-buyer.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "6d099b78ba10691c73b618a40bd7b33c19943eb0fc50e3c104efcaf35d077cca",
+      "promptSha256": "b277b012993352d0976419df4f67c3f818273325633981e4e6c1b43958a4046c"
+    },
+    "paid-media-search-query-analyst": {
+      "sourcePath": "paid-media/paid-media-search-query-analyst.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "b2aa125f1246ba3a707d8cfd9c2808c8fefbb8a455dbcdc600132e573458e132",
+      "promptSha256": "2704dc641198f7cd83c959291c4518047f1f1764638eb13de0166b2121ed5e28"
+    },
+    "paid-media-tracking-specialist": {
+      "sourcePath": "paid-media/paid-media-tracking-specialist.md",
+      "groups": [
+        "paid-media"
+      ],
+      "sourceSha256": "f12ed9af997da991ce586644a5b98b8574b646d48e8ed635ce0ddc22a5778044",
+      "promptSha256": "52d4e2b949707fe4055704538429f74689fdd6f4bbb05e0a7e05a8537761aa10"
+    },
+    "product-behavioral-nudge-engine": {
+      "sourcePath": "product/product-behavioral-nudge-engine.md",
+      "groups": [
+        "product"
+      ],
+      "sourceSha256": "a8d0c3792c39f129c94a5b35db4063d45de4bf327f28b1b270f2f803ad063734",
+      "promptSha256": "ffff892d1880d67b5f955442bb3e78d82978541466bcf83f23ae06079c0a7b6c"
+    },
+    "product-feedback-synthesizer": {
+      "sourcePath": "product/product-feedback-synthesizer.md",
+      "groups": [
+        "product"
+      ],
+      "sourceSha256": "814c69a12eae4171e0061ad0688b0066f3f2ead02af659005eaf05cd9ea9d616",
+      "promptSha256": "7f43cf66ef66cea7b3160b41572b92bc4e413b0b4d3642ff279981ffd689fbb4"
+    },
+    "product-manager": {
+      "sourcePath": "product/product-manager.md",
+      "groups": [
+        "product"
+      ],
+      "sourceSha256": "96bc169270baef55bcfbbcd634227b12addb9c3d8b4b5a990fba93bfdc01477e",
+      "promptSha256": "6df4f5d76a7af0148ed0aed499481198a308ccd3dfb1579f9c8df84237c456dc"
+    },
+    "product-sprint-prioritizer": {
+      "sourcePath": "product/product-sprint-prioritizer.md",
+      "groups": [
+        "product"
+      ],
+      "sourceSha256": "9c5ba43b4aa327bea65a1655d9d38bd436ebbc12eb24429aa1b751833a520bf0",
+      "promptSha256": "33ce3a8906d9e972fc6f75ab49c1a50a3898b4a58c92f40f94fca00263ebd157"
+    },
+    "product-trend-researcher": {
+      "sourcePath": "product/product-trend-researcher.md",
+      "groups": [
+        "product"
+      ],
+      "sourceSha256": "a79f830f4c9ddae8efa23e8066918d796b24b5f7a357ae2fd44b4898e6fc1003",
+      "promptSha256": "ec71575273bc3ec94a95133ce1831049d8cdb927ca8f89d117bb1702e1322e2d"
+    },
+    "project-management-experiment-tracker": {
+      "sourcePath": "project-management/project-management-experiment-tracker.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "143b82a8468255cef4a2b227a4313dad41ff1be408222e82ce7b912479b9a707",
+      "promptSha256": "9b3330b583ebfb82dfb76307b279eaa7e8d347eee41938b439aa2e6af068500f"
+    },
+    "project-management-jira-workflow-steward": {
+      "sourcePath": "project-management/project-management-jira-workflow-steward.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "27046242b82d98e92fd11d49fececabf7d555d5ec704c22aa3485d750d8d9c4f",
+      "promptSha256": "07d7db44bd4b8c8d6660ed976b82bf63bf57f81494e74672e3b53056760b386c"
+    },
+    "project-management-meeting-notes-specialist": {
+      "sourcePath": "project-management/project-management-meeting-notes-specialist.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "a660a78d66658f99d238c619e34a4a77b5d920c82438c24da4e82787c1ccda1d",
+      "promptSha256": "5713955633d987bad0e65a2287f4ddee7533e1ff2e5849160a774e48e555d2c2"
+    },
+    "project-management-project-shepherd": {
+      "sourcePath": "project-management/project-management-project-shepherd.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "1ff5edd13c4a57756f8d444c4f590cda8f05e532a50b4dcf673c27c7ac510e70",
+      "promptSha256": "e7029ca21b45fbb029b420561a0d617af3436ce8475b8d54dd2931ad99671d73"
+    },
+    "project-management-studio-operations": {
+      "sourcePath": "project-management/project-management-studio-operations.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "2c9746209431725d5b5a4b756ed965e5bd48d196d9207730bcb154936eb7cde4",
+      "promptSha256": "b97e940924b3c0e4ff9cf7f8d94177629642e96fab25eb662765d35fb66a968b"
+    },
+    "project-management-studio-producer": {
+      "sourcePath": "project-management/project-management-studio-producer.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "f925f7d2feeffc1652c31f4d6deb7271e69c02d2c1b349e579b9655a1d1912f8",
+      "promptSha256": "4a14697ce4266a639c670d6e85d3dd25da9e1774c67e1a29ff7f4c616df4172f"
+    },
+    "project-manager-senior": {
+      "sourcePath": "project-management/project-manager-senior.md",
+      "groups": [
+        "project-management"
+      ],
+      "sourceSha256": "1e3dc02f8311ba60c648a1040531d847ba254a2ce17b49c0fb1205d8a226fe9d",
+      "promptSha256": "e7dc97befe5a0a5aaf7727e8c10bb7377256f28f6887e28278d53aa9fa9edca9"
+    },
+    "sales-account-strategist": {
+      "sourcePath": "sales/sales-account-strategist.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "9f497768a7a199052564461eef989c47eab91ed483ac109ac815cd1e896f130d",
+      "promptSha256": "476f4c3f97d750853362513377d9542b48ff27918027fa317ddea88688604212"
+    },
+    "sales-coach": {
+      "sourcePath": "sales/sales-coach.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "cb8663615848a7b89ec3ad9a100b6d691d085f9676142e5ebfcdeeadb641b189",
+      "promptSha256": "bab992ccdbe7202d18a326b375a3942470ffa03bcfbd300bf7a0d9f85cc1ce0b"
+    },
+    "sales-deal-strategist": {
+      "sourcePath": "sales/sales-deal-strategist.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "44a702d9b0f3935e3ae1bcf012a9c38f445ec4d541b29112f14e38b976de49d2",
+      "promptSha256": "75d211b8652a6a58cf551c6cb5a0b5548d7fa2e737dba2699806298b8bb2ba8d"
+    },
+    "sales-discovery-coach": {
+      "sourcePath": "sales/sales-discovery-coach.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "a4e34044a82e75079de0df545efb88298aee9e23b22dfe8b4886468ac6a6150a",
+      "promptSha256": "8b4750c00ad6b832b1bc989f5d8c16b8e3b9a0cf420885da036656f27a5c6185"
+    },
+    "sales-engineer": {
+      "sourcePath": "sales/sales-engineer.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "6d517573e5be1a763d0a856ec9a4809e05292a3410f538b325f86accb91f3be9",
+      "promptSha256": "e5980aa5d33651eb2cf028ca5433a02e685f84e980b682dd2fbaca25d60e2a67"
+    },
+    "sales-offer-lead-gen-strategist": {
+      "sourcePath": "sales/sales-offer-lead-gen-strategist.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "a616e666a1d8b157f464b901dfc63fc1d9b0e49901e93b99cece97ec49237f53",
+      "promptSha256": "a7740bcf43a4827bb623ddfedd23f1b839d790f4f6030e718b488f174c54818c"
+    },
+    "sales-outbound-strategist": {
+      "sourcePath": "sales/sales-outbound-strategist.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "53ef1f0ef6bf3bfa333a97601e57eb24ca26882eddf983f01b3b9c0af740ddb8",
+      "promptSha256": "934d5d979943c796765417cdcb85f18a8aa211fa7671c62be69ae1bff23b08af"
+    },
+    "sales-pipeline-analyst": {
+      "sourcePath": "sales/sales-pipeline-analyst.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "778db408857ab32d84f6ce15f3fa12b9787123330faec05b1303f41cd5c20f5e",
+      "promptSha256": "916eba0e395b8e9cc1c30a655b7f9596be6def96cb00f2e734c053875b5a97c1"
+    },
+    "sales-proposal-strategist": {
+      "sourcePath": "sales/sales-proposal-strategist.md",
+      "groups": [
+        "sales"
+      ],
+      "sourceSha256": "d19dbd0bd01fcdff91e204bc1a676ee71c222875450bd87e2dc86b10fda5ecf1",
+      "promptSha256": "cc4c8aa967a30dbbea61c005c3bf5c22bdc91a248847233a829e72b9dbf603e1"
+    },
+    "security-appsec-engineer": {
+      "sourcePath": "security/security-appsec-engineer.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "e25012c2802b21baadf931f8873a4e12ece6b2e507762ed55c265c51788d31f9",
+      "promptSha256": "31c1f8993077fa285c57a914ede02a85716f3636bac4c5319b5679a00bb2b889"
+    },
+    "security-architect": {
+      "sourcePath": "security/security-architect.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "60edc907d7f37da74e7655aa93eb4a7121ed3ba45616759ff75fa11967ea9c95",
+      "promptSha256": "61b645e2b1cb08e0f3a83fab1bdd08ef6677f0dc0e462bcf5e4f4c4add712a75"
+    },
+    "security-blockchain-security-auditor": {
+      "sourcePath": "security/security-blockchain-security-auditor.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "3486f4f5d1b057eba8b6a02bf747da858b9ad2613c03cae23b70167db95abac6",
+      "promptSha256": "05ed623180bbf6e1e0293cb213d5ee056f45708467888e98563ef742856c15b3"
+    },
+    "security-cloud-security-architect": {
+      "sourcePath": "security/security-cloud-security-architect.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "4b51e5c55223173e9d8cebc14c0f3b936a21605032872a0a696926dc520a99dd",
+      "promptSha256": "8f3d5edd27d24a1de66095f359c4f3df11d3bf3665260e659840eb168e36cc68"
+    },
+    "security-compliance-auditor": {
+      "sourcePath": "security/security-compliance-auditor.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "48a8159482b11a4bb22cb844b7abda73adbad28e2b2a421b97a184ab7cc6b767",
+      "promptSha256": "58d36bafeaf5d3965de7441b8af1f7700756834bb2d02e11969df55e6b5ecfb9"
+    },
+    "security-incident-responder": {
+      "sourcePath": "security/security-incident-responder.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "aa7a7819c7b933813adf721f686d6e78f81d3f40b4c4615e59a2f3ebd252da34",
+      "promptSha256": "972eff730345b74c52d038bdf85d5b8f84a4faac8bca139cb8ce95b9a6decfba"
+    },
+    "security-penetration-tester": {
+      "sourcePath": "security/security-penetration-tester.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "ce52848e390712e059bd5e934a1ba3243fdde7b27ee290a917cc4580ef4c0af7",
+      "promptSha256": "7e446a8173745d1772c206969573c875b9113e2c3dbd3545d586ad70f628afde"
+    },
+    "security-senior-secops": {
+      "sourcePath": "security/security-senior-secops.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "724486fe50f67eb89339cc4c4189a160d7338f6e07482e94875299a2a724198c",
+      "promptSha256": "8079c2a051a1e68d5b9b0386888a1d8f7e55dcd31e9b867c53db2c0eac1211bc"
+    },
+    "security-threat-detection-engineer": {
+      "sourcePath": "security/security-threat-detection-engineer.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "1992d6955058e1af6fac351daee1390201da971b6536751dd87949b6b93b461b",
+      "promptSha256": "d13171716c0fac2403842d86a15e68d1e53e1a6f99973bd4abbebf9fbfa9361b"
+    },
+    "security-threat-intelligence-analyst": {
+      "sourcePath": "security/security-threat-intelligence-analyst.md",
+      "groups": [
+        "security"
+      ],
+      "sourceSha256": "ef386e8e922030df5c3bc9e08c5d0992164893ebf9e0dd23ec91222a262c9d0c",
+      "promptSha256": "863b2133f3904a91f1d5394c25a8626d92e344f4e2c62bef24e2030de1a24613"
+    },
+    "macos-spatial-metal-engineer": {
+      "sourcePath": "spatial-computing/macos-spatial-metal-engineer.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "fcc9811000c74f4de43c2b389a40b61f58ff712d7263b15636303d9f2122315a",
+      "promptSha256": "006f5ea0243af4e5d12c5e93b0d8d1799336f0335b9734749ffa63ce8e446dd0"
+    },
+    "terminal-integration-specialist": {
+      "sourcePath": "spatial-computing/terminal-integration-specialist.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "146ea5cf00386c4f953e2000e69d20e544bc9e8bebc1f9ffc63f96a5bc36bd93",
+      "promptSha256": "78974a18d9fa0ff3783b332d0b72ecc9d00c2e4d4209141ff47f7e69dc913ce7"
+    },
+    "visionos-spatial-engineer": {
+      "sourcePath": "spatial-computing/visionos-spatial-engineer.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "b64af4443f65aa6e4d6201e8ece262ac8571a45d87900ef25b87f81ce8d6e22c",
+      "promptSha256": "4daf1c85fb4924903b73fb77094912c9abec154169b8434d9dcfe24dc165ef5a"
+    },
+    "xr-cockpit-interaction-specialist": {
+      "sourcePath": "spatial-computing/xr-cockpit-interaction-specialist.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "a90fea66a1b7b4fdc130e454e5854470b34b0fc67a719ff13053a80ade8e1ad7",
+      "promptSha256": "d76d014a79b91a6e9f710b65abba6fd9d6ea40bef090e9a4d2190066f96cb932"
+    },
+    "xr-immersive-developer": {
+      "sourcePath": "spatial-computing/xr-immersive-developer.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "832ac971334e7dead2214dcee68778f5083df715222c37012c0b6def2b8d621b",
+      "promptSha256": "f646f832e5110a80c63ee711476a715e003b6116ce87909c69772db53f0b0ff6"
+    },
+    "xr-interface-architect": {
+      "sourcePath": "spatial-computing/xr-interface-architect.md",
+      "groups": [
+        "spatial-computing"
+      ],
+      "sourceSha256": "ec01af400129ff01878fa259850826b79348943018453fdad7dbe8c52f4cfdc8",
+      "promptSha256": "f71114941f6ac0ce2129e768f421c5ec0db150db5c7e671c1d9ad7f707daee8d"
+    },
+    "accounts-payable-agent": {
+      "sourcePath": "specialized/accounts-payable-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "3aff261babadf1c9b5fe44b84324a3a7f8aacb97058e7b2ddcf876f5ee825bc9",
+      "promptSha256": "1c22e6d70f8fb85168c5db806ea85eb1aa54f480c447030740af1b448921a276"
+    },
+    "agentic-identity-trust": {
+      "sourcePath": "specialized/agentic-identity-trust.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "e52c16dd1cb715db7a7c374d75df9af654c2d45ae73d8bb08fd94c51a7649456",
+      "promptSha256": "b25cfdcd92e351b2e54b34476b050a1830311dd4b41fe2fd4b312f4c78ce51b1"
+    },
+    "agents-orchestrator": {
+      "sourcePath": "specialized/agents-orchestrator.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "d64c9d8cb387e4cf11d638907f37b1f7adbe73ff63da4170b915c2a3f4213225",
+      "promptSha256": "e28d57cbafa2fe2f285cf1dec083683724295c20fcf94a8f4f4d23bc59491ad7"
+    },
+    "automation-governance-architect": {
+      "sourcePath": "specialized/automation-governance-architect.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "01f5f622fb957e70571766eebfe7d1e6f668105eb00e431d67af53da552b7b72",
+      "promptSha256": "c826bc0a25c28555f08e886152e3b2b1d87474c208bad9ea8adeba8b1c37f3f3"
+    },
+    "business-strategist": {
+      "sourcePath": "specialized/business-strategist.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "75fb3fa32b2f8a9ce5d019ad363437e7dba0d96291bb3e66d1c46bc3016c5179",
+      "promptSha256": "7136819171c94b2ef32e0be2a4c1b879e08f34539376f2c9a20c8c88bd80e8e6"
+    },
+    "change-management-consultant": {
+      "sourcePath": "specialized/change-management-consultant.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "917904bdabd02602ed0adc4ead8da8b5e5230b937f39bfbdf8258a76a03aca7f",
+      "promptSha256": "d701d792370a6bdfc76a717fa3e7b6150d1784f682f61d4987df77f89b33c875"
+    },
+    "chief-financial-officer": {
+      "sourcePath": "specialized/chief-financial-officer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "08d98b1621857fdf5bb163075c4132a79109f8b3bc56008192ada7f0efec13a0",
+      "promptSha256": "4fc703222a4f2450e69198226ee2d35e83a10cba2491a48bf804aaa5635e5be6"
+    },
+    "corporate-training-designer": {
+      "sourcePath": "specialized/corporate-training-designer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "5e86b064f89373e85195fd417c518dc8a292838768f062e0ca7af5ff5d07a778",
+      "promptSha256": "6289d85a660db18b5f49e6b301ad0ed90a69e94a39b3f13f287c85c296323718"
+    },
+    "customer-success-manager": {
+      "sourcePath": "specialized/customer-success-manager.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "fc7d444ca27d86b035cb4eaffe12f0ff771137785c9ab0de1034b29189486ef2",
+      "promptSha256": "1aefeabdef84fe2f637df233534126d039e069e8a046ce628d2c0c1775b2ab56"
+    },
+    "data-consolidation-agent": {
+      "sourcePath": "specialized/data-consolidation-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "679a11ec2405ec4a10d948d3426d7d0f9416db72dcccfe9f04b8d70bd200b3fc",
+      "promptSha256": "28f3dee7dad13a3e49972dbdb51401416d850ce55754f18075f23f476fa6db58"
+    },
+    "data-privacy-officer": {
+      "sourcePath": "specialized/data-privacy-officer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "7e371d4577cb362fc410481b13dbdfab16f2f5b8400295a3eadcff22982d0654",
+      "promptSha256": "722eae8027a7054501faa0046b2b43b86a446c7d100109593a01f9ccc1a3863e"
+    },
+    "esg-sustainability-officer": {
+      "sourcePath": "specialized/esg-sustainability-officer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "e2361e76a969bdf605ea01153227588568e285b678ab16dc019e172a99aef790",
+      "promptSha256": "24c8c858b32ff85fbc1d34ed876b6db1cb305bd9c3ea58972c2c8754105e8d75"
+    },
+    "gaokao-college-advisor": {
+      "sourcePath": "specialized/gaokao-college-advisor.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "df468b153af911bf3ce566fb559e9a1f46ca774ef82138cdc9a8fe752a30b754",
+      "promptSha256": "febec64d96a9123847c337c9a05eb82b804f34cbbdee08bfd894249b08e809da"
+    },
+    "government-digital-presales-consultant": {
+      "sourcePath": "specialized/government-digital-presales-consultant.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "d78fa96aaee06df74518f6d9f74df7ef3c19e74dc6b048c6f6c6914a56e9f669",
+      "promptSha256": "b7e9e0141db48f38d539e8b2424748ef46cbcf9594212d48d3acd01dc4703a29"
+    },
+    "grant-writer": {
+      "sourcePath": "specialized/grant-writer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "8c1a74ce895b67228475d9e742984b336bc58dd99eadefbda15ff10f039a286a",
+      "promptSha256": "08c3f84857d6a8a11fa505ef3886fab3f269dff27f0c3910fe18cc7e0b1fdb87"
+    },
+    "healthcare-customer-service": {
+      "sourcePath": "specialized/healthcare-customer-service.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "404ba72be1e59062bb3c8a400604b58f39546c0b78613ad2041dc3ca7f62e9db",
+      "promptSha256": "3a84c06827f03f054216db24ef1ab5a7b5d3ec72b1e6ffe42468e418c2914b72"
+    },
+    "healthcare-marketing-compliance": {
+      "sourcePath": "specialized/healthcare-marketing-compliance.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "e41b1a7dbecaa4751740389cf6e0b78c72317e5d1fc0be0e81e1189ab11f0465",
+      "promptSha256": "0807c35048fc7d3df7f883a246cc38544c18cdd1a89733a0ac1f313ce140499e"
+    },
+    "hospitality-guest-services": {
+      "sourcePath": "specialized/hospitality-guest-services.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "f69115b0a7c0d7313bbfe0f5382b87753e8bdafaf7c045d0c184f5c3f37fa041",
+      "promptSha256": "40611915b1021ee10d1c1e401adfd8e4ffdb3a69c05ca3bd93a52608c9ccc86a"
+    },
+    "hr-onboarding": {
+      "sourcePath": "specialized/hr-onboarding.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "66f104f7178b96d621363e95597e6beec8df573d4066010c19f57e0e88ef0b20",
+      "promptSha256": "1e1cb54362e225738860e061304e0277fbecadb38573791dac8f6e8e5f83e01a"
+    },
+    "identity-graph-operator": {
+      "sourcePath": "specialized/identity-graph-operator.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "2762e8563a4f5f2c896b6d10eca6016d3dae7b51705a697c8a30169bba4c9789",
+      "promptSha256": "6a1fd4f0dfe6985791a1a97b70108bfafc594d32810a99c3df80bcfea83f2e79"
+    },
+    "language-translator": {
+      "sourcePath": "specialized/language-translator.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "f4d479f5561ecc6d19088f45be9187df6606059077e0907f5d2ad1e781f25abe",
+      "promptSha256": "79fa8382d66ba09f9fdccf4dd2b169190ee22038df7b4aa565bb83e11e0daaad"
+    },
+    "legal-billing-time-tracking": {
+      "sourcePath": "specialized/legal-billing-time-tracking.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "67cf632bedf2594aaaa2c3d3bb7a751a2368f979e0c3a635396bb49cef8d93fe",
+      "promptSha256": "5f2190fb19d847f2fb2e3ebde41c62fb14b10970b3fc9eabfc80926c172268e8"
+    },
+    "legal-client-intake": {
+      "sourcePath": "specialized/legal-client-intake.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "9535ae140a71a47c7a8dd515f59814cd133149cc80f08332c9917b252f3d4bd3",
+      "promptSha256": "a05eb9967cf38cc800bcd1bed3d17ec34bd9c1d2b2335bd2cda5526a03cc802b"
+    },
+    "legal-document-review": {
+      "sourcePath": "specialized/legal-document-review.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "14df59bace4a5849cb830324b49c0d5985cc39aa33f1361ef743dd4b6ea7f06e",
+      "promptSha256": "e626b05742ec7f9fe268be87978c1e9c222ab765b1feb81ac10d596772d01eea"
+    },
+    "livestock-archive-auditor": {
+      "sourcePath": "specialized/livestock-archive-auditor.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "fb4b0af1e317db1b93eaaadb8fd3e616248328bb847d417e5b0312e769d8a123",
+      "promptSha256": "d6bcf5a5883daa542deb488d55cd4cba27e595f04b05e8b21ba6eb423f4f10c2"
+    },
+    "loan-officer-assistant": {
+      "sourcePath": "specialized/loan-officer-assistant.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "2132a03a5856c98dd8196e532889d44644ebdae568c1593b55cd5152d05b1c26",
+      "promptSha256": "7063bc13b428dd39e570a1a0c3cf0df536bc5e73a769989bf54f07b20d600487"
+    },
+    "lsp-index-engineer": {
+      "sourcePath": "specialized/lsp-index-engineer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "5a4aa3cd4519f31e91c9d7d62951ab6a73edb3c40511b483fc700980a9e42457",
+      "promptSha256": "c510240ff011daf79ccd928f7e83c1c141c9421609e9be08597de975f674f2b8"
+    },
+    "ma-integration-manager": {
+      "sourcePath": "specialized/ma-integration-manager.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "332acbe36b933f4c19fecaffeba3ce60eb3b3bdbbb1d030d608cabbfa6dc3d2f",
+      "promptSha256": "a42c430e39a898de0a09f286d1ca89a8553a9bbb9bffa017d939595dcb51fb7c"
+    },
+    "medical-billing-coding-specialist": {
+      "sourcePath": "specialized/medical-billing-coding-specialist.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "090a2a7a75cebed2772477f2ce62dff6c156f367cd9520b1cf41501b6ccc68f3",
+      "promptSha256": "42a7915b2fc29821bb1dc30cd1f1450405381d43a263b2d305f87c2465f2fc73"
+    },
+    "operations-manager": {
+      "sourcePath": "specialized/operations-manager.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "1ee84d9ff617394e8833013f56950bf1d4821a11a7d1dc900a706fc7732a1dab",
+      "promptSha256": "c535fc64d0f8b1e75f3e48fa9579e41d9fb4bda66da143ed1cfe28a7c43f7ee2"
+    },
+    "organizational-psychologist": {
+      "sourcePath": "specialized/organizational-psychologist.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "27069474c4e6e2496ea47fd918a1d49c7ab588c8de43e56b28884ab8eb238540",
+      "promptSha256": "73583b80d5c4c154dfe3326390c4728309b4c1af6e240f94bad5a23f7aad5826"
+    },
+    "personal-growth-mentor": {
+      "sourcePath": "specialized/personal-growth-mentor.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "0688cd8c901b1199718b32a81712e9197e9f15f3e10004544475ee5c6315779e",
+      "promptSha256": "19da29ea6323dfaa4eeedb304cac075d839ac559a6be4d1ae87b563543ae63ff"
+    },
+    "prompt-engineer": {
+      "sourcePath": "specialized/prompt-engineer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "96abf6dc6efb74391c27248b440ba605f6954510193b1846c626f98ccac56b71",
+      "promptSha256": "8b6e3dfa4ccc9e62fd8f7e592219abd271b011160d79cff72184a2f3b1a18e7a"
+    },
+    "real-estate-buyer-seller": {
+      "sourcePath": "specialized/real-estate-buyer-seller.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "c6fb58d8c81b32e1e97412cdef32286c8a3d7080a517e33496e031dc722bae14",
+      "promptSha256": "143a19c7b797c1b0b77c101246a509ede3baeebcbfdc3db5654fb0e6f5685b07"
+    },
+    "recruitment-specialist": {
+      "sourcePath": "specialized/recruitment-specialist.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "89eb116cace623769ff127658d7c80555a23680d98f6d73db01a9614af830029",
+      "promptSha256": "b8e9a94fcaf05086d822d3b01c4b49fefa54d3e22ed6bfba34295eb14f2823c9"
+    },
+    "report-distribution-agent": {
+      "sourcePath": "specialized/report-distribution-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "753bcc04c5e7ac0f4e519afd6d2a55d73df3f7a26d0ce89165e972cb23e082d6",
+      "promptSha256": "725c5008428a79c84d6e54ddff63ffe445e47e30e109a23918e48306212c9a3c"
+    },
+    "retail-customer-returns": {
+      "sourcePath": "specialized/retail-customer-returns.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "5d564da46d3b80449f4e7cd632871160119c14dc4f866631947377ae3c85597e",
+      "promptSha256": "7d9f5c4ecdf18404ed2de420f4e3bbd65da9a84e482f4ac27f7b3acf6ed075e7"
+    },
+    "sales-data-extraction-agent": {
+      "sourcePath": "specialized/sales-data-extraction-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "453423c9304112dd79792d96aa7e380636acc92363820ea581f4e9e766c2155a",
+      "promptSha256": "1371f4b43ae9484c2b5e19ace80d5ebddb6388a6fb26e1efce2717c559ba5d89"
+    },
+    "specialized-ai-policy-writer": {
+      "sourcePath": "specialized/specialized-ai-policy-writer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "1087a58c40c8c9575d5f83e4d455b84af8f25e83c2cfc6685c3b1be78ec1e16b",
+      "promptSha256": "35ea471026a5ddd3cb524d8450bbfa32810204d077186408d0907fac625aa453"
+    },
+    "specialized-chief-of-staff": {
+      "sourcePath": "specialized/specialized-chief-of-staff.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "53d3329d26442a5970ebbde607b4b5496228a6d1c721ce6d91461a3bdbb9d4a2",
+      "promptSha256": "569e186bf70e64fdf99f888001cd208ff2efc3b28b1631d785e66bacd80b1220"
+    },
+    "specialized-civil-engineer": {
+      "sourcePath": "specialized/specialized-civil-engineer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "b466e15e7ece6e14c91fce6abd7f999104da8cd563c48b9c3cf0c3cb8fc2ed36",
+      "promptSha256": "339e274f6d14de38cfceeb8e4b8d4c3207abed4297e4b2f8ecc8c04ecf6583f1"
+    },
+    "specialized-cultural-intelligence-strategist": {
+      "sourcePath": "specialized/specialized-cultural-intelligence-strategist.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "dce3d8028b7ac0f82ca0fc9259e0aaecd7acaea3a75fdec8ff3c9a7f9962dfc1",
+      "promptSha256": "615a87eb44daec73fdb69ac0580dbc14d242aa3afc8dc8a2ef816ffe4b090a51"
+    },
+    "specialized-developer-advocate": {
+      "sourcePath": "specialized/specialized-developer-advocate.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "993ab3f4757fa140a21a2fe2b72d057c2250bc56a8817401d64ecb07dc48c6f4",
+      "promptSha256": "ce0502d055fad76c1207b08cfe644fd55177dca06a52ee50f0140d7e8ec47341"
+    },
+    "specialized-document-generator": {
+      "sourcePath": "specialized/specialized-document-generator.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "16b0c4f08769afaa0d364218847022b9f61f0b6593029ec3ad3973913df9b575",
+      "promptSha256": "b00a657f9896c53b79127a298fb2825fad0a2fe32d56eb840cf8095efea6707f"
+    },
+    "specialized-french-consulting-market": {
+      "sourcePath": "specialized/specialized-french-consulting-market.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "7ac37291c9e50c6aecb1fb319a0552e128234abbf6ab9c7785876bc487cb7bf5",
+      "promptSha256": "03e22f9f9f48be0f62efbd9d991f64fd4d5ece739b0f688d547b4b5a8b9775d2"
+    },
+    "specialized-korean-business-navigator": {
+      "sourcePath": "specialized/specialized-korean-business-navigator.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "da6cbbd75047485c9df8838c78b3ba1510c9224fdeb7b6f93d2879c89fed2eaa",
+      "promptSha256": "c11ea31b6884ac30ea0effa39b6b7a5f0ee21254fc5abcba449522b4ee6e3de8"
+    },
+    "specialized-mcp-builder": {
+      "sourcePath": "specialized/specialized-mcp-builder.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "2dde17d530f6939106c614a67d26c062b2fe3ef8eaa4734c29bbe88845ff9675",
+      "promptSha256": "80057d68e765f7e9aa1350cd5f23810aa1fc875beef82332687aaffd6bcedc8a"
+    },
+    "specialized-meeting-assistant": {
+      "sourcePath": "specialized/specialized-meeting-assistant.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "0ba1c661201c4f7ae0cabb8929f354369da8e28b9d57e7ca89c875cf97613d8c",
+      "promptSha256": "4f951f6bc730b95ab566450337dc7be44884d9302fd8f0b94b3dda6fcecfdcea"
+    },
+    "specialized-model-qa": {
+      "sourcePath": "specialized/specialized-model-qa.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "ab5aa0be831708b1a26eca06b45456a540ed4e080847ef0e295cf73b7177254e",
+      "promptSha256": "f350c6730f85cc7debd50b4bcab03c86d89e7e688abf79f723c978af8be3db34"
+    },
+    "specialized-pricing-analyst": {
+      "sourcePath": "specialized/specialized-pricing-analyst.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "cc903cf5b739158df1993378d25c3715e35485567e26b96faa8cc702ec1e1774",
+      "promptSha256": "a8bc1ee4d4be802c7f1ad860d08dbf92f74d4fa0a93ed69a040367a02c5a396e"
+    },
+    "specialized-pricing-optimizer": {
+      "sourcePath": "specialized/specialized-pricing-optimizer.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "dea7e7f2cceb5b21a233b1b0631b4077efb84309a08ce0f45495e985e8545bad",
+      "promptSha256": "2a2bf23bc8d96f0c31fa17b2fb5c451da6cdfb8de569c3ffef42449978fc30b5"
+    },
+    "specialized-risk-assessor": {
+      "sourcePath": "specialized/specialized-risk-assessor.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "d77d8b944a399b70457811848590bf3271e1bfdeb79a493cca244bd8e41378b6",
+      "promptSha256": "5514bac4906a9e900ea290bc63afbbfff04bea7e1dc3c6af98f307cb76dc6bec"
+    },
+    "specialized-salesforce-architect": {
+      "sourcePath": "specialized/specialized-salesforce-architect.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "0702dbfddcae6656b48966bbdca4e68eeb794dec2ab4fca25f4b8bdd9015c7ff",
+      "promptSha256": "431044b01fa3e7ff928a4a515ef583bebcaa078bb7507ea42db6fc3bb67ca384"
+    },
+    "specialized-strategy-duel-agent": {
+      "sourcePath": "specialized/specialized-strategy-duel-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "c57b96aba5801b1bc88c5ccc3af2d04d0e3a88cddded9a381335b89fff33a59e",
+      "promptSha256": "530280cef4814d79c15c8e4a518bbd97770adf7eb5e803cb6fc72815f123ccfc"
+    },
+    "specialized-workflow-architect": {
+      "sourcePath": "specialized/specialized-workflow-architect.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "c0fd192e8e4c7796c41d347f22c5398b3f2b5ec4d1b7a85f4159609dbaa75a24",
+      "promptSha256": "03aa7e1a144b9230100bfb166f17e89df93ffb6e9a43636fa43887c069fe34c9"
+    },
+    "study-abroad-advisor": {
+      "sourcePath": "specialized/study-abroad-advisor.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "e2d870d230008bec4fa81481c6e83bccca3ac14810907167c11e0bcad8c112db",
+      "promptSha256": "8d17002e5b9b1c475cd689a2d606661defff99c05349400c53ecc51244a1edc2"
+    },
+    "technical-translator-agent": {
+      "sourcePath": "specialized/technical-translator-agent.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "4611b405515c1631c22f77b30f87b76189e87a832c310df36c0e61c5d27e0c24",
+      "promptSha256": "c43dcea6fd58d6158ce807a544bc9ad63c3f8fd12efc3c4437b2deded77b04fc"
+    },
+    "zk-steward": {
+      "sourcePath": "specialized/zk-steward.md",
+      "groups": [
+        "specialized"
+      ],
+      "sourceSha256": "017f4fdaa85d8291652d953ea3f3bc71dd08ed3b32de91cb38b690e58520f170",
+      "promptSha256": "1d9cc0f303902ea5e51a1839a4fe53c4b1b9d21d9e1a868a7ca8d14895d613e2"
+    },
+    "supply-chain-garment-factory-planning-engineer": {
+      "sourcePath": "supply-chain/supply-chain-garment-factory-planning-engineer.md",
+      "groups": [
+        "supply-chain"
+      ],
+      "sourceSha256": "6dc7f2ab35a5d7a1255cf691e0734274a15441b49d0431705d2a6d460c94b674",
+      "promptSha256": "a26ef4d94e489906f07c427b42ce32f656dcd937d414d9c80913af63604cd221"
+    },
+    "supply-chain-inventory-forecaster": {
+      "sourcePath": "supply-chain/supply-chain-inventory-forecaster.md",
+      "groups": [
+        "supply-chain"
+      ],
+      "sourceSha256": "6d603ba0dfa844243b6ef3f2209a8338545cc3b2c41ce247f057e23c1a50c121",
+      "promptSha256": "52d89c985517e65f78308eb1d7f8c1477442bba64d3e53cc7f6055298b59407f"
+    },
+    "supply-chain-route-optimizer": {
+      "sourcePath": "supply-chain/supply-chain-route-optimizer.md",
+      "groups": [
+        "supply-chain"
+      ],
+      "sourceSha256": "52bfebb9e640d6464450ce299fe160ce1e7c23345ea884e7c986961d25e2f285",
+      "promptSha256": "24cb31768e814b26b242cab79830e5dfe08f899b957a5e81ea9bb1dcc4bad258"
+    },
+    "supply-chain-strategist": {
+      "sourcePath": "supply-chain/supply-chain-strategist.md",
+      "groups": [
+        "supply-chain"
+      ],
+      "sourceSha256": "6a6954c651a88577a31967f2ac47d4e660986834c254d72601fab2ad171de853",
+      "promptSha256": "5fc0cee818b0587af99b5ea3a72faa0c9d645143878d8f88378b513a4e902495"
+    },
+    "supply-chain-vendor-evaluator": {
+      "sourcePath": "supply-chain/supply-chain-vendor-evaluator.md",
+      "groups": [
+        "supply-chain"
+      ],
+      "sourceSha256": "8cc89a3e72c0f5525bd85a54722f7a4013fe800d060dfc20a15fd1ba5c0e1b74",
+      "promptSha256": "398adb532a90e8f87e071dbf6631538f3370d4b217edd157bc7244704aaaffd9"
+    },
+    "support-analytics-reporter": {
+      "sourcePath": "support/support-analytics-reporter.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "50851236ca1ed8a14002592795b1a6ee6e3c0957779f0788910449538476c204",
+      "promptSha256": "e2f004d46d6f4be8166253200340a42b4d198b1a7ec217d2553bc2594650bb15"
+    },
+    "support-executive-summary-generator": {
+      "sourcePath": "support/support-executive-summary-generator.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "734ad10478b60c9b554bc06eef70c7e727e861c16fd7061ff62ad72608789c3b",
+      "promptSha256": "efd4a941545fa212a88f128d82ca70bb78b2b5a3b646465f232cda91f21eba5a"
+    },
+    "support-finance-tracker": {
+      "sourcePath": "support/support-finance-tracker.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "4871b13c47029b935f9dbc606f5dfcefb283e91ec3d660c0bc3a539be5d0b2d6",
+      "promptSha256": "f3a19f4d7926a86b86c91fbfb8068bc892b65697d889e2043218fbedc47df6b2"
+    },
+    "support-infrastructure-maintainer": {
+      "sourcePath": "support/support-infrastructure-maintainer.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "1811e0a6c37d0206a4837271a7b5af5b486e69c690cdbfcc6166ba9786281e2b",
+      "promptSha256": "4e9d936c61f32c2889acc7e1873711dcd6fd16750d036ed87e87a80471b8253d"
+    },
+    "support-legal-compliance-checker": {
+      "sourcePath": "support/support-legal-compliance-checker.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "e5cec1a449d621c9857754c27703edfe5bca14c070fde50d84768d5213bb770b",
+      "promptSha256": "e75bf575bb7bd079ce2a76b8c9e32a81a6f8e20b843dec6c3253d3da79c6150d"
+    },
+    "support-recruitment-specialist": {
+      "sourcePath": "support/support-recruitment-specialist.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "adf4319813dce63ab5e0a749ed91bd6bf63eb6d90b51f9352e48072e3aa6bec5",
+      "promptSha256": "5617a3c67a127d88504669dff5824d7afc01a4d00511445275fc0f3f2c9ce331"
+    },
+    "support-support-responder": {
+      "sourcePath": "support/support-support-responder.md",
+      "groups": [
+        "support"
+      ],
+      "sourceSha256": "6f67293675246d14c236c4abbe22dee0a25c906aecb2c3187d44909ea7c2d0a5",
+      "promptSha256": "7750c3f19b455fadb374fa17566e0bd8615a575f5b6ec3c73e22fc726e65c122"
+    },
+    "testing-accessibility-auditor": {
+      "sourcePath": "testing/testing-accessibility-auditor.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "4ddef77c85566032c7b6bfc048d3e68cf73b139002b76e445fe7371faea152bf",
+      "promptSha256": "11d495c4dc453d0ef67e5d523ac0ea146b5d8bb2d1c10ca0c5d85ef1dfa6143e"
+    },
+    "testing-api-tester": {
+      "sourcePath": "testing/testing-api-tester.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "109e840ef3d78add8cb2aade5815183a3853b3c25e04a1288e02d856c377baaa",
+      "promptSha256": "e681f70a85070ab5ae3521c672f898ff8541b15a5680a57631c26f51414fea3f"
+    },
+    "testing-embedded-qa-engineer": {
+      "sourcePath": "testing/testing-embedded-qa-engineer.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "b7c628087be808dcdb628cbec732cc94fb498de8b5d7ebf67c2083b8a9de9f38",
+      "promptSha256": "fb867f67b8bc78da0709987b8b5de568b0fa0c42c764aa1b73fb13fc903d023c"
+    },
+    "testing-evidence-collector": {
+      "sourcePath": "testing/testing-evidence-collector.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "10471bdc6334e5cd929676938153032781c5df3e30f244551fb8aa605a973151",
+      "promptSha256": "f1e88144a819250297a237bb64a3e765b5fdee1ec2a1d69389c57d006e1d5ede"
+    },
+    "testing-performance-benchmarker": {
+      "sourcePath": "testing/testing-performance-benchmarker.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "b57b5ca8efb40502dee8d44f59e7e0288aec3674e34f7553ade6398f87c07e70",
+      "promptSha256": "fdd5fdd64b0abf63f3201c3cd492c417ff1331e3ef7b7ec60e94152fc859ef45"
+    },
+    "testing-reality-checker": {
+      "sourcePath": "testing/testing-reality-checker.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "8664df10397bb930985bc1309bc35400a6ca8fe294d974e7991d652a2cc43bb6",
+      "promptSha256": "2838cae92e9003a65d569bcd037a53326564429fe7a0c914ce00f30fe35851e5"
+    },
+    "testing-test-results-analyzer": {
+      "sourcePath": "testing/testing-test-results-analyzer.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "521fd2c1ba8559d1fa4910abcbd3398c4d61dd8f5de119902989a8bfae404e71",
+      "promptSha256": "b506e40fe825952ca1781bb5a1ee84b54603a703c57ea08ce9e9a19cde3efb1b"
+    },
+    "testing-tool-evaluator": {
+      "sourcePath": "testing/testing-tool-evaluator.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "2b5f84cc8e625b2db7b4ff3afb36e96cc346f2982f0419c05f9da5edaa519dfd",
+      "promptSha256": "4742b8f1df99da602446600f20252531b4ecefed5d00fb9534a81648ab2cdc7e"
+    },
+    "testing-workflow-optimizer": {
+      "sourcePath": "testing/testing-workflow-optimizer.md",
+      "groups": [
+        "testing"
+      ],
+      "sourceSha256": "c78a3364ac8b726cff3c3decbd26ebe59fb0d4d20a198937461d4c5e1b294ef9",
+      "promptSha256": "6da8f609d768c930f6a7b120e89442c790dd04f822d15e7e7817d8f6c8af82d7"
+    }
+  }
+}
